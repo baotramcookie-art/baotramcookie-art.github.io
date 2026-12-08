@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Nguyễn Thị Bảo Trâm | Công nghệ số &amp; AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'sans-serif'],
+            serif: ['"Lora"', 'serif'],
+          },
+          colors: {
+            pastelBg: '#f2f5f9',
+            pastelCard: '#dff0fb',
+            pastelHover: '#c9e4f6',
+            navyDeep: '#0a5c96',
+            ink: '#0f3558',
+            skyText: '#0b78b8',
+            cobaltRich: '#0e7fc3',
+            blueAccent: '#0a6cb0',
+            blueMuted: '#3f6a8c',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html:not(.lenis) { scroll-behavior: smooth; }
+    html.lenis, html.lenis body { height: auto; }
+    .lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+
+    /* Tông xanh da trời + trắng kem + chấm màu (theo poster Uni.verse) */
+    body.bg-pastelBg {
+      background-color: #f2f5f9;
+      background-image: radial-gradient(ellipse at 50% -10%, rgba(120, 190, 235, 0.22) 0%, rgba(120, 190, 235, 0) 55%);
+      background-attachment: fixed;
+    }
+    body.bg-pastelBg::before {
+      content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%238fc4ea%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23bfdcf1%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%2714%27%20y%3D%2714%27%20width%3D%2772%27%20height%3D%2772%27%20fill%3D%27url%28%23g%29%27%20transform%3D%27rotate%288%2050%2050%29%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23a9cde6%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23cfe5f4%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%2714%27%20y%3D%2714%27%20width%3D%2772%27%20height%3D%2772%27%20fill%3D%27url%28%23g%29%27%20transform%3D%27rotate%28-7%2050%2050%29%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23b7d6ec%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23dcecf7%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%2714%27%20y%3D%2714%27%20width%3D%2772%27%20height%3D%2772%27%20fill%3D%27url%28%23g%29%27%20transform%3D%27rotate%285%2050%2050%29%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%23e5484d%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%23b8e65a%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%23f06bc0%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%232f8fe8%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%23e5484d%27/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-size: 130px, 150px, 110px, 30px, 24px, 34px, 26px, 20px;
+      background-position: 97% 9%, 98% 94%, 1% 70%, 2% 16%, 6% 30%, 96% 32%, 1% 88%, 90% 86%;
+    }
+    h1, h2, h3 { text-shadow: none; }
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #e6eef6; }
+    ::-webkit-scrollbar-thumb { background: #1d9bdc; border-radius: 8px; }
+
+    /* Hiệu ứng hiện dần theo tốc độ cuộn (được điều khiển bằng JS) */
+    [data-reveal] { will-change: opacity, translate; }
+    @media (prefers-reduced-motion: reduce) {
+      [data-reveal] { opacity: 1 !important; translate: none !important; }
+    }
+
+    /* Ô chèn ảnh dưới từng bước */
+    .img-slot img { display: block; width: 100%; height: auto; }
+    .img-slot.is-empty img { display: none; }
+    .img-slot:not(.is-empty) .slot-empty { display: none; }
+
+    /* Toàn bộ thẻ bài có thể bấm nhờ liên kết ở tên bài */
+    .stretched-link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+    .project-card:hover .project-num { color: rgba(18, 148, 214, 0.5); }
+    .project-num { transition: color 0.28s ease; }
+    .project-card {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.28s ease,
+                  background-color 0.28s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-6px);
+      background-color: #c9e4f6;
+      border-color: #1294d6;
+      box-shadow: 0 0 36px -6px rgba(18, 148, 214, 0.3);
+    }
+    .project-card:hover .card-arrow {
+      transform: translateX(4px);
+    }
+    .card-arrow {
+      transition: transform 0.25s ease;
+    }
+  </style>
+</head>
+<body class="bg-pastelBg text-ink font-sans antialiased min-h-screen flex flex-col selection:bg-blueAccent selection:text-white">
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-pastelBg/95 backdrop-blur border-b border-skyText/20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <button onclick="navigateTo('intro')" class="text-left group flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-lg bg-cobaltRich text-white font-serif font-bold flex items-center justify-center shadow-sm group-hover:bg-blueAccent transition">
+          BT
+        </span>
+        <div>
+          <p class="text-sm font-bold text-ink leading-tight">Nguyễn Thị Bảo Trâm</p>
+          <p class="text-[11px] text-blueMuted font-medium">Ngôn ngữ Anh • VNU1001</p>
+        </div>
+      </button>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-2">
+        <button data-nav="intro" onclick="navigateTo('intro')" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition">
+          1. Giới thiệu
+        </button>
+        <div class="relative group">
+          <button data-nav="projects" onclick="navigateTo('projects')" aria-haspopup="true" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition">
+            2. Dự án (6 bài) <span class="ml-0.5 text-[10px]">▾</span>
+          </button>
+          <div class="absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[22rem] z-50 invisible opacity-0 translate-y-1 transition duration-200 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0">
+            <div id="projectsDropdown" class="rounded-2xl bg-pastelCard border border-skyText/20 shadow-xl p-2"></div>
+          </div>
+        </div>
+        <button data-nav="summary" onclick="navigateTo('summary')" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition">
+          3. Tổng kết
+        </button>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Mở menu" class="md:hidden p-2 rounded-lg bg-cobaltRich text-white hover:bg-blueAccent transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-skyText/20 bg-pastelCard px-4 py-3 space-y-1.5">
+      <button onclick="navigateTo('intro'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-lg text-sm font-semibold text-ink hover:bg-cobaltRich hover:text-white transition">
+        1. Trang Giới thiệu
+      </button>
+      <button onclick="navigateTo('projects'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-lg text-sm font-semibold text-ink hover:bg-cobaltRich hover:text-white transition">
+        2. Trang Dự án (Bài 1 – Bài 6)
+      </button>
+      <div id="mobileProjectLinks" class="pl-4 space-y-1"></div>
+      <button onclick="navigateTo('summary'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-lg text-sm font-semibold text-ink hover:bg-cobaltRich hover:text-white transition">
+        3. Trang Tổng kết
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+    <!-- ==================== TRANG 1: GIỚI THIỆU ==================== -->
+    <section id="page-intro" class="page-view space-y-10">
+      <!-- Hero Banner -->
+      <div class="rounded-2xl bg-cobaltRich text-white p-6 sm:p-10 shadow-md">
+        <div class="max-w-3xl space-y-4">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-white/15 text-white tracking-wide">
+            HỌC PHẦN: NHẬP MÔN CÔNG NGHỆ SỐ VÀ TRÍ TUỆ NHÂN TẠO
+          </span>
+          <h1 class="font-serif text-2xl sm:text-4xl lg:text-5xl font-bold leading-tight"><em>Hành trình từ chữ nghĩa đến làm chủ công nghệ số &amp; AI</em></h1>
+          <p class="text-white/90 text-sm sm:text-base leading-relaxed">
+            Xin chào, và cảm ơn bạn đã ghé qua. Trang này lưu giữ những sản phẩm mình đã thực hiện trong học phần <strong>Nhập môn Công nghệ số và Trí tuệ Nhân tạo</strong>, được sắp xếp theo thứ tự từng bài để bạn đọc từ đầu đến cuối như một hành trình.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-3">
+            <button onclick="navigateTo('projects')" class="px-5 py-2.5 rounded-xl bg-white text-ink font-semibold text-sm hover:bg-pastelCard transition shadow-sm">
+              Khám phá 6 bài dự án →
+            </button>
+            <button onclick="navigateTo('summary')" class="px-5 py-2.5 rounded-xl bg-blueAccent text-white font-semibold text-sm border border-white/25 hover:bg-navyDeep transition">
+              Xem trang tổng kết
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Giới thiệu bản thân & Mục tiêu Portfolio -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+            Giới thiệu bản thân
+          </div>
+          <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">
+            Nguyễn Thị Bảo Trâm — MSV: 26041008
+          </h2>
+          <p class="text-sm sm:text-base text-ink/90 leading-relaxed">
+            Mình là <strong>Nguyễn Thị Bảo Trâm</strong>, sinh viên ngành <strong>Ngôn ngữ Anh</strong> của trường Đại học Ngoại ngữ, Đại học quốc gia Hà Nội. Là người học ngoại ngữ, mình quen làm việc với chữ nghĩa hơn là với công nghệ, và từng nghĩ công nghệ số là chuyện của dân kỹ thuật. Thế nhưng thông qua việc học tập và nghiên cứu môn học này, mình ngày càng muốn hiểu rõ hơn các công cụ này thay vì chỉ dùng theo thói quen.
+          </p>
+          <figure class="rounded-2xl overflow-hidden border border-skyText/20 shadow-sm">
+            <img src="images/profile.jpg" alt="Nguyễn Thị Bảo Trâm" loading="lazy" class="w-full aspect-[16/10] object-cover object-[50%_70%]" />
+          </figure>
+        </article>
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+            Mục tiêu của Portfolio
+          </div>
+          <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">
+            Một cuốn nhật ký học tập gọn gàng
+          </h2>
+          <p class="text-sm sm:text-base text-ink/90 leading-relaxed">
+            Mình xem portfolio như một cuốn nhật ký học tập có hình thức gọn gàng. Mỗi bài gồm đề bài, cách mình làm, kết quả và những điều rút ra, kể cả chỗ làm chưa tốt. Hy vọng khi đọc, bạn thấy được những gì mình đã làm và cả cách mình suy nghĩ trong lúc làm.
+          </p>
+        </article>
+      </div>
+
+      <!-- Mục tiêu học tập & định hướng cá nhân -->
+      <div class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-skyText/20 pb-4">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-skyText">Định hướng phát triển</p>
+            <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">Mục tiêu học tập và định hướng cá nhân</h2>
+          </div>
+          <span class="text-xs font-semibold text-blueMuted">4 định hướng cốt lõi</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="rounded-xl bg-pastelBg p-5 border border-skyText/20">
+            <h3 class="font-bold text-skyText mb-1.5">Dùng công nghệ chủ động hơn</h3>
+            <p class="text-sm text-ink/90 leading-relaxed">
+              Biết mình đang dùng công cụ nào, để làm gì và vì sao.
+            </p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-5 border border-skyText/20">
+            <h3 class="font-bold text-skyText mb-1.5">Học cách hỏi AI cho đúng</h3>
+            <p class="text-sm text-ink/90 leading-relaxed">
+              Diễn đạt yêu cầu rõ ràng và biết kiểm tra lại kết quả thay vì tin ngay, nhất là với bản dịch và nội dung tiếng Anh.
+            </p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-5 border border-skyText/20">
+            <h3 class="font-bold text-skyText mb-1.5">Giữ sự tỉnh táo</h3>
+            <p class="text-sm text-ink/90 leading-relaxed">
+              Nhận ra khi nào AI hữu ích, khi nào nên tự làm, và đâu là ranh giới về trung thực học thuật.
+            </p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-5 border border-skyText/20">
+            <h3 class="font-bold text-skyText mb-1.5">Mang vào chuyên ngành</h3>
+            <p class="text-sm text-ink/90 leading-relaxed">
+              Thử áp dụng vào việc học tiếng Anh, biên dịch và nghề nghiệp giáo viên sau này.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TRANG 2: DANH SÁCH DỰ ÁN ==================== -->
+    <section id="page-projects" class="page-view hidden space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-skyText/20 pb-6">
+        <div class="space-y-2">
+          <span class="inline-block px-3 py-1 rounded-full bg-cobaltRich text-white text-xs font-semibold">
+            MỤC LỤC DỰ ÁN &amp; BÀI TẬP
+          </span>
+          <h1 class="font-serif text-2xl sm:text-4xl font-bold text-ink">
+            Danh sách 6 bài thực hành
+          </h1>
+          <p class="text-sm sm:text-base text-ink/85 max-w-2xl">
+            Nhấp vào từng bài để xem trang chi tiết gồm <strong>Mục tiêu</strong>, <strong>các bước/nội dung thực hiện</strong> và <strong>kết luận tổng kết</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Grid 6 Dự Án Nổi Bật -->
+      <div id="projectsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <!-- Rendered via JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TRANG CON: CHI TIẾT BÀI 1 -> BÀI 6 ==================== -->
+    <section id="page-project-detail" class="page-view hidden space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <button onclick="navigateTo('projects')" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-cobaltRich text-white text-sm font-semibold hover:bg-blueAccent transition shadow-sm">
+          ← Quay lại danh sách 6 bài
+        </button>
+        <div id="detailQuickSwitcher" class="flex flex-wrap gap-1.5">
+          <!-- Quick lesson buttons rendered via JS -->
+        </div>
+      </div>
+
+      <div id="projectDetailContainer" class="flex flex-col">
+        <!-- Rendered via JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TRANG 3: TỔNG KẾT ==================== -->
+    <section id="page-summary" class="page-view hidden space-y-8">
+      <div class="rounded-2xl bg-cobaltRich text-white p-6 sm:p-9 shadow-md space-y-3">
+        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-white text-xs font-semibold">
+          TRANG TỔNG KẾT HÀNH TRÌNH
+        </span>
+        <h1 class="font-serif text-2xl sm:text-4xl font-bold">
+          Tổng kết quá trình xây dựng Portfolio
+        </h1>
+        <p class="text-white/90 text-sm sm:text-base max-w-3xl leading-relaxed">
+          Nhìn lại trải nghiệm, năng lực cốt lõi, điểm tâm đắc và những thử thách khi chuyển hóa toàn bộ bài thực hành học phần Nhập môn Công nghệ số và Trí tuệ Nhân tạo thành một portfolio hoàn chỉnh.
+        </p>
+      </div>
+
+      <!-- 1. Trải nghiệm và cảm nhận cá nhân -->
+      <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-3">
+        <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+          Trải nghiệm &amp; cảm nhận cá nhân
+        </span>
+        <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">
+          Từ người quen với chữ nghĩa đến chủ động làm việc cùng công nghệ
+        </h2>
+        <p class="text-sm sm:text-base text-ink/90 leading-relaxed">
+          Là sinh viên ngành Ngôn ngữ Anh, mình từng xem công nghệ số là chuyện của dân kỹ thuật. Quá trình thực hiện từng bài tập và tổng hợp thành cuốn portfolio gọn gàng giúp mình đọc lại toàn bộ hành trình từ đầu đến cuối: biết mình đang dùng công cụ nào, vì sao dùng, hiệu quả ra sao và đâu là những chỗ còn làm chưa tốt để tự rút kinh nghiệm.
+        </p>
+      </article>
+
+      <!-- 2. Kiến thức và kỹ năng quan trọng nhất -->
+      <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-5">
+        <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+          Kiến thức &amp; kỹ năng quan trọng nhất
+        </span>
+        <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">
+          Những năng lực cốt lõi tích lũy được
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">1. Quản lý tệp &amp; thư mục khoa học</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Đặt tên nhất quán, tạo cấu trúc thư mục rõ ràng, sao chép/di chuyển/khôi phục tệp để tránh mất bài hay nhầm phiên bản.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">2. Tìm kiếm &amp; thẩm định nguồn học thuật</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Khai thác nguồn uy tín, đánh giá độ tin cậy theo tác giả, cơ quan xuất bản, phương pháp, trích dẫn, tính cập nhật và trích dẫn Harvard.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">3. Thiết kế Prompt có cấu trúc</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Xác định rõ yêu cầu, bối cảnh người đọc, cấu trúc đầu ra và kiểm tra/điều chỉnh qua nhiều lượt thử nghiệm.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">4. Hợp tác trực tuyến hiệu quả</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Phối hợp nhóm qua Microsoft Planner, Google Docs, Google Drive và Google Meet với sự thống nhất cách dùng, phân công và theo dõi tiến độ.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">5. Sáng tạo nội dung với AI tạo sinh</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Kết hợp ChatGPT, DALL-E và Canva AI để phác thảo và minh họa, nhưng giữ vai trò quyết định, chỉnh sửa và mang dấu ấn cá nhân.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">6. Liêm chính học thuật &amp; an toàn số</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Nắm khung quy định về sử dụng AI có trách nhiệm, kiểm chứng thông tin, minh bạch phần hỗ trợ của AI và bảo vệ dữ liệu cá nhân.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Điểm tâm đắc nhất & Thách thức gặp phải -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-4">
+          <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+            Điểm tâm đắc nhất
+          </span>
+          <h2 class="font-serif text-xl font-bold text-ink">
+            Giữ sự tỉnh táo và tiếng nói của bản thân
+          </h2>
+          <ul class="space-y-2.5 text-sm text-ink/90 leading-relaxed list-disc pl-5">
+            <li>Chuyển từ dùng công cụ theo thói quen sang hiểu rõ công cụ nào phù hợp cho mục đích nào và vì sao.</li>
+            <li>Coi AI là người cộng tác gợi ý chứ không giao phó toàn bộ: tự viết lại, chọn lọc ví dụ gần gũi với sinh viên Việt Nam và chịu trách nhiệm với sản phẩm cuối cùng.</li>
+            <li>Xây dựng được bộ nguyên tắc cá nhân rõ ràng để áp dụng vào việc học tiếng Anh, biên dịch và định hướng nghề giáo viên sau này.</li>
+          </ul>
+        </article>
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-4">
+          <span class="inline-block px-3 py-1 rounded-md bg-navyDeep text-white text-xs font-semibold">
+            Những thách thức gặp phải
+          </span>
+          <h2 class="font-serif text-xl font-bold text-ink">
+            Thử sai, tinh chỉnh và kiểm soát chất lượng
+          </h2>
+          <ul class="space-y-2.5 text-sm text-ink/90 leading-relaxed list-disc pl-5">
+            <li>Khi prompt còn chung chung hoặc chưa đủ chi tiết, kết quả đầu ra dễ mơ hồ hoặc lệch mong muốn (như lần đầu tạo ảnh minh họa hay ảnh bìa cần sửa lệnh thêm để đạt kết quả đúng ý).</li>
+            <li>Nội dung AI gợi ý ban đầu thường rộng hoặc mang tính khuôn mẫu, đòi hỏi mất nhiều thời gian đối chiếu số liệu/nguồn và biên tập lại.</li>
+            <li>Trong làm việc nhóm trực tuyến, cần chủ động kiểm soát nhiều lượt chỉnh sửa trên tài liệu chung, quyền truy cập tệp và giữ kỷ luật tự học để không bị phụ thuộc vào AI.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-skyText/20 bg-pastelCard py-6 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-ink/80">
+      <p>Portfolio học tập — <strong>Nguyễn Thị Bảo Trâm</strong> • Ngôn ngữ Anh, ĐHQGHN</p>
+      <p class="font-medium text-skyText">Nhập môn Công nghệ số và Trí tuệ Nhân tạo</p>
+    </div>
+  </footer>
+
+  <script>
+    const PROJECTS_DATA = [
+      {
+        id: 'bai-1',
+        number: 'Bài 1',
+        title: 'Máy tính và các thiết bị ngoại vi',
+        subtitle: 'Thao tác cơ bản với tệp tin và thư mục',
+        summaryBadge: 'Quản lý tệp & thư mục',
+        images: [], // Thêm ảnh: { src: 'images/bai-1-1.png', caption: 'Chú thích' }
+        objective: "Biết tạo, đặt tên, sắp xếp, sao chép và sao lưu tệp tin theo một cấu trúc rõ ràng, để cần là tìm thấy ngay thay vì lục tìm trong thư mục rất nhiều file",
+        steps: [
+          {
+            title: "Mở File Explorer",
+            desc: "Nhấn tổ hợp phím Windows + E hoặc nhấp vào biểu tượng thư mục màu vàng trên thanh tác vụ.",
+            imgs: [{ src: "images/bai-1-buoc-1-1.png" }]
+          },
+          {
+            title: "Truy cập ổ đĩa/thư mục",
+            desc: "Ở cột bên trái, nhấp vào This PC, sau đó nhấp đúp vào một ổ đĩa không phải ổ hệ thống (ví dụ: ổ D: hoặc E:). Nếu chỉ có ổ C:, hãy vào thư mục Documents.",
+            imgs: [{ src: "images/bai-1-buoc-2-1.png" }]
+          },
+          {
+            title: "Tạo thư mục mới",
+            desc: "Nhấp chuột phải vào một khoảng trống -> chọn New -> Folder. Đặt tên thư mục là ThucHanh_hotensinhvien (ví dụ: ThucHanh_NguyenVanA). Nhấn Enter.",
+            imgs: [{ src: "images/bai-1-buoc-3-1.png" }, { src: "images/bai-1-buoc-3-2.png" }]
+          },
+          {
+            title: "Vào thư mục vừa tạo",
+            desc: "Nhấp đúp vào thư mục ThucHanh_NguyenVanA.",
+            imgs: [{ src: "images/bai-1-buoc-4-1.png" }]
+          },
+          {
+            title: "Tạo tệp tin văn bản",
+            desc: "Nhấp chuột phải vào khoảng trống -> New -> Text Document. Đặt tên là GhiChu.txt. Nhấn Enter.",
+            imgs: [{ src: "images/bai-1-buoc-5-1.png" }, { src: "images/bai-1-buoc-5-2.png" }]
+          },
+          {
+            title: "Đổi tên tệp tin",
+            desc: "Nhấp chuột phải vào tệp GhiChu.txt -> chọn Rename. Đổi tên thành GhiChuQuanTrong.txt. Nhấn Enter.",
+            imgs: [{ src: "images/bai-1-buoc-6-1.png" }, { src: "images/bai-1-buoc-6-2.png" }, { src: "images/bai-1-buoc-6-3.png" }]
+          },
+          {
+            title: "Tạo thư mục con",
+            desc: "Trong thư mục ThucHanh_NguyenVanA, nhấp chuột phải -> New -> Folder. Đặt tên là TaiLieu.",
+            imgs: [{ src: "images/bai-1-buoc-7-1.png" }, { src: "images/bai-1-buoc-7-2.png" }]
+          },
+          {
+            title: "Sao chép tệp tin (Copy & Paste)",
+            desc: "- Nhấp chuột phải vào tệp GhiChuQuanTrong.txt -> chọn Copy (hoặc chọn tệp rồi nhấn Ctrl + C).<br>- Nhấp đúp vào thư mục TaiLieu, nhấp chuột phải vào khoảng trống bên trong -> chọn Paste (hoặc nhấn Ctrl + V). Bây giờ bạn có một bản sao của tệp trong thư mục TaiLieu.",
+            imgs: [{ src: "images/bai-1-buoc-8-1.png" }, { src: "images/bai-1-buoc-8-2.png" }, { src: "images/bai-1-buoc-8-3.png" }]
+          },
+          {
+            title: "Di chuyển tệp tin (Cut & Paste)",
+            desc: "- Quay lại thư mục ThucHanh_NguyenVanA. Tạo một tệp mới tên là DiChuyen.txt.<br>- Nhấp chuột phải vào tệp DiChuyen.txt -> chọn Cut (hoặc chọn tệp rồi nhấn Ctrl + X).<br>- Nhấp đúp vào thư mục TaiLieu, nhấp chuột phải vào khoảng trống -> chọn Paste (hoặc nhấn Ctrl + V). Tệp gốc đã biến mất khỏi vị trí cũ và chỉ còn ở vị trí mới.",
+            imgs: [{ src: "images/bai-1-buoc-9-1.png" }, { src: "images/bai-1-buoc-9-2.png" }, { src: "images/bai-1-buoc-9-3.png" }, { src: "images/bai-1-buoc-9-4.png" }, { src: "images/bai-1-buoc-9-5.png" }]
+          },
+          {
+            title: "Xóa tệp tin",
+            desc: "Trong thư mục TaiLieu, nhấp chuột phải vào tệp GhiChuQuanTrong.txt -> chọn Delete. Tệp sẽ được chuyển vào Thùng rác (Recycle Bin).",
+            imgs: [{ src: "images/bai-1-buoc-10-1.png" }, { src: "images/bai-1-buoc-10-2.png" }]
+          },
+          {
+            title: "Xóa vĩnh viễn",
+            desc: "Chọn tệp DiChuyen.txt, nhấn giữ phím Shift và nhấn phím Delete. Một cảnh báo sẽ hiện ra. Nếu đồng ý, tệp sẽ bị xóa vĩnh viễn mà không qua Thùng rác.",
+            imgs: [{ src: "images/bai-1-buoc-11-1.png" }, { src: "images/bai-1-buoc-11-2.jpg" }, { src: "images/bai-1-buoc-11-3.png" }]
+          },
+          {
+            title: "Khôi phục từ Thùng rác (Tùy chọn)",
+            desc: "Tìm biểu tượng Recycle Bin trên màn hình nền, nhấp đúp để mở. Tìm tệp GhiChuQuanTrong.txt đã xóa, nhấp chuột phải vào nó và chọn Restore. Tệp sẽ quay trở lại vị trí ban đầu.",
+            imgs: [{ src: "images/bai-1-buoc-12-1.png" }, { src: "images/bai-1-buoc-12-2.png" }, { src: "images/bai-1-buoc-12-3.png" }]
+          }
+        ],
+        conclusion: 'Sau bài này, mình hiểu rằng quản lý tệp là nền tảng của mọi công việc số. Một cách đặt tên nhất quán và một hệ thống thư mục hợp lý giúp tiết kiệm nhiều thời gian hơn mình tưởng, đồng thời giảm nguy cơ mất bài hay nhầm phiên bản. Mình sẽ duy trì thói quen này cho các bài tập về sau.'
+      },
+      {
+        id: 'bai-2',
+        number: 'Bài 2',
+        title: 'Khai thác dữ liệu và thông tin',
+        subtitle: 'Tìm kiếm và đánh giá thông tin học thuật',
+        summaryBadge: '10 nguồn & xếp hạng A–D',
+        images: [], // Thêm ảnh: { src: 'images/bai-1-1.png', caption: 'Chú thích' }
+        objective: "Biết dùng từ khóa và các nguồn học thuật để tìm tài liệu, đồng thời có tiêu chí để phân biệt nguồn đáng tin với nguồn cần xem xét",
+        steps: [
+          {
+            title: "1. Chọn một chủ đề liên quan đến ngành học&nbsp;",
+            desc: "- Vì em là sinh viên ngành Ngôn ngữ Anh, khoa Ngôn ngữ và văn hóa Anh nên em xin phép lựa chọn chủ đề: The Impact of Social Media on English Language Learning Among University Students - Ảnh hưởng của mạng xã hội đến việc học tiếng Anh của sinh viên đại học.+ Phạm vi nghiên cứu: Tập trung vào nghiên cứu việc sử dụng TikTok, YouTube và Facebook vào việc học từ vựng, cải thiện kỹ năng nghe, phát âm đã hỗ trợ việc học tập tiếng Anh của sinh viên đại học như thế nào"
+          },
+          {
+            title: "Thực hiện tìm kiếm thông tin từ các nguồn&nbsp;",
+            desc: "Thu thập 10 tài liệu tham khảo (gồm các bài báo khoa học và nghiên cứu tổng quan/thực nghiệm) về tác động và việc sử dụng mạng xã hội trong học tiếng Anh.Các nguồn có thể tìm kiếm:&nbsp;<br>● Cơ sở dữ liệu học thuật (Google Scholar, Microsoft Academic, CSDL của thư viện trường)<br>● Tạp chí khoa học chuyên ngành: Cambridge University, ScienceDirect<br>● Sách chuyên khảo<br>● Các nguồn mở trên internet"
+          },
+          {
+            title: "Đánh giá độ tin cậy của mỗi nguồn thông tin dựa trên các tiêu chí: tác giả, cơ quan xuất bản, phương pháp nghiên cứu, trích dẫn, tính cập nhật",
+            desc: "Phân tích từng nguồn theo tiêu chí tác giả, cơ quan xuất bản, phương pháp nghiên cứu, trích dẫn và tính cập nhật; xếp hạng theo thang A – D với thứ tự độ tin cậy: 1 - 4 - 6 - 10 - 3 - 7 - 8 - 9 - 2 - 5.",
+            imgs: [{ src: "images/bai-2-buoc-3-1.jpg" }, { src: "images/bai-2-buoc-3-2.jpg" }, { src: "images/bai-2-buoc-3-3.jpg" }]
+          },
+          {
+            title: "Tổng hợp danh mục tài liệu tham khảo theo định dạng Harvard",
+            desc: "Trình bày thông tin tác giả, năm/giai đoạn xuất bản, tên công trình, nhà xuất bản/tạp chí và đường dẫn nguồn theo chuẩn Harvard.",
+            imgs: [{ src: "images/bai-2-buoc-4-1.jpg" }, { src: "images/bai-2-buoc-4-2.jpg" }]
+          }
+        ],
+        conclusion: 'Tìm được thông tin chưa đủ, quan trọng hơn là biết nó đến từ đâu, do ai viết và có còn phù hợp hay không. Mình học được cách xem xét tác giả, thời điểm xuất bản và bằng chứng đi kèm trước khi dùng một nguồn. Với ngành Ngôn ngữ Anh, kỹ năng này giúp mình chọn tài liệu tham khảo chắc chắn hơn.'
+      },
+      {
+        id: 'bai-3',
+        number: 'Bài 3',
+        title: 'Tổng quan về trí tuệ nhân tạo',
+        subtitle: 'Viết Prompt hiệu quả cho các tác vụ học tập',
+        summaryBadge: '3 tác vụ • 3 cấp độ Prompt',
+        images: [], // Thêm ảnh: { src: 'images/bai-1-1.png', caption: 'Chú thích' }
+        objective: "Biết đặt yêu cầu cho AI một cách rõ ràng, có bối cảnh, mục đích và định dạng đầu ra mong muốn, rồi điều chỉnh qua nhiều lượt để có kết quả sát nhu cầu.&nbsp;Trong bài tập của mình em lựa chọn 3 tác vụ học tập:&nbsp;<br>+ Tóm tắt 1 bài đọc<br>+ Giải thích một khái niệm&nbsp;<br>+ Tạo bộ câu hỏi ôn tập<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Khung nguyên tắc áp dụng: mô hình CLEAR<br>Ba mức prompt trong bài được xây dựng theo hướng tăng dần và tiến hóa về độ rõ ràng và ngữ cảnh, bám sát mô hình CLEAR (Context, Role, Explicit instruction, Audience, Refine) và các kỹ thuật của Chương 3: zero-shot, role prompting, structured output và chain-of-thought (suy nghĩ từng bước).<br>C – Context (Bối cảnh): Cung cấp thông tin về hoàn cảnh, tình huống hoặc vấn đề đang được đề cập để AI hiểu rõ yêu cầu.<br>L – Role (Vai trò): Xác định vai trò hoặc chuyên môn mà AI cần đảm nhận để đưa ra câu trả lời phù hợp.<br>E – Explicit Instruction (Chỉ dẫn tường minh): Nêu rõ những nhiệm vụ, yêu cầu và cách thức AI cần thực hiện.<br>A – Audience (Đối tượng): Xác định đối tượng tiếp nhận nội dung để AI điều chỉnh ngôn ngữ, cách diễn đạt và mức độ thông tin phù hợp.<br>R – Refine (Tinh chỉnh): Tiếp tục bổ sung, điều chỉnh yêu cầu dựa trên kết quả nhận được để câu trả lời ngày càng sát với mong muốn.",
+        steps: [
+          {
+            title: "Thực hiện tác vụ 1: Tóm tắt bài đọc về Teamwork",
+            desc: "- Tóm tắt một bài đọc/tài liệu học thuật: Tóm tắt bài đọc về TeamworkLink bài đọc: https://www.edutopia.org/article/effective-strategy-group-work-school?utm_source=chatgpt.com<br>- Prompt cơ bản: Hãy tóm tắt bài đọc tôi vừa gửi bằng bài viết khoảng 200 từ bằng tiếng Việt.[Link bài đọc]<br>- Prompt cải tiến:<br>Hãy đóng vai một trợ lý học thuật và tóm tắt tài liệu sau với yêu cầu dưới đây:<br>+ Xác định chủ đề và mục đích chính của tài liệu.<br>+ Trình bày hệ thống luận điểm chính + các ý phụ, làm nổi bật các ý chính<br>+ Sử dụng tiếng Việt rõ ràng, dễ hiểu.<br>+ Độ dài khoảng 200 từ.<br>+ Trình bày thành 1 đoạn văn theo cấu trúc: Chủ đề chính – Các luận điểm – Kết luận.<br>[Link bài đọc]<br>- Prompt nâng cao:<br>Bạn là một chuyên gia trong việc nghiên cứu và tổng hợp tài liệu học tập, tài liệu khoa học cho sinh viên.<br>Phân tích và tóm tắt tài liệu sau thành một bản tóm tắt dưới dạng 1 đoạn văn khoảng 200 từ bằng tiếng Việt, đáp ứng đủ các tiêu chí dưới đây:<br>+ Xác định vấn đề nghiên cứu, mục tiêu và thông điệp cốt lõi mà tài liệu mang lại cho người đọc, đặc biệt là với sinh viên<br>+ Phân loại các luận điểm theo mức độ quan trọng bằng một bảng biểu.<br>+ Phân biệt rõ ý kiến của tác giả và những kết quả được tài liệu chứng minh.<br>+ Đảm bảo tính chính xác, khách quan và liên kết logic.<br>Trước khi hoàn thành, hãy tự kiểm tra bản tóm tắt theo các tiêu chí: tính đầy đủ, chính xác, dễ hiểu và không bổ sung thông tin không có trong nguồn. Trình bày theo cấu trúc 3 phần: Câu chủ đề – Các luận điểm – Kết luận.<br>[Link bài đọc]",
+            imgs: [{ src: "images/bai-3-buoc-1-1.jpg" }, { src: "images/bai-3-buoc-1-2.jpg" }, { src: "images/bai-3-buoc-1-3.jpg" }, { src: "images/bai-3-buoc-1-4.jpg" }, { src: "images/bai-3-buoc-1-5.jpg" }, { src: "images/bai-3-buoc-1-6.jpg" }]
+          },
+          {
+            title: "Thực hiện tác vụ 2: Giải thích khái niệm Conflict Resolution (Giải quyết xung đột)",
+            desc: "- Prompt cơ bản: Hãy giải thích khái niệm Conflict Resolution bằng tiếng Việt một cách dễ hiểu và đưa ra ví dụ minh họa.- Prompt cải tiến:<br>Hãy giải thích khái niệm Conflict Resolution (Giải quyết xung đột) trong môi trường làm việc nhóm dành cho sinh viên đại học đáp ứng các yêu cầu sau:<br>+ Đưa ra định nghĩa rõ ràng và dễ hiểu.<br>+ Trình bày những nguyên nhân dẫn đến xung đột trong nhóm.<br>+ Đề xuất một số phương pháp giải quyết xung đột hiệu quả.<br>+ Đưa ra một ví dụ thực tế trong quá trình sinh viên thực hiện bài tập nhóm.<br>+ Sử dụng tiếng Việt đơn giản, trình bày logic, ngắn gọn, súc tích, dễ hiểu<br>- Prompt nâng cao:<br>Bạn là một giảng viên đại học chuyên về kỹ năng làm việc nhóm và quản lý xung đột. Hãy giải thích khái niệm Conflict Resolution (Giải quyết xung đột) cho sinh viên năm nhất theo cách khoa học nhưng gần gũi và dễ hiểu, đảm bảo các tiêu chí sau<br>+ Đưa ra định nghĩa chính xác về Conflict Resolution trong môi trường làm việc nhóm.<br>+ Phân tích 3 nguyên nhân phổ biến gây ra xung đột giữa các thành viên.<br>+ Giải thích vai trò của kỹ năng giải quyết xung đột đối với sự hợp tác và hiệu quả hoạt động của nhóm.<br>+ Trình bày 3–4 phương pháp giải quyết xung đột, kèm giải thích ngắn gọn về cách áp dụng.<br>+ Phân tích một tình huống thực tế trong đó các thành viên bất đồng về ý tưởng, cách phân chia nhiệm vụ hoặc tiến độ hoàn thành bài tập nhóm. Đưa ra cách giải quyết phù hợp và giải thích lý do lựa chọn.<br>+ Đảm bảo nội dung có tính chính xác, logic và phù hợp với trình độ sinh viên năm nhất. Sử dụng ngôn ngữ dễ hiểu, kết hợp kiến thức lý thuyết với ví dụ thực tế. Cuối cùng, đưa ra một câu hỏi tình huống ngắn để kiểm tra khả năng vận dụng kiến thức của người học.<br>+ Trình bày đầy đủ, chi tiết, logic nhưng vẫn súc tích, dễ hiểu",
+            imgs: [{ src: "images/bai-3-buoc-2-1.jpg" }, { src: "images/bai-3-buoc-2-2.jpg" }, { src: "images/bai-3-buoc-2-3.jpg" }, { src: "images/bai-3-buoc-2-4.jpg" }, { src: "images/bai-3-buoc-2-5.jpg" }, { src: "images/bai-3-buoc-2-6.jpg" }, { src: "images/bai-3-buoc-2-7.jpg" }, { src: "images/bai-3-buoc-2-8.jpg" }, { src: "images/bai-3-buoc-2-9.jpg" }, { src: "images/bai-3-buoc-2-10.jpg" }, { src: "images/bai-3-buoc-2-11.jpg" }]
+          },
+          {
+            title: "Thực hiện tác vụ 3: Tạo bộ câu hỏi ôn tập về chủ đề effective teamwork",
+            desc: "- Prompt cơ bản: Hãy tạo 10 câu hỏi trắc nghiệm về chủ đề Effective Teamwork dành cho sinh viên đại học, kèm đáp án.- Prompt cải tiến:<br>Bạn là giảng viên đại học đang thiết kế tài liệu ôn tập về chủ đề Effective Teamwork. Hãy tạo bộ 10 câu hỏi ôn tập với các yêu cầu dưới đây:<br>+ 2 câu nhận biết kiến thức cơ bản.<br>+ 3 câu thông hiểu về các nguyên tắc làm việc nhóm.<br>+ 5 câu vận dụng vào tình huống thực tế.<br>+ Kết hợp câu hỏi trắc nghiệm và câu hỏi tình huống.<br>+ Cung cấp đáp án và giải thích ngắn gọn cho từng câu.<br>- Prompt nâng cao:<br>Bạn là giảng viên đại học đang muốn thực hiện một dự án khảo sát với đối tượng sinh viên. Hãy xây dựng một bộ câu hỏi ôn tập có tính hệ thống về chủ đề Effective Teamwork dành cho sinh viên năm nhất.<br>Mục tiêu: Không chỉ kiểm tra khả năng ghi nhớ mà còn đánh giá mức độ hiểu và khả năng vận dụng kiến thức.<br>Yêu cầu:<br>+ Tạo 10 câu hỏi, chia thành 3 cấp độ:<br>2 câu nhận biết kiến thức cơ bản.<br>3 câu thông hiểu về các nguyên tắc làm việc nhóm.<br>5 câu vận dụng vào tình huống thực tế.<br>+ Sử dụng nhiều dạng câu hỏi: trắc nghiệm 4 lựa chọn, đúng/sai và tình huống thực tế.<br>+ Với mỗi câu trắc nghiệm, chỉ có một đáp án đúng và các phương án nhiễu phải hợp lý.<br>+ Với câu hỏi tình huống, xây dựng bối cảnh gần gũi với hoạt động học tập nhóm của sinh viên.<br>+ Cung cấp đáp án chi tiết kèm giải thích rõ ràng, dễ hiểu.<br>Hãy kiểm tra tính chính xác, tính đa dạng và mức độ phù hợp của bộ câu hỏi trước khi đưa ra kết quả.&nbsp;",
+            imgs: [{ src: "images/bai-3-buoc-3-1.jpg" }, { src: "images/bai-3-buoc-3-2.jpg" }, { src: "images/bai-3-buoc-3-3.jpg" }, { src: "images/bai-3-buoc-3-4.jpg" }, { src: "images/bai-3-buoc-3-5.jpg" }, { src: "images/bai-3-buoc-3-6.jpg" }, { src: "images/bai-3-buoc-3-7.jpg" }, { src: "images/bai-3-buoc-3-8.jpg" }, { src: "images/bai-3-buoc-3-9.jpg" }, { src: "images/bai-3-buoc-3-10.jpg" }, { src: "images/bai-3-buoc-3-11.jpg" }, { src: "images/bai-3-buoc-3-12.jpg" }, { src: "images/bai-3-buoc-3-13.jpg" }, { src: "images/bai-3-buoc-3-14.jpg" }, { src: "images/bai-3-buoc-3-15.jpg" }, { src: "images/bai-3-buoc-3-16.jpg" }, { src: "images/bai-3-buoc-3-17.jpg" }, { src: "images/bai-3-buoc-3-18.jpg" }, { src: "images/bai-3-buoc-3-19.jpg" }, { src: "images/bai-3-buoc-3-20.jpg" }, { src: "images/bai-3-buoc-3-21.jpg" }, { src: "images/bai-3-buoc-3-22.jpg" }, { src: "images/bai-3-buoc-3-23.jpg" }, { src: "images/bai-3-buoc-3-24.jpg" }]
+          },
+          {
+            title: "So sánh kết quả giữa 3 mức độ prompt &amp; Phân tích nguyên nhân hiệu quả &amp; đúc kết nguyên tắc viết Prompt",
+            desc: "Phân tích sự khác biệt về kết quả ở 3 mức độ Prompt, xác định các yếu tố ảnh hưởng đến hiệu quả và rút ra 4 nguyên tắc xây dựng Prompt: rõ ràng, đầy đủ bối cảnh, cụ thể về đầu ra và liên tục kiểm tra, điều chỉnh.",
+            imgs: [{ src: "images/bai-3-buoc-4-1.jpg" }, { src: "images/bai-3-buoc-4-2.jpg" }]
+          }
+        ],
+        conclusion: 'Chất lượng câu trả lời phụ thuộc rất nhiều vào chất lượng câu hỏi. Một prompt mơ hồ cho ra kết quả chung chung, còn prompt nêu rõ vai trò, yêu cầu và giới hạn thì hữu ích hơn hẳn. Mình nhận ra việc viết prompt cũng là luyện cách diễn đạt và tư duy mạch lạc, điều rất gần với việc học ngôn ngữ.'
+      },
+      {
+        id: 'bai-4',
+        number: 'Bài 4',
+        title: 'Giao tiếp và hợp tác trong môi trường số',
+        subtitle: 'Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm',
+        summaryBadge: '4 công cụ làm việc nhóm',
+        images: [], // Thêm ảnh: { src: 'images/bai-1-1.png', caption: 'Chú thích' }
+        objective: 'Biết dùng các công cụ làm việc chung như tài liệu chia sẻ, bảng phân công và kênh trao đổi để cả nhóm cùng cập nhật, theo dõi tiến độ và hạn chế chồng chéo.',
+        steps: [
+          {
+            title: "Quản lý dự án & tiến độ với Microsoft Planner",
+            desc: "Truy cập bảng kế hoạch chung, phân chia nhiệm vụ, theo dõi thời hạn hoàn thành, cập nhật trạng thái (bắt đầu, đang tiến hành, đã hoàn thành), quan sát tiến độ nhóm và ưu tiên công việc sắp đến hạn."
+          },
+          {
+            title: "Đồng soạn thảo và chỉnh sửa tài liệu trên Google Docs",
+            desc: "Soạn thảo phần được phân công trên tài liệu chung, kiểm tra sự liên kết giữa các phần, sửa diễn đạt/chính tả, dùng tính năng nhận xét và đối chiếu các thay đổi để thống nhất bản cuối."
+          },
+          {
+            title: "Lưu trữ, phân loại và chia sẻ tệp qua Google Drive",
+            desc: "Tổ chức tài liệu vào đúng thư mục theo chủ đề/nhiệm vụ, đặt tên tệp rõ ràng, đồng bộ trên nhiều thiết bị và kiểm tra quyền truy cập để thành viên phối hợp thuận lợi."
+          },
+          {
+            title: "Trao đổi và điều phối nhóm qua Google Meet",
+            desc: "Kết hợp kênh họp trực tuyến cùng bảng nhiệm vụ và tài liệu chia sẻ để trao đổi ý tưởng, làm rõ điểm chưa thống nhất và giữ nhịp độ phối hợp nhóm."
+          }
+        ],
+        conclusion: 'Công cụ tốt chỉ phát huy khi nhóm thống nhất cách dùng. Mình thấy việc phân công rõ ràng, ghi chú thay đổi và nhắc hạn đều đặn quan trọng không kém bản thân công cụ. Làm việc trực tuyến giúp nhóm linh hoạt về thời gian, nhưng cũng đòi hỏi mỗi người chủ động và giao tiếp rõ ràng hơn.'
+      },
+      {
+        id: 'bai-5',
+        number: 'Bài 5',
+        title: 'Sáng tạo nội dung số',
+        subtitle: 'Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung',
+        summaryBadge: 'ChatGPT • DALL-E • Canva AI',
+        images: [], // Thêm ảnh: { src: 'images/bai-1-1.png', caption: 'Chú thích' }
+        objective: 'Biết tận dụng AI tạo sinh để lên ý tưởng, phác thảo và hoàn thiện sản phẩm như văn bản, hình ảnh hay video, nhưng vẫn giữ vai trò quyết định về nội dung và phong cách.',
+        steps: [
+          {
+            title: "Xác định dự án sáng tạo nội dung",
+            desc: "Xây dựng bài viết “3 cách dùng AI cho việc học mà không bị phụ thuộc” (800–1.000 từ) cho học sinh lớp 12 và sinh viên năm 1, gồm phần văn bản và hình ảnh minh họa/ảnh bìa."
+          },
+          {
+            title: "Phối hợp ChatGPT, DALL-E và Canva AI trong quy trình",
+            desc: "Dùng ChatGPT lập dàn ý và viết nháp; dùng DALL-E tạo ảnh minh họa theo phong cách phẳng, tông xanh lá (tinh chỉnh lệnh để rõ nét, sát đối tượng); dùng Canva AI tạo ảnh bìa/infographic (điều chỉnh lệnh sau khi lần đầu ra dàn ý chữ)."
+          },
+          {
+            title: "Hoàn thiện sản phẩm & biên tập bằng dấu ấn cá nhân",
+            desc: "Chuyển từ “làm từ con số không” sang “chọn lọc và chỉnh sửa”: viết lại phần mở bài, bổ sung trải nghiệm cá nhân, thêm ví dụ sát đời sống học sinh/sinh viên Việt Nam và kiểm chứng thông tin."
+          },
+          {
+            title: "Đánh giá ưu/hạn chế của AI & các vấn đề đạo đức",
+            desc: "Phân tích điểm mạnh/hạn chế của từng công cụ và đảm bảo 5 khía cạnh: tính minh bạch, tính chính xác/kiểm chứng số liệu, bản quyền & tính nguyên bản, quyền riêng tư dữ liệu, tránh định kiến & sự phụ thuộc."
+          }
+        ],
+        conclusion: 'AI giúp mình khởi động nhanh và có thêm nhiều hướng để chọn, nhưng sản phẩm đầu tiên hiếm khi dùng được ngay. Phần chỉnh sửa, chọn lọc và kiểm tra lại mới tạo nên giá trị của mình. Mình coi AI là một người cộng tác để gợi ý, còn ý tưởng và trách nhiệm với sản phẩm vẫn thuộc về mình.'
+      },
+      {
+        id: 'bai-6',
+        number: 'Bài 6',
+        title: 'An toàn và liêm chính học thuật trong môi trường số',
+        subtitle: 'Sử dụng AI có trách nhiệm trong học tập và nghiên cứu',
+        summaryBadge: 'Thông tư 49/2026 & QĐ 3499/ĐHQGHN',
+        images: [], // Thêm ảnh: { src: 'images/bai-1-1.png', caption: 'Chú thích' }
+        objective: 'Hiểu các nguyên tắc về trung thực học thuật, bảo mật thông tin cá nhân và việc ghi nhận nguồn khi dùng AI, để biết dùng công cụ này đúng chỗ, đúng mức.',
+        steps: [
+          {
+            title: "Nghiên cứu chính sách ĐHQGHN & khung quy định của Bộ GD&ĐT",
+            desc: "Tìm hiểu chủ trương học AI và công nghệ số từ năm nhất tại ĐHQGHN (Quyết định 3499/QĐ-ĐHQGHN ngày 07/07/2025, học phần VNU1001 3 tín chỉ, 7 module, đánh giá 10% – 30% – 60%) và Thông tư 49/2026/TT-BGDĐT (tháng 7/2026) về vai trò hỗ trợ của AI, các hành vi vi phạm liêm chính học thuật và quy định nội bộ của cơ sở đào tạo."
+          },
+          {
+            title: "Thực hành nhiệm vụ viết bài luận (~300 từ) có hỗ trợ của AI",
+            desc: "Dùng ChatGPT gợi ý các yếu tố cần đề cập và lập dàn ý chi tiết về sử dụng AI có trách nhiệm; chủ động chọn lọc, tự viết nội dung và đối chiếu thông tin thay vì sao chép nguyên bản."
+          },
+          {
+            title: "Xây dựng bộ nguyên tắc cá nhân về sử dụng AI có trách nhiệm",
+            desc: "Thiết lập 6 nguyên tắc: chỉ dùng AI tham khảo/ý tưởng (không giao phó toàn bộ); kiểm chứng thông tin với nguồn đáng tin cậy; tự xây dựng nội dung bằng kiến thức và quan điểm cá nhân; minh bạch và tuân thủ quy định; không thay thế quá trình tự học & tư duy phản biện; bảo vệ thông tin cá nhân."
+          },
+          {
+            title: "Tổng hợp và trực quan hóa thông điệp qua Infographic",
+            desc: "Hệ thống hóa các điểm chính về sử dụng AI có trách nhiệm và liêm chính học thuật thành sản phẩm infographic trực quan."
+          }
+        ],
+        conclusion: 'AI có thể sai, thiên lệch hoặc bịa nguồn, nên mình luôn cần kiểm chứng trước khi dùng. Mình cũng nhận ra phải minh bạch về phần AI hỗ trợ và không nộp thứ mình chưa hiểu như bài của chính mình. Dùng AI có trách nhiệm là để học tốt hơn, không phải để né việc học.'
+      }
+    ];
+
+    const PAGE_KEYS = ['intro', 'projects', 'summary', ...PROJECTS_DATA.map(p => p.id)];
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let currentPage = 'intro';
+    let currentProjectId = PROJECTS_DATA[0].id;
+    let revealEls = [];
+    let lenis = null;
+
+    /* ---------- Dropdown / menu danh sách bài ---------- */
+    function renderProjectMenus() {
+      document.getElementById('projectsDropdown').innerHTML = PROJECTS_DATA.map((p, i) => `
+        <a href="#${p.id}" onclick="document.activeElement && document.activeElement.blur()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pastelCard transition">
+          <span class="w-8 h-8 shrink-0 rounded-lg bg-cobaltRich text-white text-sm font-bold flex items-center justify-center">${i + 1}</span>
+          <span class="text-sm font-semibold text-ink leading-snug">${p.number}: ${p.title}</span>
+        </a>
+      `).join('');
+
+      document.getElementById('mobileProjectLinks').innerHTML = PROJECTS_DATA.map(p => `
+        <a href="#${p.id}" onclick="toggleMobileMenu()" class="block px-3 py-1.5 rounded-lg text-sm text-ink/90 hover:bg-cobaltRich hover:text-white transition">
+          ${p.number}: ${p.title}
+        </a>
+      `).join('');
+    }
+
+    /* ---------- Trang danh sách: thẻ vuông bo góc, tên bài là liên kết ---------- */
+    function renderProjectsGrid() {
+      const grid = document.getElementById('projectsGrid');
+      grid.innerHTML = PROJECTS_DATA.map((p, idx) => `
+        <article class="project-card relative aspect-square min-h-[17rem] rounded-[2rem] bg-pastelCard border border-skyText/20 p-6 sm:p-7 flex flex-col justify-between shadow-sm overflow-hidden">
+          <div class="flex items-start justify-between gap-3">
+            <span class="project-num font-serif text-5xl sm:text-6xl font-bold leading-none text-skyText/25">0${idx + 1}</span>
+            <span class="text-[11px] font-semibold text-skyText bg-pastelBg px-2.5 py-1 rounded-full border border-skyText/20 text-right max-w-[60%] leading-snug">
+              ${p.summaryBadge}
+            </span>
+          </div>
+
+          <div class="space-y-2">
+            <h2 class="font-serif text-lg sm:text-xl font-bold text-ink leading-snug">
+              <a href="#${p.id}" class="stretched-link hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-blueAccent rounded">${p.title}</a>
+            </h2>
+            <p class="text-xs font-semibold text-blueMuted leading-snug">${p.subtitle}</p>
+          </div>
+
+          <div class="pt-3 border-t border-skyText/20 flex items-center justify-between text-sm font-bold text-skyText">
+            <span>${p.number} · Xem chi tiết</span>
+            <span class="card-arrow text-base">→</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    /* ---------- Trang chi tiết ---------- */
+    /* Ô ảnh dưới mỗi bước.
+       Cách 1 (tự động): đặt ảnh vào thư mục images/ với tên bai-1-buoc-1.png (hoặc .jpg/.jpeg/.webp).
+       Cách 2 (nhiều ảnh cho 1 bước): thêm vào bước đó  imgs: [{ src: 'images/a.png', caption: '...' }, ...]
+       Chưa có ảnh thì hiện ô trống có viền nét đứt. */
+    const IMG_EXTS = ['png', 'jpg', 'jpeg', 'webp'];
+    function imgFallback(el) {
+      const i = Number(el.dataset.try) + 1;
+      if (i < IMG_EXTS.length) { el.dataset.try = i; el.src = el.dataset.base + '.' + IMG_EXTS[i]; }
+      else { el.closest('[data-slot]').classList.add('is-empty'); }
+    }
+    function renderStepSlot(project, step, index) {
+      if (step.imgs && step.imgs.length) {
+        return `<div class="grid grid-cols-1 gap-3">${step.imgs.map(img => `
+          <figure class="rounded-xl overflow-hidden bg-white border border-skyText/20">
+            <img src="${img.src}" alt="${img.caption || step.title}" loading="lazy" class="w-full h-auto block" />
+            ${img.caption ? `<figcaption class="px-4 py-2 text-xs font-medium text-blueMuted">${img.caption}</figcaption>` : ''}
+          </figure>`).join('')}</div>`;
+      }
+      const base = `images/${project.id}-buoc-${index + 1}`;
+      return `
+        <figure data-slot class="img-slot is-empty rounded-xl overflow-hidden bg-white border border-skyText/20">
+          <img data-base="${base}" data-try="0" src="${base}.png" alt="Ảnh minh họa: ${step.title}" loading="lazy"
+               onload="this.closest('[data-slot]').classList.remove('is-empty')" onerror="imgFallback(this)" />
+          <div class="slot-empty border-2 border-dashed border-skyText/40 rounded-xl py-8 px-4 text-center text-xs sm:text-sm text-blueMuted">
+            Ô chèn ảnh — ${project.number}, bước ${index + 1}
+          </div>
+        </figure>`;
+    }
+
+    function renderProjectDetail(projectId) {
+      currentProjectId = projectId;
+      const project = PROJECTS_DATA.find(item => item.id === projectId) || PROJECTS_DATA[0];
+
+      document.getElementById('detailQuickSwitcher').innerHTML = PROJECTS_DATA.map(p => {
+        const active = p.id === project.id;
+        return `
+          <a href="#${p.id}" class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${
+            active
+              ? 'bg-navyDeep text-white shadow-sm'
+              : 'bg-pastelCard text-skyText hover:bg-pastelHover border border-skyText/20'
+          }">${p.number}</a>
+        `;
+      }).join('');
+
+      // Khoảng cách 3 dòng (3 × 1,625rem) giữa Mục tiêu → nội dung giữa → Tổng kết
+      const spacer = '<div class="spacer" aria-hidden="true" style="height:4.875rem"></div>';
+
+      document.getElementById('projectDetailContainer').innerHTML = `
+        <div class="rounded-2xl bg-cobaltRich text-white p-6 sm:p-8 shadow-md space-y-2 mb-6">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-white/15 text-xs font-semibold">${project.number}</span>
+            <span class="text-xs text-white/85">${project.subtitle}</span>
+          </div>
+          <h1 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold">${project.title}</h1>
+        </div>
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-3">
+          <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+            1. Mục tiêu của bài
+          </span>
+          <p class="text-sm sm:text-base text-ink font-medium leading-relaxed">
+            ${project.objective}
+          </p>
+        </article>
+
+        ${spacer}
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+              2. Các bước thực hiện bài tập
+            </span>
+            <span class="text-xs font-semibold text-blueMuted">${project.steps.length} bước / phần nội dung</span>
+          </div>
+
+          <div class="space-y-4">
+            ${project.steps.map((step, index) => `
+              <div class="rounded-xl bg-pastelBg border border-skyText/20 p-4 sm:p-5 flex gap-4 items-start">
+                <div class="w-8 h-8 rounded-lg bg-cobaltRich text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">
+                  ${index + 1}
+                </div>
+                <div class="space-y-1 min-w-0 flex-1">
+                  <h3 class="font-bold text-ink text-sm sm:text-base">${step.title}</h3>
+                  <p class="text-sm text-ink/85 leading-relaxed">${step.desc}</p>
+                  <div class="pt-3">${renderStepSlot(project, step, index)}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </article>
+
+        ${spacer}
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-3">
+          <span class="inline-block px-3 py-1 rounded-md bg-navyDeep text-white text-xs font-semibold">
+            3. Tổng kết bài học
+          </span>
+          <p class="text-sm sm:text-base text-ink/90 leading-relaxed">
+            ${project.conclusion}
+          </p>
+        </article>
+      `;
+    }
+
+    /* ---------- Điều hướng bằng hash: #intro, #projects, #bai-1 … #bai-6, #summary ---------- */
+    function showPage(key) {
+      if (!PAGE_KEYS.includes(key)) key = 'intro';
+      let pageKey = key;
+      if (key.startsWith('bai-')) {
+        renderProjectDetail(key);
+        pageKey = 'project-detail';
+      }
+      currentPage = pageKey;
+
+      document.querySelectorAll('.page-view').forEach(el => el.classList.add('hidden'));
+      const targetMap = {
+        'intro': 'page-intro',
+        'projects': 'page-projects',
+        'project-detail': 'page-project-detail',
+        'summary': 'page-summary'
+      };
+      document.getElementById(targetMap[pageKey]).classList.remove('hidden');
+
+      const navGroup = pageKey === 'project-detail' ? 'projects' : pageKey;
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.className = btn.dataset.nav === navGroup
+          ? 'nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition bg-cobaltRich text-white shadow-sm'
+          : 'nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition text-ink hover:bg-pastelCard';
+      });
+
+      if (lenis) lenis.scrollTo(0, { immediate: true }); else window.scrollTo(0, 0);
+      collectReveal();
+    }
+
+    function navigateTo(key) {
+      if (location.hash === '#' + key) showPage(key);
+      else location.hash = key;
+    }
+    function openProjectDetail(projectId) { navigateTo(projectId); }
+    window.addEventListener('hashchange', () => showPage(location.hash.slice(1)));
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    /* ---------- Hiệu ứng hiện dần theo tốc độ cuộn ---------- */
+    function collectReveal() {
+      const page = document.querySelector('.page-view:not(.hidden)');
+      const set = new Set();
+      page.querySelectorAll(':scope > *, :scope > .grid > *, #projectsGrid > *, #projectDetailContainer > *').forEach(el => {
+        if (el.id === 'projectDetailContainer' || el.classList.contains('spacer')) return;
+        set.add(el);
+      });
+      revealEls = [...set];
+      revealEls.forEach(el => el.setAttribute('data-reveal', ''));
+      updateReveal();
+    }
+
+    function updateReveal() {
+      const vh = window.innerHeight;
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      for (const el of revealEls) {
+        if (prefersReduced) { el.style.opacity = 1; el.style.translate = 'none'; continue; }
+        const top = el.getBoundingClientRect().top;
+        let p = Math.min(1, Math.max(0, (vh * 0.98 - top) / (vh * 0.32)));
+        if (atBottom) p = 1;
+        const eased = 1 - Math.pow(1 - p, 2);
+        el.style.opacity = eased.toFixed(3);
+        el.style.translate = `0 ${((1 - eased) * 48).toFixed(1)}px`;
+      }
+    }
+
+    /* ---------- Cuộn mượt (Lenis) + vòng lặp cập nhật hiệu ứng ---------- */
+    if (window.Lenis && !prefersReduced) {
+      lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    }
+    function frame(time) {
+      if (lenis) lenis.raf(time);
+      updateReveal();
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+
+    // Khởi tạo giao diện
+    renderProjectMenus();
+    renderProjectsGrid();
+    showPage(location.hash.slice(1) || 'intro');
+  </script>
+</body>
+</html>
