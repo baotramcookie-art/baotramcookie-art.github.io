@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Nguyễn Thị Bảo Trâm | Công nghệ số &amp; AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'sans-serif'],
+            serif: ['"Lora"', 'serif'],
+          },
+          colors: {
+            pastelBg: '#f2f5f9',
+            pastelCard: '#dff0fb',
+            pastelHover: '#c9e4f6',
+            navyDeep: '#0a5c96',
+            ink: '#0f3558',
+            skyText: '#0b78b8',
+            cobaltRich: '#0e7fc3',
+            blueAccent: '#0a6cb0',
+            blueMuted: '#3f6a8c',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html:not(.lenis) { scroll-behavior: smooth; }
+    html.lenis, html.lenis body { height: auto; }
+    .lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+
+    /* Tông xanh da trời + trắng kem + chấm màu (theo poster Uni.verse) */
+    body.bg-pastelBg {
+      background-color: #f2f5f9;
+      background-image: radial-gradient(ellipse at 50% -10%, rgba(120, 190, 235, 0.22) 0%, rgba(120, 190, 235, 0) 55%);
+      background-attachment: fixed;
+    }
+    body.bg-pastelBg::before {
+      content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%238fc4ea%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23bfdcf1%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%2714%27%20y%3D%2714%27%20width%3D%2772%27%20height%3D%2772%27%20fill%3D%27url%28%23g%29%27%20transform%3D%27rotate%288%2050%2050%29%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23a9cde6%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23cfe5f4%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%2714%27%20y%3D%2714%27%20width%3D%2772%27%20height%3D%2772%27%20fill%3D%27url%28%23g%29%27%20transform%3D%27rotate%28-7%2050%2050%29%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23b7d6ec%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23dcecf7%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%2714%27%20y%3D%2714%27%20width%3D%2772%27%20height%3D%2772%27%20fill%3D%27url%28%23g%29%27%20transform%3D%27rotate%285%2050%2050%29%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%23e5484d%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%23b8e65a%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%23f06bc0%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%232f8fe8%27/%3E%3C/svg%3E"),
+                        url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2746%27%20fill%3D%27%23e5484d%27/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-size: 130px, 150px, 110px, 30px, 24px, 34px, 26px, 20px;
+      background-position: 97% 9%, 98% 94%, 1% 70%, 2% 16%, 6% 30%, 96% 32%, 1% 88%, 90% 86%;
+    }
+    h1, h2, h3 { text-shadow: none; }
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #e6eef6; }
+    ::-webkit-scrollbar-thumb { background: #1d9bdc; border-radius: 8px; }
+
+    /* Hiệu ứng hiện dần theo tốc độ cuộn (được điều khiển bằng JS) */
+    [data-reveal] { will-change: opacity, translate; }
+    @media (prefers-reduced-motion: reduce) {
+      [data-reveal] { opacity: 1 !important; translate: none !important; }
+    }
+
+    /* Ô chèn ảnh dưới từng bước */
+    .img-slot img { display: block; width: 100%; height: auto; }
+    .img-slot.is-empty img { display: none; }
+    .img-slot:not(.is-empty) .slot-empty { display: none; }
+
+    /* Mũi tên bấm mở (accordion) cho từng tác vụ */
+    details.acc > summary { list-style: none; }
+    details.acc > summary::-webkit-details-marker { display: none; }
+    details.acc[open] > summary .acc-arrow { transform: rotate(90deg); }
+    .acc-arrow { transition: transform 0.2s ease; }
+    .acc-ans { white-space: pre-wrap; word-break: break-word; min-height: 1.5em; }
+    [data-ph]:empty::before { content: attr(data-ph); font-style: italic; opacity: 0.6; }
+    .edit-block { display: none; }
+    body.editing .edit-block { display: block; }
+
+    /* Toàn bộ thẻ bài có thể bấm nhờ liên kết ở tên bài */
+    .stretched-link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+    .project-card:hover .project-num { color: rgba(18, 148, 214, 0.5); }
+    .project-num { transition: color 0.28s ease; }
+    .project-card {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.28s ease,
+                  background-color 0.28s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-6px);
+      background-color: #c9e4f6;
+      border-color: #1294d6;
+      box-shadow: 0 0 36px -6px rgba(18, 148, 214, 0.3);
+    }
+    .project-card:hover .card-arrow {
+      transform: translateX(4px);
+    }
+    .card-arrow {
+      transition: transform 0.25s ease;
+    }
+  </style>
+  <style>
+    /* Trang bìa: bấm "Lật mở Portfolio" mới vào trang chính */
+    #cover { transition: opacity 0.6s ease, visibility 0.6s; }
+    #cover.is-open { opacity: 0; visibility: hidden; pointer-events: none; }
+    #coverCard { transform-origin: left center; transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.6s ease; animation: coverIn 0.9s ease backwards; }
+    #cover.is-open #coverCard { transform: perspective(1400px) rotateY(-80deg) translateX(-12px); opacity: 0; }
+    @keyframes coverIn { from { opacity: 0; transform: translateY(18px) scale(0.98); } to { opacity: 1; transform: none; } }
+    .cover-blob { position: absolute; border-radius: 9999px; filter: blur(2px); pointer-events: none; }
+    @media (prefers-reduced-motion: reduce) { #cover, #coverCard { transition: none; animation: none; } }
+  </style>
+</head>
+<body class="bg-pastelBg text-ink font-sans antialiased min-h-screen flex flex-col selection:bg-blueAccent selection:text-white">
+  <div id="cover" class="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 overflow-y-auto" role="dialog" aria-modal="true" aria-label="Trang bìa Digital Portfolio"
+       style="background: radial-gradient(ellipse at 18% 12%, #bfe6ff 0%, rgba(191,230,255,0) 55%), radial-gradient(ellipse at 88% 88%, #ffd9ec 0%, rgba(255,217,236,0) 50%), linear-gradient(160deg, #e4f3ff 0%, #f1f4fb 55%, #e9eef9 100%);">
+    <span class="cover-blob" aria-hidden="true" style="width:220px;height:220px;right:-60px;top:-40px;background:radial-gradient(circle, rgba(255,255,255,0.95), rgba(160,215,250,0.45));"></span>
+    <span class="cover-blob" aria-hidden="true" style="width:160px;height:160px;left:-40px;bottom:6%;background:radial-gradient(circle, rgba(255,255,255,0.9), rgba(255,190,225,0.4));"></span>
+    <div id="coverCard" class="relative w-full max-w-md rounded-[2rem] border border-white/70 bg-white/60 backdrop-blur-xl px-6 sm:px-9 py-8 sm:py-10 text-center"
+         style="box-shadow: 0 30px 70px -24px rgba(30, 90, 160, 0.35);">
+      <p id="coverGreeting" class="font-serif italic text-sm text-skyText">☾ Chào buổi tối, chào mừng bạn ghé thăm.</p>
+      <p class="mt-3 text-[11px] sm:text-xs font-bold tracking-[0.18em] text-skyText uppercase leading-relaxed">Đại học Quốc gia Hà Nội<br>Trường Đại học Ngoại ngữ</p>
+      <h1 class="mt-7 font-serif italic font-semibold text-5xl sm:text-6xl text-ink tracking-tight leading-none">Digital Portfolio</h1>
+      <p class="mt-3 font-serif italic text-skyText text-base sm:text-lg">Nhập môn Công nghệ số và Trí tuệ nhân tạo</p>
+      <div class="mt-7 rounded-2xl border border-skyText/25 bg-white/70 px-4 py-4 text-sm text-ink/90">
+        <dl class="grid gap-x-3 gap-y-2.5 text-left" style="grid-template-columns: auto 1fr;">
+          <dt class="font-bold">Sinh viên</dt><dd>Nguyễn Thị Bảo Trâm</dd>
+          <dt class="font-bold">MSSV</dt><dd>26041008</dd>
+          <dt class="font-bold">Đơn vị đào tạo</dt><dd>Trường Đại học Ngoại ngữ, ĐHQGHN</dd>
+          <dt class="font-bold">Học phần</dt><dd>VNU1001</dd>
+        </dl>
+      </div>
+      <button id="coverBtn" type="button" class="mt-7 w-full rounded-2xl bg-cobaltRich hover:bg-blueAccent text-white font-bold text-sm py-3.5 transition shadow-lg">Lật mở Portfolio →</button>
+    </div>
+  </div>
+
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-pastelBg/95 backdrop-blur border-b border-skyText/20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <button onclick="navigateTo('intro')" class="text-left group flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-lg bg-cobaltRich text-white font-serif font-bold flex items-center justify-center shadow-sm group-hover:bg-blueAccent transition">
+          BT
+        </span>
+        <div>
+          <p class="text-sm font-bold text-ink leading-tight">Nguyễn Thị Bảo Trâm</p>
+          <p class="text-[11px] text-blueMuted font-medium">Ngôn ngữ Anh • VNU1001</p>
+        </div>
+      </button>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-2">
+        <button data-nav="intro" onclick="navigateTo('intro')" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition">
+          1. Giới thiệu
+        </button>
+        <div class="relative group">
+          <button data-nav="projects" onclick="navigateTo('projects')" aria-haspopup="true" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition">
+            2. Dự án (6 bài) <span class="ml-0.5 text-[10px]">▾</span>
+          </button>
+          <div class="absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[22rem] z-50 invisible opacity-0 translate-y-1 transition duration-200 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0">
+            <div id="projectsDropdown" class="rounded-2xl bg-pastelCard border border-skyText/20 shadow-xl p-2"></div>
+          </div>
+        </div>
+        <button data-nav="summary" onclick="navigateTo('summary')" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition">
+          3. Tổng kết
+        </button>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Mở menu" class="md:hidden p-2 rounded-lg bg-cobaltRich text-white hover:bg-blueAccent transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-skyText/20 bg-pastelCard px-4 py-3 space-y-1.5">
+      <button onclick="navigateTo('intro'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-lg text-sm font-semibold text-ink hover:bg-cobaltRich hover:text-white transition">
+        1. Trang Giới thiệu
+      </button>
+      <button onclick="navigateTo('projects'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-lg text-sm font-semibold text-ink hover:bg-cobaltRich hover:text-white transition">
+        2. Trang Dự án (Bài 1 – Bài 6)
+      </button>
+      <div id="mobileProjectLinks" class="pl-4 space-y-1"></div>
+      <button onclick="navigateTo('summary'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-lg text-sm font-semibold text-ink hover:bg-cobaltRich hover:text-white transition">
+        3. Trang Tổng kết
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+    <!-- ==================== TRANG 1: GIỚI THIỆU ==================== -->
+    <section id="page-intro" class="page-view space-y-10">
+      <!-- Hero Banner -->
+      <div class="rounded-2xl bg-cobaltRich text-white p-6 sm:p-10 shadow-md">
+        <div class="max-w-3xl space-y-4">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-white/15 text-white tracking-wide">
+            HỌC PHẦN: NHẬP MÔN CÔNG NGHỆ SỐ VÀ TRÍ TUỆ NHÂN TẠO
+          </span>
+          <h1 class="font-serif text-2xl sm:text-4xl lg:text-5xl font-bold leading-tight"><em>Hành trình từ chữ nghĩa đến làm chủ công nghệ số &amp; AI</em></h1>
+          <p class="text-white/90 text-sm sm:text-base leading-relaxed">
+            Xin chào, và cảm ơn bạn đã ghé qua. Trang này lưu giữ những sản phẩm mình đã thực hiện trong học phần <strong>Nhập môn Công nghệ số và Trí tuệ Nhân tạo</strong>, được sắp xếp theo thứ tự từng bài để bạn đọc từ đầu đến cuối như một hành trình.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-3">
+            <button onclick="navigateTo('projects')" class="px-5 py-2.5 rounded-xl bg-white text-ink font-semibold text-sm hover:bg-pastelCard transition shadow-sm">
+              Khám phá 6 bài dự án →
+            </button>
+            <button onclick="navigateTo('summary')" class="px-5 py-2.5 rounded-xl bg-blueAccent text-white font-semibold text-sm border border-white/25 hover:bg-navyDeep transition">
+              Xem trang tổng kết
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Giới thiệu bản thân & Mục tiêu Portfolio -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+            Giới thiệu bản thân
+          </div>
+          <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">
+            Nguyễn Thị Bảo Trâm — MSV: 26041008
+          </h2>
+          <p class="text-sm sm:text-base text-ink/90 leading-relaxed">Mình là <strong>Nguyễn Thị Bảo Trâm</strong>, sinh viên ngành <strong>Ngôn ngữ Anh</strong> của trường Đại học Ngoại ngữ, Đại học quốc gia Hà Nội. Là người học ngoại ngữ, mình quen làm việc với chữ nghĩa hơn là với công nghệ và từng có suy nghĩ rằng công nghệ số là việc của dân kỹ thuật. Thế nhưng thông qua việc học tập và nghiên cứu môn học này, mình ngày càng muốn hiểu rõ hơn các công cụ này thay vì chỉ dùng theo thói quen.</p>
+          <figure class="rounded-2xl overflow-hidden border border-skyText/20 shadow-sm">
+            <img src="profile.jpg" alt="Nguyễn Thị Bảo Trâm" loading="lazy" class="w-full aspect-[16/10] object-cover object-[50%_70%]" />
+          </figure>
+        </article>
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+            Mục tiêu của Portfolio
+          </div>
+          <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">
+            Một cuốn nhật ký học tập gọn gàng
+          </h2>
+          <p class="text-sm sm:text-base text-ink/90 leading-relaxed">
+            Mình xem portfolio như một cuốn nhật ký học tập có hình thức gọn gàng. Mỗi bài gồm đề bài, cách mình làm, kết quả và những điều rút ra, kể cả chỗ làm chưa tốt. Hy vọng khi đọc, bạn thấy được những gì mình đã làm và cả cách mình suy nghĩ trong lúc làm.
+          </p>
+        </article>
+      </div>
+
+      <!-- Mục tiêu học tập & định hướng cá nhân -->
+      <div class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-skyText/20 pb-4">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-skyText">Định hướng phát triển</p>
+            <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">Mục tiêu học tập và định hướng cá nhân</h2>
+          </div>
+          <span class="text-xs font-semibold text-blueMuted">4 định hướng cốt lõi</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="rounded-xl bg-pastelBg p-5 border border-skyText/20">
+            <h3 class="font-bold text-skyText mb-1.5">Dùng công nghệ chủ động hơn</h3>
+            <p class="text-sm text-ink/90 leading-relaxed">
+              Biết mình đang dùng công cụ nào, để làm gì và vì sao.
+            </p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-5 border border-skyText/20">
+            <h3 class="font-bold text-skyText mb-1.5">Học cách hỏi AI cho đúng</h3>
+            <p class="text-sm text-ink/90 leading-relaxed">
+              Diễn đạt yêu cầu rõ ràng và biết kiểm tra lại kết quả thay vì tin ngay, nhất là với bản dịch và nội dung tiếng Anh.
+            </p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-5 border border-skyText/20">
+            <h3 class="font-bold text-skyText mb-1.5">Giữ sự tỉnh táo</h3>
+            <p class="text-sm text-ink/90 leading-relaxed">
+              Nhận ra khi nào AI hữu ích, khi nào nên tự làm, và đâu là ranh giới về trung thực học thuật.
+            </p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-5 border border-skyText/20">
+            <h3 class="font-bold text-skyText mb-1.5">Mang vào chuyên ngành</h3>
+            <p class="text-sm text-ink/90 leading-relaxed">
+              Thử áp dụng vào việc học tiếng Anh, biên dịch và nghề nghiệp giáo viên sau này.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TRANG 2: DANH SÁCH DỰ ÁN ==================== -->
+    <section id="page-projects" class="page-view hidden space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-skyText/20 pb-6">
+        <div class="space-y-2">
+          <span class="inline-block px-3 py-1 rounded-full bg-cobaltRich text-white text-xs font-semibold">
+            MỤC LỤC DỰ ÁN &amp; BÀI TẬP
+          </span>
+          <h1 class="font-serif text-2xl sm:text-4xl font-bold text-ink">
+            Danh sách 6 bài thực hành
+          </h1>
+          <p class="text-sm sm:text-base text-ink/85 max-w-2xl">
+            Nhấp vào từng bài để xem trang chi tiết gồm <strong>Mục tiêu</strong>, <strong>các bước/nội dung thực hiện</strong> và <strong>kết luận tổng kết</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Grid 6 Dự Án Nổi Bật -->
+      <div id="projectsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <!-- Rendered via JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TRANG CON: CHI TIẾT BÀI 1 -> BÀI 6 ==================== -->
+    <section id="page-project-detail" class="page-view hidden space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <button onclick="navigateTo('projects')" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-cobaltRich text-white text-sm font-semibold hover:bg-blueAccent transition shadow-sm">
+          ← Quay lại danh sách 6 bài
+        </button>
+        <div id="detailQuickSwitcher" class="flex flex-wrap gap-1.5">
+          <!-- Quick lesson buttons rendered via JS -->
+        </div>
+      </div>
+
+      <div id="projectDetailContainer" class="flex flex-col">
+        <!-- Rendered via JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TRANG 3: TỔNG KẾT ==================== -->
+    <section id="page-summary" class="page-view hidden space-y-8">
+      <div class="rounded-2xl bg-cobaltRich text-white p-6 sm:p-9 shadow-md space-y-3">
+        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-white text-xs font-semibold">
+          TRANG TỔNG KẾT HÀNH TRÌNH
+        </span>
+        <h1 class="font-serif text-2xl sm:text-4xl font-bold">
+          Tổng kết quá trình xây dựng Portfolio
+        </h1>
+        <p class="text-white/90 text-sm sm:text-base max-w-3xl leading-relaxed">
+          Nhìn lại trải nghiệm, năng lực cốt lõi, điểm tâm đắc và những thử thách khi chuyển hóa toàn bộ bài thực hành học phần Nhập môn Công nghệ số và Trí tuệ Nhân tạo thành một portfolio hoàn chỉnh.
+        </p>
+      </div>
+
+      <!-- 1. Trải nghiệm và cảm nhận cá nhân -->
+      <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-3">
+        <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+          Trải nghiệm &amp; cảm nhận cá nhân
+        </span>
+        <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">
+          Từ người quen với chữ nghĩa đến chủ động làm việc cùng công nghệ
+        </h2>
+        <p class="text-sm sm:text-base text-ink/90 leading-relaxed">
+          Là sinh viên ngành Ngôn ngữ Anh, mình từng xem công nghệ số là chuyện của dân kỹ thuật. Quá trình thực hiện từng bài tập và tổng hợp thành cuốn portfolio gọn gàng giúp mình đọc lại toàn bộ hành trình từ đầu đến cuối: biết mình đang dùng công cụ nào, vì sao dùng, hiệu quả ra sao và đâu là những chỗ còn làm chưa tốt để tự rút kinh nghiệm.
+        </p>
+      </article>
+
+      <!-- 2. Kiến thức và kỹ năng quan trọng nhất -->
+      <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-5">
+        <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+          Kiến thức &amp; kỹ năng quan trọng nhất
+        </span>
+        <h2 class="font-serif text-xl sm:text-2xl font-bold text-ink">
+          Những năng lực cốt lõi tích lũy được
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">1. Quản lý tệp &amp; thư mục khoa học</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Đặt tên nhất quán, tạo cấu trúc thư mục rõ ràng, sao chép/di chuyển/khôi phục tệp để tránh mất bài hay nhầm phiên bản.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">2. Tìm kiếm &amp; thẩm định nguồn học thuật</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Khai thác nguồn uy tín, đánh giá độ tin cậy theo tác giả, cơ quan xuất bản, phương pháp, trích dẫn, tính cập nhật và trích dẫn Harvard.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">3. Thiết kế Prompt có cấu trúc</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Xác định rõ yêu cầu, bối cảnh người đọc, cấu trúc đầu ra và kiểm tra/điều chỉnh qua nhiều lượt thử nghiệm.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">4. Hợp tác trực tuyến hiệu quả</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Phối hợp nhóm qua Microsoft Planner, Google Docs, Google Drive và Google Meet với sự thống nhất cách dùng, phân công và theo dõi tiến độ.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">5. Sáng tạo nội dung với AI tạo sinh</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Kết hợp ChatGPT, DALL-E và Canva AI để phác thảo và minh họa, nhưng giữ vai trò quyết định, chỉnh sửa và mang dấu ấn cá nhân.</p>
+          </div>
+          <div class="rounded-xl bg-pastelBg p-4 border border-skyText/20">
+            <h3 class="font-bold text-skyText text-sm mb-1">6. Liêm chính học thuật &amp; an toàn số</h3>
+            <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">Nắm khung quy định về sử dụng AI có trách nhiệm, kiểm chứng thông tin, minh bạch phần hỗ trợ của AI và bảo vệ dữ liệu cá nhân.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Điểm tâm đắc nhất & Thách thức gặp phải -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-4">
+          <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+            Điểm tâm đắc nhất
+          </span>
+          <h2 class="font-serif text-xl font-bold text-ink">
+            Giữ sự tỉnh táo và tiếng nói của bản thân
+          </h2>
+          <ul class="space-y-2.5 text-sm text-ink/90 leading-relaxed list-disc pl-5">
+            <li>Chuyển từ dùng công cụ theo thói quen sang hiểu rõ công cụ nào phù hợp cho mục đích nào và vì sao.</li>
+            <li>Coi AI là người cộng tác gợi ý chứ không giao phó toàn bộ: tự viết lại, chọn lọc ví dụ gần gũi với sinh viên Việt Nam và chịu trách nhiệm với sản phẩm cuối cùng.</li>
+            <li>Xây dựng được bộ nguyên tắc cá nhân rõ ràng để áp dụng vào việc học tiếng Anh, biên dịch và định hướng nghề giáo viên sau này.</li>
+          </ul>
+        </article>
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-4">
+          <span class="inline-block px-3 py-1 rounded-md bg-navyDeep text-white text-xs font-semibold">
+            Những thách thức gặp phải
+          </span>
+          <h2 class="font-serif text-xl font-bold text-ink">
+            Thử sai, tinh chỉnh và kiểm soát chất lượng
+          </h2>
+          <ul class="space-y-2.5 text-sm text-ink/90 leading-relaxed list-disc pl-5">
+            <li>Khi prompt còn chung chung hoặc chưa đủ chi tiết, kết quả đầu ra dễ mơ hồ hoặc lệch mong muốn (như lần đầu tạo ảnh minh họa hay ảnh bìa cần sửa lệnh thêm để đạt kết quả đúng ý).</li>
+            <li>Nội dung AI gợi ý ban đầu thường rộng hoặc mang tính khuôn mẫu, đòi hỏi mất nhiều thời gian đối chiếu số liệu/nguồn và biên tập lại.</li>
+            <li>Trong làm việc nhóm trực tuyến, cần chủ động kiểm soát nhiều lượt chỉnh sửa trên tài liệu chung, quyền truy cập tệp và giữ kỷ luật tự học để không bị phụ thuộc vào AI.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-skyText/20 bg-pastelCard py-6 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-ink/80">
+      <p>Portfolio học tập — <strong>Nguyễn Thị Bảo Trâm</strong> • Ngôn ngữ Anh, ĐHQGHN</p>
+      <p class="font-medium text-skyText">Nhập môn Công nghệ số và Trí tuệ Nhân tạo</p>
+    </div>
+  </footer>
+
+  <script>
+    const PROJECTS_DATA = [
+      {
+        id: 'bai-1',
+        number: 'Bài 1',
+        title: 'Máy tính và các thiết bị ngoại vi',
+        subtitle: 'Thao tác cơ bản với tệp tin và thư mục',
+        summaryBadge: 'Quản lý tệp & thư mục',
+        images: [], // Thêm ảnh: { src: 'bai-1-1.png', caption: 'Chú thích' }
+        noEmptySlot: true,
+        objective: "Mình mong muốn sau khi hoàn thành bài học này bản thân sẽ biết cách tạo, đặt tên, sắp xếp, sao chép và sao lưu tệp theo một cấu trúc rõ ràng. Nhờ đó, khi cần, mình có thể tìm thấy ngay thay vì phải lục tìm trong nhiều thư mục chứa rất nhiều tệp và tài liệu.",
+        steps: [
+          {
+            title: "Mở File Explorer",
+            desc: "Nhấn tổ hợp phím Windows + E hoặc nhấp vào biểu tượng thư mục màu vàng trên thanh tác vụ.",
+            imgs: [{ src: "bai-1-buoc-1-1.png" }]
+          },
+          {
+            title: "Truy cập ổ đĩa/thư mục",
+            desc: "Ở cột bên trái, nhấp vào This PC, sau đó nhấp đúp vào một ổ đĩa không phải ổ hệ thống (ví dụ: ổ D: hoặc E:). Nếu chỉ có ổ C:, hãy vào thư mục Documents.",
+            imgs: [{ src: "bai-1-buoc-2-1.png" }]
+          },
+          {
+            title: "Tạo thư mục mới",
+            desc: "Nhấp chuột phải vào một khoảng trống -> chọn New -> Folder. Đặt tên thư mục là ThucHanh_hotensinhvien (ví dụ: ThucHanh_NguyenVanA). Nhấn Enter.",
+            imgs: [{ src: "bai-1-buoc-3-1.png" }, { src: "bai-1-buoc-3-2.png" }]
+          },
+          {
+            title: "Vào thư mục vừa tạo",
+            desc: "Nhấp đúp vào thư mục ThucHanh_NguyenVanA.",
+            imgs: [{ src: "bai-1-buoc-4-1.png" }]
+          },
+          {
+            title: "Tạo tệp tin văn bản",
+            desc: "Nhấp chuột phải vào khoảng trống -> New -> Text Document. Đặt tên là GhiChu.txt. Nhấn Enter.",
+            imgs: [{ src: "bai-1-buoc-5-1.png" }, { src: "bai-1-buoc-5-2.png" }]
+          },
+          {
+            title: "Đổi tên tệp tin",
+            desc: "Nhấp chuột phải vào tệp GhiChu.txt -> chọn Rename. Đổi tên thành GhiChuQuanTrong.txt. Nhấn Enter.",
+            imgs: [{ src: "bai-1-buoc-6-1.png" }, { src: "bai-1-buoc-6-2.png" }, { src: "bai-1-buoc-6-3.png" }]
+          },
+          {
+            title: "Tạo thư mục con",
+            desc: "Trong thư mục ThucHanh_NguyenVanA, nhấp chuột phải -> New -> Folder. Đặt tên là TaiLieu.",
+            imgs: [{ src: "bai-1-buoc-7-1.png" }, { src: "bai-1-buoc-7-2.png" }]
+          },
+          {
+            title: "Sao chép tệp tin (Copy & Paste)",
+            desc: "- Nhấp chuột phải vào tệp GhiChuQuanTrong.txt -> chọn Copy (hoặc chọn tệp rồi nhấn Ctrl + C).<br>- Nhấp đúp vào thư mục TaiLieu, nhấp chuột phải vào khoảng trống bên trong -> chọn Paste (hoặc nhấn Ctrl + V). Bây giờ bạn có một bản sao của tệp trong thư mục TaiLieu.",
+            imgs: [{ src: "bai-1-buoc-8-1.png" }, { src: "bai-1-buoc-8-2.png" }, { src: "bai-1-buoc-8-3.png" }]
+          },
+          {
+            title: "Di chuyển tệp tin (Cut & Paste)",
+            desc: "- Quay lại thư mục ThucHanh_NguyenVanA. Tạo một tệp mới tên là DiChuyen.txt.<br>- Nhấp chuột phải vào tệp DiChuyen.txt -> chọn Cut (hoặc chọn tệp rồi nhấn Ctrl + X).<br>- Nhấp đúp vào thư mục TaiLieu, nhấp chuột phải vào khoảng trống -> chọn Paste (hoặc nhấn Ctrl + V). Tệp gốc đã biến mất khỏi vị trí cũ và chỉ còn ở vị trí mới.",
+            imgs: [{ src: "bai-1-buoc-9-1.png" }, { src: "bai-1-buoc-9-2.png" }, { src: "bai-1-buoc-9-3.png" }, { src: "bai-1-buoc-9-4.png" }, { src: "bai-1-buoc-9-5.png" }]
+          },
+          {
+            title: "Xóa tệp tin",
+            desc: "Trong thư mục TaiLieu, nhấp chuột phải vào tệp GhiChuQuanTrong.txt -> chọn Delete. Tệp sẽ được chuyển vào Thùng rác (Recycle Bin).",
+            imgs: [{ src: "bai-1-buoc-10-1.png" }, { src: "bai-1-buoc-10-2.png" }]
+          },
+          {
+            title: "Xóa vĩnh viễn",
+            desc: "Chọn tệp DiChuyen.txt, nhấn giữ phím Shift và nhấn phím Delete. Một cảnh báo sẽ hiện ra. Nếu đồng ý, tệp sẽ bị xóa vĩnh viễn mà không qua Thùng rác.",
+            imgs: [{ src: "bai-1-buoc-11-1.png" }, { src: "bai-1-buoc-11-2.jpg" }, { src: "bai-1-buoc-11-3.png" }]
+          },
+          {
+            title: "Khôi phục từ Thùng rác (Tùy chọn)",
+            desc: "Tìm biểu tượng Recycle Bin trên màn hình nền, nhấp đúp để mở. Tìm tệp GhiChuQuanTrong.txt đã xóa, nhấp chuột phải vào nó và chọn Restore. Tệp sẽ quay trở lại vị trí ban đầu.",
+            imgs: [{ src: "bai-1-buoc-12-1.png" }, { src: "bai-1-buoc-12-2.png" }, { src: "bai-1-buoc-12-3.png" }]
+          }
+        ],
+        conclusion: "Sau khi hoàn thành bài tập này mình nhận ra rằng việc quản lý tệp thật ra là nền tảng của mọi công việc trên máy tính. Chỉ cần bạn đặt tên file một cách nhất quán và sắp xếp thư mục hợp lý là đã giúp bản thân tiết kiệm được khá nhiều thời gian cũng như không sợ thất lạc bài hay nhầm phiên bản. Mình sẽ cố giữ thói quen này cho các bài tập về sau."
+      },
+      {
+        id: 'bai-2',
+        number: 'Bài 2',
+        title: 'Khai thác dữ liệu và thông tin',
+        subtitle: 'Tìm kiếm và đánh giá thông tin học thuật',
+        summaryBadge: '10 nguồn & xếp hạng A–D',
+        images: [], // Thêm ảnh: { src: 'bai-1-1.png', caption: 'Chú thích' }
+        noEmptySlot: true,
+        objective: "Mình mong bản thân sẽ biết sử dụng từ khóa và các nguồn học thuật để tìm tài liệu, đồng thời xây dựng tiêu chí rõ ràng để phân biệt nguồn đáng tin cậy với nguồn cần cân nhắc. Nhờ đó, mình có thể áp dụng hiệu quả vào các bài tập sau này.",
+        steps: [
+          {
+            title: "1. Chọn một chủ đề liên quan đến ngành học&nbsp;",
+            desc: "- Vì em là sinh viên ngành Ngôn ngữ Anh, khoa Ngôn ngữ và văn hóa Anh nên em xin phép lựa chọn chủ đề: The Impact of Social Media on English Language Learning Among University Students - Ảnh hưởng của mạng xã hội đến việc học tiếng Anh của sinh viên đại học.+ Phạm vi nghiên cứu: Tập trung vào nghiên cứu việc sử dụng TikTok, YouTube và Facebook vào việc học từ vựng, cải thiện kỹ năng nghe, phát âm đã hỗ trợ việc học tập tiếng Anh của sinh viên đại học như thế nào"
+          },
+          {
+            title: "Thực hiện tìm kiếm thông tin từ các nguồn&nbsp;",
+            desc: "Thu thập 10 tài liệu tham khảo (gồm các bài báo khoa học và nghiên cứu tổng quan/thực nghiệm) về tác động và việc sử dụng mạng xã hội trong học tiếng Anh.Các nguồn có thể tìm kiếm:&nbsp;<br>● Cơ sở dữ liệu học thuật (Google Scholar, Microsoft Academic, CSDL của thư viện trường)<br>● Tạp chí khoa học chuyên ngành: Cambridge University, ScienceDirect<br>● Sách chuyên khảo<br>● Các nguồn mở trên internet"
+          },
+          {
+            title: "Đánh giá độ tin cậy của mỗi nguồn thông tin dựa trên các tiêu chí: tác giả, cơ quan xuất bản, phương pháp nghiên cứu, trích dẫn, tính cập nhật",
+            desc: "Phân tích từng nguồn theo tiêu chí tác giả, cơ quan xuất bản, phương pháp nghiên cứu, trích dẫn và tính cập nhật; xếp hạng theo thang A – D với thứ tự độ tin cậy: 1 - 4 - 6 - 10 - 3 - 7 - 8 - 9 - 2 - 5.",
+            imgs: [{ src: "bai-2-buoc-3-1.jpg" }, { src: "bai-2-buoc-3-2.jpg" }, { src: "bai-2-buoc-3-3.jpg" }]
+          },
+          {
+            title: "Tổng hợp danh mục tài liệu tham khảo theo định dạng Harvard",
+            desc: "Trình bày thông tin tác giả, năm/giai đoạn xuất bản, tên công trình, nhà xuất bản/tạp chí và đường dẫn nguồn theo chuẩn Harvard.",
+            imgs: [{ src: "bai-2-buoc-4-1.jpg" }, { src: "bai-2-buoc-4-2.jpg" }]
+          }
+        ],
+        conclusion: "Tìm được thông tin thôi thì chưa đủ, quan trọng hơn là phải biết nó đến từ đâu, ai viết và còn phù hợp để sử dụng hay không. Qua bài học này, mình học được cách xem tác giả là ai, xuất bản khi nào và có bằng chứng đi kèm không trước khi dùng một nguồn. Với ngành Ngôn ngữ Anh, kỹ năng này giúp mình chọn tài liệu tham khảo đáng tin hơn."
+      },
+      {
+        id: 'bai-3',
+        number: 'Bài 3',
+        title: 'Tổng quan về trí tuệ nhân tạo',
+        subtitle: 'Viết Prompt hiệu quả cho các tác vụ học tập',
+        summaryBadge: '3 tác vụ • 3 cấp độ Prompt',
+        images: [], // Thêm ảnh: { src: 'bai-1-1.png', caption: 'Chú thích' }
+        noEmptySlot: true,
+        pacc: [{"label": "Khung nguyên tắc áp dụng: mô hình CLEAR", "kind": "note", "answer": "Ba mức prompt trong bài được xây dựng theo hướng tăng dần và tiến hóa về độ rõ ràng và ngữ cảnh, bám sát mô hình CLEAR (Context, Role, Explicit instruction, Audience, Refine) và các kỹ thuật của Chương 3: zero-shot, role prompting, structured output và chain-of-thought (suy nghĩ từng bước).<br>C – Context (Bối cảnh): Cung cấp thông tin về hoàn cảnh, tình huống hoặc vấn đề đang được đề cập để AI hiểu rõ yêu cầu.<br>L – Role (Vai trò): Xác định vai trò hoặc chuyên môn mà AI cần đảm nhận để đưa ra câu trả lời phù hợp.<br>E – Explicit Instruction (Chỉ dẫn tường minh): Nêu rõ những nhiệm vụ, yêu cầu và cách thức AI cần thực hiện.<br>A – Audience (Đối tượng): Xác định đối tượng tiếp nhận nội dung để AI điều chỉnh ngôn ngữ, cách diễn đạt và mức độ thông tin phù hợp.<br>R – Refine (Tinh chỉnh): Tiếp tục bổ sung, điều chỉnh yêu cầu dựa trên kết quả nhận được để câu trả lời ngày càng sát với mong muốn.", "imgs": []}],
+        objective: "Mình mong muốn bản thân sau bài học sẽ biết cách đặt yêu cầu cho AI một cách rõ ràng, có bối cảnh, mục đích và định dạng đầu ra mong muốn, rồi điều chỉnh qua nhiều lượt để có kết quả sát nhu cầu.&nbsp;Trong bài tập của mình em lựa chọn 3 tác vụ học tập:&nbsp;<br>+ Tóm tắt 1 bài đọc<br>+ Giải thích một khái niệm&nbsp;<br>+ Tạo bộ câu hỏi ôn tập",
+        steps: [
+          {
+            title: "Thực hiện tác vụ 1: Tóm tắt bài đọc về Teamwork",
+            desc: "Tóm tắt một bài đọc/tài liệu học thuật: Tóm tắt bài đọc về Teamwork<br>Link bài đọc: https://www.edutopia.org/article/effective-strategy-group-work-school?utm_source=chatgpt.com",
+            acc: [{"label": "Prompt cơ bản", "prompt": "Hãy tóm tắt bài đọc tôi vừa gửi bằng bài viết khoảng 200 từ bằng tiếng Việt. Link bài đọc: https://www.edutopia.org/article/effective-strategy-group-work-school?utm_source=chatgpt.com", "answer": "**Tóm tắt bài đọc: “An Effective Strategy for Successful Group Work” – James Fester (Edutopia, 22/02/2024)**<br><br>Bài viết đề cập đến những phương pháp giúp nâng cao hiệu quả làm việc nhóm trong môi trường giáo dục. Tác giả cho rằng làm việc nhóm không đơn thuần là tập hợp học sinh lại với nhau mà cần có sự định hướng, rèn luyện và phối hợp phù hợp.<br><br><br>Trước hết, giáo viên cần phân biệt giữa “group work” (làm việc theo nhóm) và “teamwork” (làm việc theo đội). Việc thay đổi thành viên trong các nhóm nhỏ giúp học sinh tiếp cận nhiều góc nhìn, ý tưởng khác nhau và cải thiện khả năng hợp tác. Thứ hai, giáo viên không nên cho rằng học sinh tự nhiên sẽ biết cách làm việc nhóm thông qua trải nghiệm. Thay vào đó, cần tạo cơ hội để các em rèn luyện kỹ năng giao tiếp, giải quyết mâu thuẫn và phối hợp thông qua những hoạt động ngắn, có hướng dẫn và tiêu chí đánh giá rõ ràng. Cuối cùng, tác giả nhấn mạnh tầm quan trọng của việc lắng nghe ý kiến học sinh khi phân chia nhóm. Giáo viên nên kết hợp quyền lựa chọn của học sinh với sự định hướng của mình để xây dựng các nhóm phù hợp.<br><br><br>Nhìn chung, làm việc nhóm hiệu quả đòi hỏi sự chuẩn bị, hướng dẫn và tôn trọng ý kiến của mỗi thành viên. Đây không chỉ là phương pháp học tập mà còn là cơ hội phát triển kỹ năng hợp tác cần thiết cho tương lai.<br><br><br>Nguồn: [Edutopia – An Effective Strategy for Successful Group Work](https://www.edutopia.org/article/effective-strategy-group-work-school?utm_source=chatgpt.com).", "imgs": []}, {"label": "Prompt cải tiến", "prompt": "Hãy đóng vai một trợ lý học thuật và tóm tắt tài liệu sau với yêu cầu dưới đây:<br>+ Xác định chủ đề và mục đích chính của tài liệu.<br>+ Trình bày hệ thống luận điểm chính + các ý phụ, làm nổi bật các ý chính<br>+ Sử dụng tiếng Việt rõ ràng, dễ hiểu.<br>+ Độ dài khoảng 200 từ.<br>+ Trình bày thành 1 đoạn văn theo cấu trúc: Chủ đề chính – Các luận điểm – Kết luận.<br>Link bài đọc: https://www.edutopia.org/article/effective-strategy-group-work-school?utm_source=chatgpt.com", "answer": "Bài viết **“An Effective Strategy for Successful Group Work”** của James Fester (2024) tập trung vào việc xây dựng hoạt động làm việc nhóm hiệu quả trong môi trường giáo dục, nhằm giúp học sinh phát triển kỹ năng hợp tác và chuẩn bị tốt hơn cho học tập cũng như công việc trong tương lai. Tác giả triển khai ba luận điểm chính theo mô hình Start – Stop – Continue. Thứ nhất, **phân biệt làm việc nhóm và làm việc theo đội**: giáo viên nên linh hoạt thay đổi cách phân chia nhóm trong quá trình thực hiện dự án để học sinh tiếp cận nhiều góc nhìn, giải pháp khác nhau và duy trì mối quan hệ tích cực. Thứ hai, **không nên cho rằng kỹ năng hợp tác tự hình thành thông qua trải nghiệm**: học sinh cần được hướng dẫn cụ thể, tham gia các thử thách nhóm ngắn và sử dụng tiêu chí đánh giá rõ ràng để rèn luyện khả năng giao tiếp, phối hợp và giải quyết vấn đề. Thứ ba, **tôn trọng tiếng nói của học sinh trong việc thành lập nhóm**: giáo viên nên kết hợp quyền lựa chọn của học sinh với sự định hướng của mình để phân chia nhóm phù hợp, dựa trên vai trò, bạn đồng hành hoặc sở thích về sản phẩm. Nhìn chung, tác giả khẳng định rằng **làm việc nhóm hiệu quả cần có sự chuẩn bị, hướng dẫn và phối hợp giữa giáo viên với học sinh**, qua đó biến hoạt động nhóm thành cơ hội phát triển những kỹ năng thiết yếu trong cuộc sống.<br><br>Nguồn: James Fester, [An Effective Strategy for Successful Group Work](https://www.edutopia.org/article/effective-strategy-group-work-school?utm_source=chatgpt.com) (Edutopia, 2024).", "imgs": []}, {"label": "Prompt nâng cao", "prompt": "Bạn là một chuyên gia trong việc nghiên cứu và tổng hợp tài liệu học tập, tài liệu khoa học cho sinh viên.<br>Phân tích và tóm tắt tài liệu sau thành một bản tóm tắt dưới dạng 1 đoạn văn khoảng 200 từ bằng tiếng Việt, đáp ứng đủ các tiêu chí dưới đây:<br>+ Xác định vấn đề nghiên cứu, mục tiêu và thông điệp cốt lõi mà tài liệu mang lại cho người đọc, đặc biệt là với sinh viên<br>+ Phân loại các luận điểm theo mức độ quan trọng bằng một bảng biểu.<br>+ Phân biệt rõ ý kiến của tác giả và những kết quả được tài liệu chứng minh.<br>+ Đảm bảo tính chính xác, khách quan và liên kết logic.<br>Trước khi hoàn thành, hãy tự kiểm tra bản tóm tắt theo các tiêu chí: tính đầy đủ, chính xác, dễ hiểu và không bổ sung thông tin không có trong nguồn. Trình bày theo cấu trúc 3 phần: Câu chủ đề – Các luận điểm – Kết luận.<br>Link bài đọc: https://www.edutopia.org/article/effective-strategy-group-work-school?utm_source=chatgpt.com", "answer": "## **1. Bản tóm tắt (khoảng 200 từ)**<br><br>Bài viết *“An Effective Strategy for Successful Group Work”* của James Fester (2024) tập trung vào vấn đề nâng cao hiệu quả hoạt động nhóm trong giáo dục, nhằm đề xuất những phương pháp tổ chức và phát triển kỹ năng hợp tác cho người học. Thông qua mô hình **Start – Stop – Continue**, tác giả đưa ra ba luận điểm chính. Thứ nhất, **phân biệt làm việc nhóm và làm việc theo đội**: cần linh hoạt tổ chức các nhóm tạm thời bên cạnh nhóm dự án cố định để người học tiếp cận nhiều quan điểm và giải pháp khác nhau. Thứ hai, **không mặc định kỹ năng hợp tác tự hình thành qua trải nghiệm**: giáo viên cần chủ động hướng dẫn, tổ chức thử thách nhóm ngắn và sử dụng tiêu chí đánh giá rõ ràng để học sinh rèn luyện khả năng phối hợp. Thứ ba, **kết hợp ý kiến học sinh với sự định hướng của giáo viên khi phân chia nhóm**, thông qua việc lựa chọn vai trò, bạn đồng hành hoặc hình thức sản phẩm. Nhìn chung, bài viết nhấn mạnh rằng làm việc nhóm hiệu quả không chỉ phụ thuộc vào việc phân công nhiệm vụ mà còn đòi hỏi sự chuẩn bị, hướng dẫn và tôn trọng tiếng nói của người học, qua đó góp phần phát triển năng lực hợp tác cần thiết trong học tập và công việc tương lai.<br><br><br>## **2. Phân loại luận điểm theo mức độ quan trọng**<br><br><br>**Luận điểm 1 – Quan trọng nhất: Chủ động rèn luyện kỹ năng hợp tác.**<br><br><br>- Không mặc định người học tự biết cách làm việc nhóm.<br>- Cần hướng dẫn cụ thể, tổ chức thử thách nhóm ngắn.<br>- Sử dụng tiêu chí đánh giá để cải thiện khả năng phối hợp.<br><br><br>**Luận điểm 2 – Quan trọng: Linh hoạt trong cách tổ chức nhóm.**<br><br><br>- Phân biệt giữa làm việc nhóm và làm việc theo đội.<br>- Thay đổi thành viên trong các hoạt động phù hợp.<br>- Khuyến khích tiếp cận nhiều góc nhìn và giải pháp.<br><br><br>**Luận điểm 3 – Quan trọng: Tôn trọng ý kiến người học khi chia nhóm.**<br><br><br>- Cho phép học sinh tham gia lựa chọn vai trò, bạn đồng hành hoặc sản phẩm.<br>- Giáo viên vẫn giữ vai trò định hướng và điều phối.<br><br><br>## **3. Phân biệt quan điểm tác giả và kết quả được chứng minh**<br><br><br>- **Quan điểm của tác giả:** Làm việc nhóm cần được thiết kế có chủ đích; kỹ năng hợp tác phải được rèn luyện thông qua hướng dẫn và thực hành.<br>- **Cơ sở minh chứng:** Tác giả sử dụng kinh nghiệm giảng dạy, quan sát thực tế và chia sẻ từ các cộng đồng học tập chuyên môn để đưa ra đề xuất.<br>- **Giới hạn tài liệu:** Đây là bài viết chia sẻ kinh nghiệm và phương pháp giáo dục, không phải nghiên cứu thực nghiệm có số liệu định lượng chứng minh quan hệ nhân quả.<br><br><br>**Thông điệp dành cho sinh viên:** Làm việc nhóm hiệu quả không đơn thuần là hoàn thành phần việc được giao mà còn đòi hỏi khả năng giao tiếp, lắng nghe, phối hợp và chủ động học hỏi từ các thành viên khác.", "imgs": []}]
+          },
+          {
+            title: "Thực hiện tác vụ 2: Giải thích khái niệm Conflict Resolution (Giải quyết xung đột)",
+            desc: "Thiết kế lần lượt Prompt cơ bản (ngắn gọn), Prompt cải tiến (chi tiết, có cấu trúc rõ ràng) và Prompt nâng cao (áp dụng vai trò, bối cảnh đối tượng sinh viên/năm nhất, phân loại/cấu trúc đầu ra và tự kiểm tra).",
+            acc: [{"label": "Prompt cơ bản", "prompt": "Hãy giải thích khái niệm Conflict Resolution bằng tiếng Việt một cách dễ hiểu và đưa ra ví dụ minh họa.", "answer": "**Conflict Resolution (Giải quyết xung đột)** là quá trình nhận diện, tìm hiểu nguyên nhân và giải quyết những bất đồng hoặc mâu thuẫn giữa các cá nhân hay nhóm người một cách hòa bình, hợp lý và mang tính xây dựng. Mục tiêu không phải là xác định ai đúng, ai sai mà là tìm ra giải pháp phù hợp, giúp các bên hiểu nhau, tôn trọng quan điểm của nhau và cùng đạt được thỏa thuận.**Ví dụ minh họa trong học tập:**<br>Trong một bài tập nhóm ở trường đại học, hai sinh viên bất đồng về cách thiết kế bài thuyết trình. Một người muốn sử dụng nhiều hình ảnh để bài trình bày sinh động, trong khi người còn lại muốn tập trung vào nội dung và số liệu.<br>Thay vì tranh cãi hoặc áp đặt ý kiến cá nhân, cả hai cùng:<br>1. Lắng nghe và tìm hiểu lý do đằng sau quan điểm của đối phương.<br>2. Trao đổi những ưu điểm và hạn chế của từng phương án.<br>3. Thống nhất kết hợp hình ảnh minh họa với số liệu và nội dung trọng tâm.<br>**Kết quả:** Nhóm tìm được phương án phù hợp, tránh mâu thuẫn kéo dài và nâng cao hiệu quả làm việc chung.<br>**Tóm lại:** Conflict Resolution là kỹ năng quan trọng giúp sinh viên giải quyết bất đồng thông qua giao tiếp, lắng nghe, thỏa hiệp và hợp tác, đặc biệt khi làm việc nhóm.", "imgs": []}, {"label": "Prompt cải tiến", "prompt": "Hãy giải thích khái niệm Conflict Resolution (Giải quyết xung đột) trong môi trường làm việc nhóm dành cho sinh viên đại học đáp ứng các yêu cầu sau:<br>+ Đưa ra định nghĩa rõ ràng và dễ hiểu.<br>+ Trình bày những nguyên nhân dẫn đến xung đột trong nhóm.<br>+ Đề xuất một số phương pháp giải quyết xung đột hiệu quả.<br>+ Đưa ra một ví dụ thực tế trong quá trình sinh viên thực hiện bài tập nhóm.<br>+ Sử dụng tiếng Việt đơn giản, trình bày logic, ngắn gọn, súc tích, dễ hiểu", "answer": "## **1. Khái niệm Conflict Resolution (Giải quyết xung đột)****Conflict Resolution** là quá trình nhận diện, trao đổi và giải quyết những bất đồng giữa các thành viên trong nhóm một cách tích cực, công bằng và mang tính xây dựng. Mục tiêu là tìm ra giải pháp phù hợp, giúp các thành viên hiểu nhau, duy trì sự đoàn kết và đảm bảo công việc chung đạt hiệu quả.<br>## **2. Nguyên nhân dẫn đến xung đột trong nhóm**<br>Một số nguyên nhân phổ biến gồm:<br>- **Bất đồng quan điểm:** Các thành viên có ý tưởng, cách làm hoặc hướng giải quyết vấn đề khác nhau.<br>- **Phân chia công việc không hợp lý:** Khối lượng công việc không đồng đều, một số người phải đảm nhận quá nhiều nhiệm vụ.<br>- **Thiếu giao tiếp:** Không trao đổi thường xuyên, dẫn đến hiểu lầm hoặc thiếu thông tin.<br>- **Thiếu trách nhiệm:** Một số thành viên không hoàn thành nhiệm vụ đúng thời hạn, ảnh hưởng đến tiến độ chung.<br>- **Khác biệt về tính cách và cách làm việc:** Có người thích làm việc độc lập, có người muốn trao đổi thường xuyên.<br>## **3. Phương pháp giải quyết xung đột hiệu quả**<br>- **Lắng nghe tích cực:** Tôn trọng và tìm hiểu quan điểm của từng thành viên trước khi đưa ra kết luận.<br>- **Giao tiếp thẳng thắn:** Trao đổi trực tiếp, tập trung vào vấn đề thay vì chỉ trích cá nhân.<br>- **Tìm kiếm sự thỏa hiệp:** Kết hợp các ý kiến hoặc lựa chọn phương án mà các bên đều có thể chấp nhận.<br>- **Phân chia lại nhiệm vụ:** Điều chỉnh công việc phù hợp với khả năng và thời gian của từng người.<br>- **Thống nhất mục tiêu chung:** Đặt kết quả của cả nhóm lên trên lợi ích hoặc cái tôi cá nhân.<br>## **4. Ví dụ thực tế trong học tập**<br>Khi thực hiện bài thuyết trình nhóm ở đại học, hai thành viên bất đồng về cách triển khai nội dung. Một người muốn tập trung vào lý thuyết, trong khi người còn lại muốn sử dụng nhiều ví dụ thực tế để minh họa. Sự bất đồng khiến nhóm mất thời gian và ảnh hưởng đến tiến độ.<br>Để giải quyết, nhóm tổ chức một buổi thảo luận, trong đó mỗi người trình bày và giải thích quan điểm của mình. Sau khi lắng nghe, các thành viên thống nhất kết hợp kiến thức lý thuyết với ví dụ thực tế để bài thuyết trình vừa có tính học thuật vừa dễ hiểu.<br>## **5. Kết luận**<br>**Conflict Resolution là kỹ năng quan trọng trong làm việc nhóm**, giúp sinh viên xử lý bất đồng, cải thiện giao tiếp, tăng cường sự đoàn kết và nâng cao hiệu quả học tập. Xung đột không nhất thiết là điều tiêu cực nếu các thành viên biết cách giải quyết một cách hợp lý và tôn trọng lẫn nhau.", "imgs": []}, {"label": "Prompt nâng cao", "prompt": "Bạn là một giảng viên đại học chuyên về kỹ năng làm việc nhóm và quản lý xung đột. Hãy giải thích khái niệm Conflict Resolution (Giải quyết xung đột) cho sinh viên năm nhất theo cách khoa học nhưng gần gũi và dễ hiểu, đảm bảo các tiêu chí sau<br>+ Đưa ra định nghĩa chính xác về Conflict Resolution trong môi trường làm việc nhóm.<br>+ Phân tích 3 nguyên nhân phổ biến gây ra xung đột giữa các thành viên.<br>+ Giải thích vai trò của kỹ năng giải quyết xung đột đối với sự hợp tác và hiệu quả hoạt động của nhóm.<br>+ Trình bày 3–4 phương pháp giải quyết xung đột, kèm giải thích ngắn gọn về cách áp dụng.<br>+ Phân tích một tình huống thực tế trong đó các thành viên bất đồng về ý tưởng, cách phân chia nhiệm vụ hoặc tiến độ hoàn thành bài tập nhóm. Đưa ra cách giải quyết phù hợp và giải thích lý do lựa chọn.<br>+ Đảm bảo nội dung có tính chính xác, logic và phù hợp với trình độ sinh viên năm nhất. Sử dụng ngôn ngữ dễ hiểu, kết hợp kiến thức lý thuyết với ví dụ thực tế. Cuối cùng, đưa ra một câu hỏi tình huống ngắn để kiểm tra khả năng vận dụng kiến thức của người học.<br>+ Trình bày đầy đủ, chi tiết, logic nhưng vẫn súc tích, dễ hiểu", "answer": "# **CONFLICT RESOLUTION – GIẢI QUYẾT XUNG ĐỘT TRONG LÀM VIỆC NHÓM**## **1. Khái niệm Conflict Resolution**<br>**Conflict Resolution (Giải quyết xung đột)** là quá trình các thành viên trong nhóm nhận diện, trao đổi và xử lý những bất đồng về quan điểm, lợi ích, mục tiêu hoặc cách thức làm việc nhằm tìm ra giải pháp mà các bên có thể chấp nhận. Quá trình này hướng đến việc giải quyết vấn đề một cách công bằng, hạn chế ảnh hưởng tiêu cực đến mối quan hệ giữa các thành viên và duy trì hiệu quả hoạt động chung của nhóm.<br>Cần hiểu rằng xung đột không phải lúc nào cũng tiêu cực. Nếu được giải quyết đúng cách, những ý kiến trái chiều có thể giúp nhóm nhìn nhận vấn đề từ nhiều góc độ, phát hiện thiếu sót và đưa ra quyết định tốt hơn.<br>## **2. Ba nguyên nhân phổ biến dẫn đến xung đột trong nhóm**<br>**Thứ nhất, bất đồng về quan điểm và mục tiêu.**<br>Mỗi thành viên có kiến thức, kinh nghiệm, suy nghĩ và cách tiếp cận vấn đề khác nhau. Vì vậy, họ có thể không thống nhất về ý tưởng, nội dung hoặc phương hướng thực hiện nhiệm vụ. Nếu không biết lắng nghe và tôn trọng ý kiến của nhau, những bất đồng này dễ dẫn đến tranh cãi.<br>*Ví dụ:* Khi làm bài thuyết trình, một thành viên muốn tập trung vào lý thuyết, trong khi người khác muốn sử dụng nhiều ví dụ thực tế.<br>**Thứ hai, phân chia công việc và trách nhiệm không đồng đều.**<br>Xung đột có thể xuất hiện khi khối lượng công việc không được phân chia hợp lý, nhiệm vụ không rõ ràng hoặc một số thành viên phải đảm nhận nhiều việc hơn những người khác. Điều này dễ tạo ra cảm giác thiếu công bằng và sự bất mãn trong nhóm.<br>*Ví dụ:* Một thành viên phải vừa tìm tài liệu, vừa thiết kế slide và chỉnh sửa bài, trong khi những người khác chỉ thực hiện nhiệm vụ đơn giản.<br>**Thứ ba, thiếu giao tiếp và khác biệt trong cách làm việc.**<br>Việc không trao đổi thường xuyên, phản hồi chậm hoặc không thống nhất thời hạn có thể dẫn đến hiểu lầm và ảnh hưởng đến tiến độ. Ngoài ra, mỗi người có thói quen làm việc khác nhau: người thích hoàn thành sớm, người thường làm sát hạn chót.<br>*Ví dụ:* Một thành viên thường xuyên nộp phần việc muộn mà không thông báo, khiến các thành viên khác không thể hoàn thiện bài đúng kế hoạch.<br>## **3. Vai trò của Conflict Resolution đối với hoạt động nhóm**<br>Kỹ năng giải quyết xung đột có vai trò quan trọng trong việc xây dựng một nhóm làm việc hiệu quả:<br>- **Tăng cường sự hợp tác:** Giúp các thành viên hiểu, tôn trọng và phối hợp với nhau tốt hơn.<br>- **Cải thiện giao tiếp:** Khuyến khích mọi người chủ động trao đổi, lắng nghe và phản hồi một cách tích cực.<br>- **Nâng cao chất lượng quyết định:** Tận dụng những quan điểm khác nhau để tìm ra giải pháp toàn diện và phù hợp hơn.<br>- **Duy trì tiến độ công việc:** Hạn chế những tranh cãi kéo dài, giúp nhóm tập trung vào mục tiêu chung.<br>- **Xây dựng tinh thần trách nhiệm:** Giúp mỗi thành viên nhận thức rõ vai trò và trách nhiệm của mình đối với kết quả tập thể.<br>Đặc biệt, đối với sinh viên năm nhất, kỹ năng này giúp thích nghi với môi trường đại học, nơi các bài tập nhóm đòi hỏi sự phối hợp giữa những người có tính cách, năng lực và phương pháp học tập khác nhau.<br>## **4. Bốn phương pháp giải quyết xung đột hiệu quả**<br><br><br>**1. Lắng nghe tích cực (Active Listening)**<br>Tạo cơ hội để mỗi thành viên trình bày quan điểm mà không bị ngắt lời hoặc phán xét. Sau đó, xác nhận rằng mình đã hiểu đúng ý kiến của đối phương. Cách này giúp giảm hiểu lầm và tạo cảm giác được tôn trọng.<br>**2. Giao tiếp cởi mở và thẳng thắn (Open Communication)**<br>Trao đổi trực tiếp về vấn đề đang xảy ra, sử dụng ngôn ngữ lịch sự và tập trung vào hành vi hoặc công việc thay vì công kích cá nhân. Ví dụ: thay vì nói \"Bạn thiếu trách nhiệm\", hãy nói \"Việc nộp bài muộn đang ảnh hưởng đến tiến độ chung\".<br>**3. Thỏa hiệp và hợp tác (Compromise and Collaboration)**<br>Cùng tìm kiếm phương án giải quyết đáp ứng những nhu cầu quan trọng của các bên. Thỏa hiệp là mỗi bên nhượng bộ một phần, còn hợp tác hướng đến giải pháp có lợi cho tất cả các bên. Nên ưu tiên hợp tác khi vấn đề ảnh hưởng lớn đến kết quả chung.<br>**4. Phân chia lại nhiệm vụ và thống nhất kế hoạch (Task Reallocation)**<br>Xác định rõ năng lực, thời gian và trách nhiệm của từng thành viên; sau đó điều chỉnh khối lượng công việc, thời hạn và tiêu chí hoàn thành. Phương pháp này đặc biệt hữu ích khi xung đột xuất phát từ sự phân công thiếu công bằng.<br><br><br>## **5. Phân tích tình huống thực tế**<br>**Tình huống: Bất đồng về cách triển khai bài tập nhóm ở đại học.**<br>Một nhóm gồm 5 sinh viên được giao thực hiện bài thuyết trình về chủ đề bảo vệ môi trường. Trong quá trình thảo luận, nhóm xuất hiện hai luồng ý kiến:<br><br><br>- Thành viên A muốn tập trung vào cơ sở lý thuyết và các khái niệm khoa học.<br>- Thành viên B muốn sử dụng tình huống thực tế, hình ảnh và video để bài thuyết trình sinh động hơn.<br><br><br>Hai thành viên đều cho rằng cách tiếp cận của mình phù hợp nhất. Cuộc tranh luận kéo dài khiến nhóm chưa thể thống nhất nội dung và ảnh hưởng đến tiến độ thực hiện.<br><br><br>**Cách giải quyết đề xuất:**<br><br><br>1. **Lắng nghe quan điểm của các bên**<br>Các thành viên lần lượt trình bày lý do lựa chọn phương án của mình, đồng thời lắng nghe ý kiến của những người còn lại.<br>2. **Đánh giá ưu điểm của từng phương án**<br>Nhóm nhận thấy lý thuyết giúp bài thuyết trình có cơ sở khoa học, trong khi ví dụ thực tế giúp người nghe dễ hiểu và dễ ghi nhớ.<br>3. **Thống nhất phương án kết hợp**<br><br><br>   Nhóm quyết định sử dụng lý thuyết làm nền tảng, kết hợp với hình ảnh, số liệu và tình huống thực tế để minh họa.<br>4. **Phân chia lại nhiệm vụ và thời hạn**<br><br><br>   Thành viên A phụ trách nội dung lý thuyết, thành viên B tìm kiếm ví dụ thực tế, những người còn lại phụ trách thiết kế slide, tổng hợp và thuyết trình. Nhóm thống nhất thời hạn hoàn thành từng phần.<br><br><br>**Tại sao lựa chọn cách giải quyết này?**<br><br><br>Đây là phương pháp kết hợp giữa lắng nghe, giao tiếp và hợp tác (Collaboration). Thay vì buộc một thành viên từ bỏ ý kiến, nhóm tận dụng ưu điểm của cả hai phương án để tạo ra kết quả tốt hơn. Đồng thời, việc phân chia nhiệm vụ rõ ràng giúp hạn chế xung đột tương tự trong quá trình thực hiện.<br><br><br>Qua tình huống này có thể thấy, giải quyết xung đột không có nghĩa là loại bỏ hoàn toàn những ý kiến trái chiều, mà là biến sự khác biệt thành cơ hội cải thiện kết quả chung.<br><br><br>## **6. Câu hỏi tình huống vận dụng**<br><br><br>**Tình huống:**<br><br><br>Nhóm bạn có 4 thành viên đang thực hiện một bài tập lớn. Tuy nhiên, một thành viên liên tục không hoàn thành nhiệm vụ đúng hạn, khiến những người còn lại phải làm thay. Khi được góp ý, bạn ấy cho rằng mình có quá nhiều việc cá nhân và cảm thấy các thành viên khác không thông cảm.<br><br><br>**Nếu là nhóm trưởng, bạn sẽ giải quyết tình huống này như thế nào?**<br><br><br>Bạn sẽ lựa chọn cách xử lý nào?<br><br><br>A. Bỏ qua vấn đề để tránh xảy ra tranh cãi.<br><br><br>B. Phê bình thành viên đó trước toàn nhóm để nâng cao trách nhiệm.<br><br><br>C. Trao đổi riêng để tìm hiểu khó khăn, sau đó cùng nhóm điều chỉnh nhiệm vụ và thời hạn phù hợp.<br><br><br>D. Loại thành viên đó khỏi nhóm ngay lập tức.<br><br><br>Giải thích ngắn gọn lý do lựa chọn:<br><br><br>Nộp câu trả lời<br><br><br>## **7. Tổng kết kiến thức**<br><br><br>**Conflict Resolution là một kỹ năng thiết yếu trong làm việc nhóm**, giúp các thành viên nhận diện và xử lý bất đồng thông qua lắng nghe, giao tiếp, hợp tác và thỏa hiệp. Đối với sinh viên đại học, điều quan trọng không phải là cố gắng tránh mọi xung đột, mà là biết cách giải quyết chúng một cách bình tĩnh, công bằng và có trách nhiệm để hướng đến mục tiêu chung.<br><br><br>*Ghi nhớ: Một nhóm làm việc hiệu quả không phải là nhóm không có bất đồng, mà là nhóm biết biến những bất đồng thành giải pháp.*", "imgs": []}]
+          },
+          {
+            title: "Thực hiện tác vụ 3: Tạo bộ câu hỏi ôn tập về chủ đề effective teamwork",
+            desc: "Đối chiếu mức độ đáp ứng của Prompt cơ bản, cải tiến và nâng cao ở cả 3 tác vụ về tính chọn lọc luận điểm, độ sâu lý thuyết gắn ví dụ thực tế và khả năng đánh giá tư duy/vận dụng.",
+            acc: [{"label": "Prompt cơ bản", "prompt": "Hãy tạo 10 câu hỏi trắc nghiệm về chủ đề Effective Teamwork dành cho sinh viên đại học, kèm đáp án.", "answer": "# **10 CÂU HỎI TRẮC NGHIỆM: EFFECTIVE TEAMWORK**<br><br>**Đối tượng:** Sinh viên đại học\\<br>**Mục tiêu:** Kiểm tra kiến thức về kỹ năng làm việc nhóm, giao tiếp, phân công nhiệm vụ, giải quyết xung đột và xây dựng tinh thần hợp tác.<br><br><br>## **Phần I. Câu hỏi trắc nghiệm**<br><br><br>**Câu 1. Effective Teamwork (Làm việc nhóm hiệu quả) được hiểu là gì?**<br><br><br>A. Các thành viên làm việc độc lập và chỉ ghép kết quả vào cuối dự án.<br><br><br>B. Các thành viên phối hợp, chia sẻ trách nhiệm và cùng hướng đến mục tiêu chung.<br><br><br>C. Nhóm trưởng đưa ra mọi quyết định và phân công toàn bộ công việc.<br><br><br>D. Mỗi thành viên cố gắng hoàn thành phần việc của mình mà không cần trao đổi.<br><br><br>**Câu 2. Yếu tố nào quan trọng nhất để đảm bảo sự phối hợp hiệu quả giữa các thành viên?**<br><br><br>A. Cạnh tranh cá nhân.<br><br><br>B. Giao tiếp và trao đổi thông tin thường xuyên.<br><br><br>C. Làm việc độc lập.<br><br><br>D. Tránh đưa ra ý kiến trái chiều.<br><br><br>**Câu 3. Tại sao việc phân chia nhiệm vụ rõ ràng lại quan trọng trong làm việc nhóm?**<br><br><br>A. Giúp một số thành viên giảm bớt trách nhiệm.<br><br><br>B. Giúp nhóm trưởng kiểm soát tất cả thành viên.<br><br><br>C. Giúp mỗi thành viên hiểu rõ vai trò, trách nhiệm và thời hạn hoàn thành công việc.<br><br><br>D. Giúp các thành viên không cần hỗ trợ lẫn nhau.<br><br><br>**Câu 4. Khi hai thành viên có ý kiến trái ngược nhau về hướng triển khai dự án, nhóm nên làm gì?**<br><br><br>A. Để nhóm trưởng tự quyết định mà không cần thảo luận.<br><br><br>B. Chọn ý kiến của người có kinh nghiệm hơn.<br><br><br>C. Lắng nghe cả hai quan điểm, phân tích ưu nhược điểm và thống nhất giải pháp phù hợp.<br><br><br>D. Bỏ qua ý kiến của cả hai để tránh tranh cãi.<br><br><br>**Câu 5. Conflict Resolution (Giải quyết xung đột) trong làm việc nhóm nhằm mục đích gì?**<br><br><br>A. Xác định thành viên đúng và sai.<br><br><br>B. Loại bỏ những thành viên có ý kiến khác biệt.<br><br><br>C. Giải quyết bất đồng, duy trì sự hợp tác và hướng đến mục tiêu chung.<br><br><br>D. Tránh mọi cuộc thảo luận có ý kiến trái chiều.<br><br><br>**Câu 6. Đâu là biểu hiện của Active Listening (Lắng nghe tích cực)?**<br><br><br>A. Ngắt lời người khác để bảo vệ quan điểm cá nhân.<br><br><br>B. Chỉ lắng nghe những ý kiến đồng tình với mình.<br><br><br>C. Chú ý, không ngắt lời và phản hồi phù hợp với ý kiến của người nói.<br><br><br>D. Vừa nghe vừa làm việc riêng.<br><br><br>**Câu 7. Một thành viên liên tục không hoàn thành nhiệm vụ đúng thời hạn. Cách xử lý phù hợp nhất là gì?**<br><br><br>A. Tự ý loại thành viên đó khỏi nhóm.<br><br><br>B. Trao đổi trực tiếp để tìm hiểu nguyên nhân và cùng điều chỉnh kế hoạch nếu cần thiết.<br><br><br>C. Phớt lờ vấn đề và chờ thành viên tự thay đổi.<br><br><br>D. Công khai chỉ trích thành viên trước cả lớp.<br><br><br>**Câu 8. Vai trò của Trust (Sự tin tưởng) trong làm việc nhóm là gì?**<br><br><br>A. Giúp các thành viên tránh phải chịu trách nhiệm cá nhân.<br><br><br>B. Tạo môi trường an toàn để các thành viên chia sẻ ý tưởng, hỗ trợ và phối hợp với nhau.<br><br><br>C. Giúp nhóm trưởng có toàn quyền quyết định.<br><br><br>D. Giảm nhu cầu giao tiếp giữa các thành viên.<br><br><br>**Câu 9. Trong quá trình làm bài tập nhóm, một thành viên đưa ra ý tưởng khác biệt nhưng có tính sáng tạo. Các thành viên còn lại nên làm gì?**<br><br><br>A. Bác bỏ vì ý tưởng không giống kế hoạch ban đầu.<br><br><br>B. Không quan tâm vì chưa được nhóm trưởng đề xuất.<br><br><br>C. Lắng nghe, đánh giá tính khả thi và cân nhắc áp dụng ý tưởng.<br><br><br>D. Yêu cầu thành viên đó làm theo quyết định của số đông.<br><br><br>**Câu 10. Điều gì thể hiện rõ nhất một nhóm làm việc hiệu quả?**<br><br><br>A. Tất cả thành viên đều có cùng quan điểm.<br><br><br>B. Nhóm trưởng đảm nhận phần lớn công việc.<br><br><br>C. Mỗi thành viên hoàn thành nhiệm vụ cá nhân mà không cần quan tâm đến người khác.<br><br><br>D. Các thành viên phối hợp, có trách nhiệm, hỗ trợ nhau và cùng đạt được mục tiêu chung.<br><br><br>## **Phần II. Đáp án và giải thích**<br><br><br>**Bảng đáp án**<br><br><br>Câu 1<br><br><br># **B**<br><br><br>Câu 2<br><br><br># **B**<br><br><br>Câu 3<br><br><br># **C**<br><br><br>Câu 4<br><br><br># **C**<br><br><br>Câu 5<br><br><br># **C**<br><br><br>Câu 6<br><br><br># **C**<br><br><br>Câu 7<br><br><br># **B**<br><br><br>Câu 8<br><br><br># **B**<br><br><br>Câu 9<br><br><br># **C**<br><br><br>Câu 10<br><br><br># **D**<br><br><br>**Gợi ý đánh giá kết quả:**<br><br><br>- 9–10 câu đúng: Nắm vững kiến thức.<br>- 7–8 câu đúng: Hiểu khá tốt, cần củng cố một số nội dung.<br>- 5–6 câu đúng: Cần ôn tập thêm.<br>- Dưới 5 câu đúng: Nên xem lại các nguyên tắc cơ bản về làm việc nhóm.<br><br><br>*Bộ câu hỏi bao quát 5 nội dung: Teamwork, Communication, Task Allocation, Conflict Resolution và Trust.*", "imgs": []}, {"label": "Prompt cải tiến", "prompt": "Bạn là giảng viên đại học đang thiết kế tài liệu ôn tập về chủ đề Effective Teamwork. Hãy tạo bộ 10 câu hỏi ôn tập với các yêu cầu dưới đây:<br>+ 2 câu nhận biết kiến thức cơ bản.<br>+ 3 câu thông hiểu về các nguyên tắc làm việc nhóm.<br>+ 5 câu vận dụng vào tình huống thực tế.<br>+ Kết hợp câu hỏi trắc nghiệm và câu hỏi tình huống.<br>+ Cung cấp đáp án và giải thích ngắn gọn cho từng câu.", "answer": "# **BỘ 10 CÂU HỎI ÔN TẬP: EFFECTIVE TEAMWORK**<br><br>Đối tượng: Sinh viên đại học | Mức độ: Nhận biết – Thông hiểu – Vận dụng<br><br><br>Bộ câu hỏi được chia thành 3 mức độ nhằm giúp sinh viên vừa củng cố kiến thức lý thuyết, vừa hiểu các nguyên tắc hợp tác và biết cách xử lý những tình huống thường gặp khi làm bài tập nhóm.<br><br><br>## **PHẦN I. NHẬN BIẾT (2 câu)**<br><br><br>**Câu 1. (Trắc nghiệm)** Effective Teamwork (Làm việc nhóm hiệu quả) được hiểu chính xác nhất là gì?<br><br><br>A. Các thành viên làm việc độc lập và chỉ tổng hợp kết quả vào cuối dự án.<br><br><br>B. Các thành viên phối hợp, chia sẻ trách nhiệm và cùng hướng đến mục tiêu chung.<br><br><br>C. Nhóm trưởng chịu trách nhiệm thực hiện và kiểm soát toàn bộ công việc.<br><br><br>D. Mỗi thành viên tập trung hoàn thành nhiệm vụ cá nhân mà không cần trao đổi.<br><br><br>**Câu 2. (Trắc nghiệm)** Kỹ năng nào sau đây giúp các thành viên hiểu và xử lý những bất đồng trong quá trình làm việc nhóm?<br><br><br>A. Time Management.<br><br><br>B. Active Listening.<br><br><br>C. Conflict Resolution.<br><br><br>D. Critical Thinking.<br><br><br>## **PHẦN II. THÔNG HIỂU (3 câu)**<br><br><br>**Câu 3. (Trắc nghiệm)** Tại sao việc phân chia nhiệm vụ rõ ràng lại là nguyên tắc quan trọng trong làm việc nhóm?<br><br><br>A. Giúp giảm sự tương tác giữa các thành viên.<br><br><br>B. Giúp mỗi thành viên hiểu rõ vai trò, trách nhiệm và thời hạn hoàn thành công việc.<br><br><br>C. Giúp nhóm trưởng có quyền quyết định mọi vấn đề.<br><br><br>D. Giúp các thành viên không cần hỗ trợ lẫn nhau.<br><br><br>**Câu 4. (Tự luận ngắn)** Phân biệt hai khái niệm *Collaboration* (Hợp tác) và *Cooperation* (Phối hợp). Vì sao Collaboration thường đòi hỏi sự tham gia và trao đổi sâu hơn giữa các thành viên?<br><br><br>**Câu 5. (Trắc nghiệm)** Một nhóm có các thành viên sở hữu quan điểm và thế mạnh khác nhau. Điều này mang lại lợi ích gì cho hoạt động nhóm nếu được quản lý tốt?<br><br><br>A. Làm tăng sự cạnh tranh và giảm tinh thần đoàn kết.<br><br><br>B. Khiến nhóm khó đạt được sự thống nhất.<br><br><br>C. Giúp nhóm tiếp cận vấn đề từ nhiều góc độ và đưa ra giải pháp sáng tạo hơn.<br><br><br>D. Khiến mỗi thành viên chỉ quan tâm đến nhiệm vụ riêng.<br><br><br>## **PHẦN III. VẬN DỤNG (5 câu)**<br><br><br>**Câu 6. (Tình huống – Trắc nghiệm)**<br><br><br>Trong quá trình thực hiện bài thuyết trình, hai thành viên bất đồng về cách triển khai nội dung. Một người muốn tập trung vào lý thuyết, người còn lại muốn sử dụng nhiều ví dụ thực tế. Nếu là nhóm trưởng, bạn nên làm gì?<br><br><br>A. Chọn phương án của thành viên có kinh nghiệm hơn.<br><br><br>B. Bỏ qua cả hai ý kiến để tránh tranh cãi.<br><br><br>C. Tổ chức thảo luận, đánh giá ưu điểm của từng phương án và tìm cách kết hợp phù hợp.<br><br><br>D. Để hai thành viên tự giải quyết mà không cần sự tham gia của nhóm.<br><br><br>**Câu 7. (Tình huống – Tự luận ngắn)**<br><br><br>Một thành viên trong nhóm liên tục nộp nhiệm vụ muộn, khiến những người khác phải làm thêm phần việc của bạn ấy. Khi được góp ý, thành viên này cho biết đang gặp khó khăn trong việc cân bằng thời gian học tập và cá nhân.<br><br><br>Bạn sẽ giải quyết tình huống này như thế nào để vừa đảm bảo tiến độ chung, vừa duy trì tinh thần hợp tác?<br><br><br>**Câu 8. (Tình huống – Trắc nghiệm)**<br><br><br>Nhóm bạn có 5 thành viên và được giao thực hiện một dự án trong 2 tuần. Tuy nhiên, hai thành viên đảm nhận phần lớn công việc, trong khi những người còn lại chưa có nhiệm vụ cụ thể.<br><br><br>Giải pháp nào phù hợp nhất?<br><br><br>A. Để hai thành viên có năng lực tốt tiếp tục đảm nhận phần lớn công việc.<br><br><br>B. Phân chia lại nhiệm vụ dựa trên năng lực, thời gian và trách nhiệm của từng người; đồng thời thống nhất thời hạn hoàn thành.<br><br><br>C. Yêu cầu tất cả thành viên thực hiện cùng một nhiệm vụ.<br><br><br>D. Chờ đến gần hạn nộp mới phân chia công việc.<br><br><br>**Câu 9. (Tình huống – Tự luận ngắn)**<br><br><br>Trong một buổi họp nhóm trực tuyến, một thành viên thường xuyên im lặng, không đóng góp ý kiến và ít phản hồi tin nhắn. Điều này khiến các thành viên khác cho rằng bạn ấy thiếu trách nhiệm.<br><br><br>Nếu là thành viên trong nhóm, bạn sẽ làm gì để cải thiện tình hình?<br><br><br>**Câu 10. (Tình huống – Trắc nghiệm)**<br><br><br>Nhóm bạn đã hoàn thành bài tập nhưng kết quả chưa đạt yêu cầu do các phần nội dung thiếu liên kết, cách trình bày không thống nhất. Nguyên nhân chủ yếu là các thành viên chỉ tập trung vào phần việc cá nhân mà không trao đổi trong quá trình thực hiện.<br><br><br>Bài học quan trọng nhất mà nhóm nên rút ra là gì?<br><br><br>A. Chỉ cần phân chia công việc ngay từ đầu là đủ.<br><br><br>B. Nên giao toàn bộ công việc cho một thành viên có năng lực tốt.<br><br><br>C. Cần duy trì giao tiếp, phối hợp và kiểm tra tiến độ thường xuyên trong suốt quá trình làm việc.<br><br><br>D. Nên giảm số lượng thành viên để tránh bất đồng.<br><br><br>## **PHẦN IV. ĐÁP ÁN VÀ GIẢI THÍCH**<br><br><br>## **Đáp án nhanh**<br><br><br>Câu 1<br><br><br># **B**<br><br><br>Câu 2<br><br><br># **C**<br><br><br>Câu 3<br><br><br># **B**<br><br><br>Câu 5<br><br><br># **C**<br><br><br>Câu 6<br><br><br># **C**<br><br><br>Câu 8<br><br><br># **B**<br><br><br>Câu 10<br><br><br># **C**<br><br><br>Câu 4, 7 và 9 là câu hỏi tự luận, có đáp án gợi ý bên dưới.<br><br><br>**Câu 1 – Đáp án B.**<br><br><br>Làm việc nhóm hiệu quả đòi hỏi sự phối hợp, chia sẻ trách nhiệm và cùng hướng đến mục tiêu chung, thay vì chỉ tập trung vào kết quả cá nhân.<br><br><br>**Câu 2 – Đáp án C.**<br><br><br>Conflict Resolution là kỹ năng nhận diện và giải quyết những bất đồng giữa các thành viên nhằm duy trì sự hợp tác và hiệu quả hoạt động nhóm.<br><br><br>**Câu 3 – Đáp án B.**<br><br><br>Phân chia nhiệm vụ rõ ràng giúp mỗi thành viên hiểu mình cần làm gì, chịu trách nhiệm đến đâu và hoàn thành khi nào, từ đó hạn chế chồng chéo công việc.<br><br><br>**Câu 4 – Đáp án gợi ý:**<br><br><br>- **Cooperation (Phối hợp):** Các thành viên cùng đóng góp và thực hiện những nhiệm vụ riêng biệt để đạt mục tiêu chung.<br>- **Collaboration (Hợp tác):** Các thành viên cùng trao đổi, xây dựng ý tưởng, đưa ra quyết định và giải quyết vấn đề một cách chủ động.<br><br><br>Collaboration đòi hỏi sự tương tác sâu hơn vì các thành viên không chỉ hoàn thành phần việc cá nhân mà còn cùng tham gia vào quá trình hình thành kết quả chung.<br><br><br>**Câu 5 – Đáp án C.**<br><br><br>Sự đa dạng về quan điểm và năng lực giúp nhóm có nhiều cách tiếp cận vấn đề, tận dụng thế mạnh của từng thành viên và nâng cao khả năng sáng tạo.<br><br><br>**Câu 6 – Đáp án C.**<br><br><br>Đây là cách giải quyết dựa trên Collaboration và Conflict Resolution. Việc lắng nghe, đánh giá và kết hợp các ý kiến giúp nhóm tìm được phương án phù hợp thay vì áp đặt quan điểm cá nhân.<br><br><br>**Câu 7 – Đáp án gợi ý:**<br><br><br>- Chủ động trao đổi riêng để tìm hiểu khó khăn của thành viên.<br>- Lắng nghe và thể hiện sự thông cảm, tránh chỉ trích cá nhân.<br>- Cùng điều chỉnh khối lượng công việc phù hợp với khả năng và thời gian.<br>- Thống nhất thời hạn mới và theo dõi tiến độ thực hiện.<br><br><br>Cách giải quyết này vừa thể hiện sự tôn trọng, vừa đảm bảo trách nhiệm của mỗi thành viên đối với mục tiêu chung.<br><br><br>**Câu 8 – Đáp án B.**<br><br><br>Phân chia lại nhiệm vụ dựa trên năng lực và thời gian giúp đảm bảo tính công bằng, phát huy thế mạnh cá nhân và tránh tình trạng một số thành viên phải đảm nhận quá nhiều công việc.<br><br><br>**Câu 9 – Đáp án gợi ý:**<br><br><br>- Chủ động liên hệ riêng để tìm hiểu nguyên nhân khiến thành viên ít tham gia.<br>- Khuyến khích bạn chia sẻ ý kiến trong các buổi họp.<br>- Giao nhiệm vụ cụ thể, phù hợp với khả năng của bạn.<br>- Thống nhất cách thức và thời gian phản hồi để cải thiện giao tiếp.<br><br><br>Không nên vội đánh giá thành viên thiếu trách nhiệm khi chưa tìm hiểu nguyên nhân thực tế.<br><br><br>**Câu 10 – Đáp án C.**<br><br><br>Làm việc nhóm hiệu quả không chỉ dừng lại ở việc hoàn thành nhiệm vụ cá nhân mà còn cần sự trao đổi, liên kết và kiểm tra kết quả chung trong suốt quá trình thực hiện.<br><br><br>## **PHẦN V. TỔNG KẾT KIẾN THỨC CẦN GHI NHỚ**<br><br><br>Qua 10 câu hỏi, sinh viên cần nắm vững 5 yếu tố cốt lõi của Effective Teamwork:<br><br><br>1. **Communication:** Giao tiếp rõ ràng, thường xuyên và tích cực.<br>2. **Collaboration:** Chủ động trao đổi, chia sẻ ý tưởng và cùng giải quyết vấn đề.<br>3. **Responsibility:** Có trách nhiệm với nhiệm vụ cá nhân và mục tiêu chung.<br>4. **Conflict Resolution:** Biết lắng nghe, xử lý bất đồng và tìm kiếm giải pháp phù hợp.<br>5. **Time Management:** Quản lý thời gian, thống nhất thời hạn và theo dõi tiến độ.<br><br><br>**Thông điệp quan trọng:** Một nhóm làm việc hiệu quả không chỉ được đánh giá qua kết quả cuối cùng mà còn qua cách các thành viên giao tiếp, phối hợp, chia sẻ trách nhiệm và cùng nhau vượt qua khó khăn trong quá trình thực hiện.", "imgs": []}, {"label": "Prompt nâng cao", "prompt": "Bạn là giảng viên đại học đang muốn thực hiện một dự án khảo sát với đối tượng sinh viên. Hãy xây dựng một bộ câu hỏi ôn tập có tính hệ thống về chủ đề Effective Teamwork dành cho sinh viên năm nhất.<br>Mục tiêu: Không chỉ kiểm tra khả năng ghi nhớ mà còn đánh giá mức độ hiểu và khả năng vận dụng kiến thức.<br>Yêu cầu:<br>+ Tạo 10 câu hỏi, chia thành 3 cấp độ:<br>2 câu nhận biết kiến thức cơ bản.<br>3 câu thông hiểu về các nguyên tắc làm việc nhóm.<br>5 câu vận dụng vào tình huống thực tế.<br>+ Sử dụng nhiều dạng câu hỏi: trắc nghiệm 4 lựa chọn, đúng/sai và tình huống thực tế.<br>+ Với mỗi câu trắc nghiệm, chỉ có một đáp án đúng và các phương án nhiễu phải hợp lý.<br>+ Với câu hỏi tình huống, xây dựng bối cảnh gần gũi với hoạt động học tập nhóm của sinh viên.<br>+ Cung cấp đáp án chi tiết kèm giải thích rõ ràng, dễ hiểu.<br>Hãy kiểm tra tính chính xác, tính đa dạng và mức độ phù hợp của bộ câu hỏi trước khi đưa ra kết quả.&nbsp;", "answer": "# **BỘ CÂU HỎI ÔN TẬP: EFFECTIVE TEAMWORK**<br><br>Đối tượng: Sinh viên năm nhất | Số lượng: 10 câu | Hình thức: Trắc nghiệm, đúng/sai và xử lý tình huống<br><br><br>## **I. Cấu trúc bộ câu hỏi**<br><br><br>Bộ câu hỏi được thiết kế theo ba cấp độ nhận thức, từ ghi nhớ kiến thức cơ bản đến phân tích và vận dụng vào hoạt động học tập nhóm ở đại học.<br><br><br>- **Nhận biết (2 câu):** Kiểm tra khả năng nhận diện khái niệm và nguyên tắc cơ bản.<br>- **Thông hiểu (3 câu):** Đánh giá khả năng giải thích ý nghĩa và vai trò của các nguyên tắc làm việc nhóm.<br>- **Vận dụng (5 câu):** Kiểm tra khả năng lựa chọn cách giải quyết phù hợp trong những tình huống thực tế.<br><br><br>## **II. Hệ thống câu hỏi**<br><br><br>### **A. Cấp độ 1 – Nhận biết (2 câu)**<br><br><br>**Câu 1. (Trắc nghiệm)** Effective Teamwork (làm việc nhóm hiệu quả) được hiểu chính xác nhất là gì?<br><br><br>A. Các thành viên hoàn thành nhiệm vụ cá nhân mà không cần trao đổi với nhau.<br><br><br>B. Các thành viên phối hợp, chia sẻ trách nhiệm và cùng hướng đến mục tiêu chung.<br><br><br>C. Nhóm trưởng phân công công việc và tự chịu trách nhiệm về kết quả cuối cùng.<br><br><br>D. Mỗi thành viên thực hiện phần việc của mình theo cách riêng, không cần thống nhất.<br><br><br>**Câu 2. (Đúng/Sai)** Trong quá trình làm việc nhóm, Conflict Resolution (giải quyết xung đột) là khả năng nhận diện và xử lý những bất đồng một cách tích cực nhằm tìm ra giải pháp phù hợp cho các bên.<br><br><br>- A. Đúng.<br>- B. Sai.<br><br><br>### **B. Cấp độ 2 – Thông hiểu (3 câu)**<br><br><br>**Câu 3. (Trắc nghiệm)** Vì sao việc phân chia nhiệm vụ rõ ràng lại có vai trò quan trọng trong làm việc nhóm?<br><br><br>A. Giúp mỗi thành viên chỉ cần quan tâm đến phần việc của mình.<br><br><br>B. Giúp nhóm trưởng dễ dàng kiểm soát và quyết định mọi hoạt động.<br><br><br>C. Giúp các thành viên hiểu rõ trách nhiệm, hạn chế chồng chéo và đảm bảo tiến độ chung.<br><br><br>D. Giúp giảm nhu cầu trao đổi giữa các thành viên trong quá trình thực hiện.<br><br><br>**Câu 4. (Đúng/Sai)** Một nhóm có thể được xem là làm việc hiệu quả nếu tất cả thành viên đều đồng ý với ý kiến của nhóm trưởng, kể cả khi họ có quan điểm khác.<br><br><br>- A. Đúng.<br>- B. Sai.<br><br><br>**Câu 5. (Trắc nghiệm)** Một nhóm học tập có các thành viên với chuyên ngành, kinh nghiệm và góc nhìn khác nhau. Lợi ích quan trọng nhất của sự đa dạng này là gì?<br><br><br>A. Giúp nhóm tránh hoàn toàn những bất đồng trong quá trình thảo luận.<br><br><br>B. Giúp nhóm có nhiều góc nhìn, từ đó mở rộng ý tưởng và nâng cao chất lượng quyết định.<br><br><br>C. Giúp các thành viên không cần thống nhất phương pháp làm việc.<br><br><br>D. Giúp một thành viên có năng lực nổi bật dễ dàng quyết định thay cả nhóm.<br><br><br>### **C. Cấp độ 3 – Vận dụng (5 câu)**<br><br><br>**Câu 6. (Tình huống – Trắc nghiệm)**<br><br><br>Trong quá trình chuẩn bị bài thuyết trình môn học, nhóm bạn xảy ra bất đồng. Một số thành viên muốn tập trung vào cơ sở lý thuyết, trong khi những người khác cho rằng cần đưa thêm ví dụ thực tiễn để bài thuyết trình sinh động hơn.<br><br><br>Nếu là thành viên trong nhóm, bạn nên làm gì?<br><br><br>A. Đồng ý với nhóm đông người hơn để nhanh chóng kết thúc tranh luận.<br><br><br>B. Bảo vệ quan điểm cá nhân và yêu cầu các thành viên khác làm theo.<br><br><br>C. Lắng nghe các ý kiến, cùng đánh giá yêu cầu đề bài và kết hợp lý thuyết với ví dụ thực tiễn nếu phù hợp.<br><br><br>D. Đề nghị nhóm trưởng tự quyết định để tránh mất thời gian.<br><br><br>**Câu 7. (Tình huống – Trả lời ngắn)**<br><br><br>Nhóm bạn được giao thực hiện một bài tập lớn trong hai tuần. Tuy nhiên, một thành viên liên tục nộp phần việc muộn, khiến tiến độ của cả nhóm bị ảnh hưởng. Khi trao đổi, bạn biết thành viên này đang gặp khó khăn trong việc cân bằng lịch học và các hoạt động cá nhân.<br><br><br>Bạn sẽ xử lý tình huống như thế nào để vừa đảm bảo tiến độ chung, vừa duy trì sự hợp tác giữa các thành viên?<br><br><br>**Câu 8. (Tình huống – Trắc nghiệm)**<br><br><br>Trong một dự án nhóm, bạn nhận thấy hai thành viên đang phải đảm nhận phần lớn khối lượng công việc, trong khi một số thành viên khác chưa đóng góp tương xứng.<br><br><br>Cách xử lý nào thể hiện tinh thần trách nhiệm và làm việc nhóm hiệu quả nhất?<br><br><br>A. Để hai thành viên có năng lực tốt tiếp tục hoàn thành công việc vì như vậy sẽ nhanh hơn.<br><br><br>B. Phê bình công khai những thành viên chưa hoàn thành nhiệm vụ để tạo áp lực.<br><br><br>C. Trao đổi với cả nhóm, rà soát khối lượng công việc và phân chia lại nhiệm vụ dựa trên năng lực, thời gian của từng người.<br><br><br>D. Tự nhận thêm công việc để tránh ảnh hưởng đến kết quả chung.<br><br><br>**Câu 9. (Tình huống – Trả lời ngắn)**<br><br><br>Trong các buổi họp trực tuyến để chuẩn bị bài thuyết trình, một thành viên thường xuyên im lặng, không đóng góp ý kiến và ít phản hồi tin nhắn của nhóm. Các thành viên khác bắt đầu cho rằng bạn ấy thiếu trách nhiệm.<br><br><br>Nếu là nhóm trưởng, bạn sẽ làm gì để tìm hiểu nguyên nhân và khuyến khích thành viên này tham gia tích cực hơn?<br><br><br>**Câu 10. (Tình huống – Trắc nghiệm)**<br><br><br>Nhóm bạn đã hoàn thành tất cả các phần nội dung của một bài báo cáo. Tuy nhiên, khi ghép lại, bài làm thiếu sự liên kết, có nhiều ý trùng lặp và cách trình bày không thống nhất.<br><br><br>Đâu là giải pháp phù hợp nhất để cải thiện chất lượng sản phẩm chung?<br><br><br>A. Giữ nguyên các phần vì mỗi thành viên đã hoàn thành đúng nhiệm vụ được giao.<br><br><br>B. Yêu cầu một thành viên có năng lực tốt nhất viết lại toàn bộ báo cáo.<br><br><br>C. Cùng rà soát nội dung, thống nhất bố cục, điều chỉnh những phần trùng lặp và phân công người tổng hợp, chỉnh sửa cuối cùng.<br><br><br>D. Xóa những phần có nội dung khác nhau để báo cáo ngắn gọn hơn.<br><br><br>## **III. Đáp án và giải thích chi tiết**<br><br><br>### **A. Cấp độ nhận biết**<br><br><br>**Câu 1: B**<br><br><br>- Làm việc nhóm hiệu quả không đơn thuần là tập hợp nhiều cá nhân cùng thực hiện nhiệm vụ.<br>- Các thành viên cần phối hợp, giao tiếp, chia sẻ trách nhiệm và hướng đến một mục tiêu chung.<br>- Những phương án còn lại nhấn mạnh hoạt động cá nhân hoặc vai trò độc quyền của nhóm trưởng, chưa phản ánh đúng bản chất của teamwork.<br><br><br>**Câu 2: A – Đúng**<br><br><br>- Conflict Resolution là quá trình nhận diện, trao đổi và giải quyết bất đồng một cách mang tính xây dựng.<br>- Mục tiêu không phải loại bỏ mọi ý kiến trái chiều mà là tìm ra giải pháp phù hợp, đồng thời duy trì mối quan hệ hợp tác giữa các thành viên.<br><br><br>### **B. Cấp độ thông hiểu**<br><br><br>**Câu 3: C**<br><br><br>- Phân chia nhiệm vụ rõ ràng giúp mỗi thành viên biết mình cần làm gì, chịu trách nhiệm đến đâu và phải hoàn thành khi nào.<br>- Điều này hạn chế tình trạng nhiều người cùng làm một việc trong khi những nhiệm vụ khác bị bỏ sót.<br>- Làm việc nhóm hiệu quả còn đòi hỏi các thành viên theo dõi và hỗ trợ tiến độ chung, chứ không chỉ hoàn thành phần việc cá nhân.<br><br><br>**Câu 4: B – Sai**<br><br><br>- Làm việc nhóm hiệu quả không có nghĩa là mọi người luôn đồng tình với nhau.<br>- Những ý kiến khác biệt có thể giúp nhóm phát hiện hạn chế, xem xét vấn đề từ nhiều góc độ và đưa ra quyết định tốt hơn.<br>- Điều quan trọng là các thành viên biết lắng nghe, tôn trọng và thảo luận dựa trên lập luận thay vì áp đặt quan điểm.<br><br><br>**Câu 5: B**<br><br><br>- Sự đa dạng về kiến thức, kinh nghiệm và góc nhìn giúp nhóm tiếp cận vấn đề toàn diện hơn.<br>- Các thành viên có thể bổ sung thế mạnh cho nhau, tạo ra nhiều ý tưởng và nâng cao chất lượng giải pháp.<br>- Tuy nhiên, sự đa dạng chỉ phát huy tác dụng khi nhóm có khả năng giao tiếp và phối hợp tốt.<br><br><br>### **C. Cấp độ vận dụng**<br><br><br>**Câu 6: C**<br><br><br>- Đây là cách tiếp cận dựa trên Active Listening (lắng nghe chủ động) và Collaboration (hợp tác).<br>- Thay vì bảo vệ quan điểm cá nhân, các thành viên cần xem xét mục tiêu và yêu cầu của bài tập.<br>- Việc kết hợp lý thuyết với ví dụ thực tiễn có thể giúp bài thuyết trình vừa có cơ sở học thuật vừa dễ hiểu, sinh động hơn.<br><br><br>**Câu 7: Gợi ý trả lời**<br><br><br>Em sẽ chủ động trao đổi riêng với thành viên đó để tìm hiểu khó khăn cụ thể, tránh vội vàng đánh giá hoặc chỉ trích. Sau đó, em cùng nhóm xem xét lại khối lượng công việc, điều chỉnh nhiệm vụ hoặc thời hạn nếu cần thiết. Đồng thời, nhóm nên thống nhất những mốc thời gian cụ thể để theo dõi tiến độ và đảm bảo thành viên vẫn hoàn thành trách nhiệm của mình.<br><br><br>*Giải thích:*<br><br><br>- **Communication:** Trao đổi thẳng thắn để hiểu nguyên nhân.<br>- **Empathy:** Thể hiện sự cảm thông với khó khăn của người khác.<br>- **Responsibility:** Điều chỉnh công việc nhưng vẫn đảm bảo trách nhiệm cá nhân.<br>- **Time Management:** Thống nhất lại thời hạn để không ảnh hưởng đến tiến độ chung.<br><br><br>**Câu 8: C**<br><br><br>- Phân chia công việc cần dựa trên năng lực, thời gian và khả năng đóng góp của từng thành viên.<br>- Trao đổi công khai giúp nhóm nhìn nhận vấn đề khách quan, tránh đổ lỗi hoặc tạo áp lực không cần thiết.<br>- Phân công lại hợp lý vừa đảm bảo tính công bằng, vừa nâng cao trách nhiệm của từng người.<br><br><br>**Câu 9: Gợi ý trả lời**<br><br><br>Trước tiên, em sẽ chủ động liên hệ riêng với thành viên đó để tìm hiểu lý do chưa tham gia tích cực, thay vì đưa ra nhận xét khi chưa biết rõ nguyên nhân. Nếu bạn gặp khó khăn trong việc theo dõi nội dung hoặc chưa tự tin đóng góp ý kiến, em sẽ hỗ trợ giải thích và khuyến khích bạn chia sẻ suy nghĩ. Ngoài ra, em có thể giao một nhiệm vụ cụ thể phù hợp với khả năng của bạn, đồng thời tạo cơ hội để bạn phát biểu trong các buổi họp tiếp theo.<br><br><br>*Giải thích:*<br><br><br>- Không nên mặc định sự im lặng đồng nghĩa với thiếu trách nhiệm.<br>- Việc trao đổi riêng giúp xây dựng sự tin tưởng và xác định nguyên nhân thực sự.<br>- Giao nhiệm vụ rõ ràng và khuyến khích đóng góp giúp thành viên có cơ hội tham gia tích cực hơn.<br><br><br>**Câu 10: C**<br><br><br>- Một bài báo cáo nhóm không chỉ cần các phần nội dung riêng lẻ được hoàn thành mà còn phải đảm bảo tính thống nhất và liên kết.<br>- Nhóm cần cùng rà soát, sắp xếp bố cục, loại bỏ nội dung trùng lặp và thống nhất cách trình bày.<br>- Việc phân công người tổng hợp giúp sản phẩm cuối cùng có tính nhất quán mà vẫn giữ được đóng góp của các thành viên.<br><br><br>## **IV. Kiểm tra tính phù hợp của bộ câu hỏi**<br><br><br>Bộ câu hỏi được xây dựng theo các tiêu chí sau:<br><br><br>- **Tính hệ thống:** Đảm bảo đúng cơ cấu 2 câu nhận biết, 3 câu thông hiểu và 5 câu vận dụng.<br>- **Tính đa dạng:** Kết hợp trắc nghiệm 4 lựa chọn, đúng/sai và câu hỏi tình huống trả lời ngắn.<br>- **Tính chính xác:** Các câu trắc nghiệm có một đáp án đúng rõ ràng; phương án nhiễu phản ánh những cách xử lý chưa phù hợp thường gặp trong làm việc nhóm.<br>- **Tính thực tiễn:** Tình huống xoay quanh những vấn đề sinh viên năm nhất thường gặp như bất đồng quan điểm, chậm tiến độ, phân chia công việc không đồng đều và thiếu sự phối hợp.<br>- **Tính đánh giá:** Không chỉ kiểm tra khả năng ghi nhớ khái niệm mà còn xem xét khả năng lựa chọn giải pháp, giao tiếp và xử lý vấn đề.<br><br><br>**Đáp án trắc nghiệm và đúng/sai tổng hợp:**<br><br><br>- Câu 1: B<br>- Câu 2: A – Đúng<br>- Câu 3: C<br>- Câu 4: B – Sai<br>- Câu 5: B<br>- Câu 6: C<br>- Câu 8: C<br>- Câu 10: C<br><br><br>**Lưu ý khi sử dụng khảo sát:** Câu 7 và câu 9 là câu hỏi mở, nên đánh giá dựa trên mức độ phù hợp của giải pháp, khả năng giao tiếp, tinh thần trách nhiệm và sự cân bằng giữa lợi ích cá nhân với mục tiêu chung, thay vì yêu cầu sinh viên phải trả lời giống hoàn toàn đáp án gợi ý.", "imgs": []}]
+          },
+          {
+            title: "So sánh kết quả giữa 3 mức độ prompt &amp; Phân tích nguyên nhân hiệu quả &amp; đúc kết nguyên tắc viết Prompt",
+            desc: "Phân tích sự khác biệt về kết quả ở 3 mức độ Prompt, xác định các yếu tố ảnh hưởng đến hiệu quả và rút ra 4 nguyên tắc xây dựng Prompt: rõ ràng, đầy đủ bối cảnh, cụ thể về đầu ra và liên tục kiểm tra, điều chỉnh.",
+            imgs: [{ src: "bai-3-buoc-4-1.jpg" }, { src: "bai-3-buoc-4-2.jpg" }]
+          }
+        ],
+        conclusion: "Chất lượng câu trả lời phụ thuộc rất nhiều vào chất lượng câu hỏi. Một prompt mơ hồ thường cho ra kết quả chung chung, trong khi prompt nêu rõ vai trò, yêu cầu và giới hạn sẽ hữu ích hơn hẳn. Qua bài học này, mình nhận ra viết prompt cũng là một cách rèn luyện khả năng diễn đạt và tư duy mạch lạc, điều rất gần với việc học ngôn ngữ."
+      },
+      {
+        id: 'bai-4',
+        number: 'Bài 4',
+        title: 'Giao tiếp và hợp tác trong môi trường số',
+        subtitle: 'Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm',
+        summaryBadge: '4 công cụ làm việc nhóm',
+        images: [], // Thêm ảnh: { src: 'bai-1-1.png', caption: 'Chú thích' }
+        noEmptySlot: true,
+        objective: "Mình đạt ra mục tiêu rằng sau khi hoàn thành bài học này bản thân sẽ biết sử dụng các công cụ làm việc nhóm như tài liệu chia sẻ, bảng phân công và kênh trao đổi. Nhờ đó, cả nhóm có thể cùng cập nhật thông tin, theo dõi tiến độ và hạn chế tình trạng chồng chéo công việc.",
+        steps: [
+          {
+            title: "Quản lý dự án & tiến độ với Microsoft Planner",
+            desc: "Với môn học này, nhóm em sử dụng Microsoft Planner để phân chia, quản lý cũng như theo dõi các nhiệm vụ trong quá trình thực hiện dự án nhóm. Thông qua nền tảng này, em có thể nắm bắt những công việc cần hoàn thành, thời hạn thực hiện cũng như tình trạng tiến độ của từng nhiệm vụ của từng thành viên.",
+            imgs: [{ src: "bai-4-buoc-1-1.jpg" }],
+            acc: [{"label": "Các tác vụ đã thực hiện", "kind": "note", "answer": "- Truy cập bảng kế hoạch chung của nhóm, phân chia nhiệm vụ cho các thành viên- Theo dõi thời hạn hoàn thành để chủ động sắp xếp lịch trình học tập và thời gian làm việc cá nhân<br>- Cập nhật trạng thái nhiệm vụ khi bắt đầu thực hiện, đang tiến hành hoặc đã hoàn thành<br>- Quan sát tiến độ thực hiện công việc của các thành viên khác để nắm bắt tình hình chung của dự án<br>- Kiểm tra những nhiệm vụ chưa hoàn thành nhằm chủ động điều chỉnh kế hoạch và phối hợp khi cần thiết.", "imgs": []}, {"label": "Hiệu quả của công cụ đối với công việc cá nhân", "kind": "note", "answer": "- Trước hết, công cụ giúp em nhận biết những nhiệm vụ cần thực hiện, từ đó xác định được công việc nào cần ưu tiên và công việc nào có thể hoàn thành sau. Việc hiển thị thời hạn cụ thể cũng giúp em có ý thức hơn trong việc quản lý thời gian, hạn chế tình trạng trì hoãn hoặc bỏ sót nhiệm vụ.- Bên cạnh đó, tính năng cập nhật trạng thái công việc giúp em dễ dàng tự đánh giá tiến độ của bản thân. Khi hoàn thành một nhiệm vụ và cập nhật trạng thái trên hệ thống, em có thể theo dõi những phần việc còn lại và chủ động chuyển sang nhiệm vụ tiếp theo. Điều này góp phần tạo nên thói quen làm việc có kế hoạch và có trách nhiệm hơn.<br>- Một lợi ích khác là khả năng theo dõi tiến độ chung của nhóm. Em không chỉ quan tâm đến phần việc cá nhân mà còn có thể nhận biết tình trạng thực hiện của các thành viên khác. Nhờ vậy, em hiểu rõ hơn mối liên hệ giữa nhiệm vụ của bản thân và kết quả chung, từ đó có ý thức hoàn thành công việc đúng thời hạn để không ảnh hưởng đến tiến độ của cả nhóm.", "imgs": []}, {"label": "Thách thức gặp phải và cách giải quyết", "kind": "note", "answer": "- Trong quá trình sử dụng Microsoft Planner, khó khăn đầu tiên em gặp phải là việc phải theo dõi nhiều nhiệm vụ cùng lúc, đặc biệt khi các công việc có thời hạn gần nhau. Nếu không sắp xếp hợp lý, em dễ bị nhầm lẫn về mức độ ưu tiên hoặc phân bổ thời gian chưa phù hợp.=&gt; Để giải quyết vấn đề này, em chủ động kiểm tra bảng nhiệm vụ thường xuyên, chú ý đến thời hạn của từng công việc và ưu tiên xử lý những nhiệm vụ quan trọng hoặc sắp đến hạn. Đồng thời, em cố gắng chia nhỏ những công việc có khối lượng lớn để dễ dàng kiểm soát tiến độ.", "imgs": []}]
+          },
+          {
+            title: "Đồng soạn thảo và chỉnh sửa tài liệu trên Google Docs",
+            desc: "Google Docs là công cụ được nhóm em sử dụng để xây dựng, chỉnh sửa và hoàn thiện nội dung trong quá trình làm việc nhóm. Điểm nổi bật của nền tảng này là cho phép nhiều thành viên cùng thao tác trên một tài liệu trực tuyến, tạo điều kiện thuận lợi cho việc trao đổi ý tưởng.",
+            imgs: [{ src: "bai-4-buoc-2-1.jpg" }],
+            acc: [{"label": "Các tác vụ đã thực hiện", "kind": "note", "answer": "- Truy cập tài liệu chung của nhóm để nắm bắt nội dung và cấu trúc tổng thể.- Trực tiếp soạn thảo, bổ sung thông tin và hoàn thiện phần nội dung được phân công.<br>- Đọc và kiểm tra nội dung do các thành viên khác đóng góp nhằm đảm bảo sự liên kết giữa các phần.<br>- Chỉnh sửa cách diễn đạt, lỗi chính tả và những nội dung chưa thực sự rõ ràng.<br>- Sử dụng tính năng nhận xét để đóng góp ý kiến hoặc trao đổi về những phần cần điều chỉnh.", "imgs": []}, {"label": "Hiệu quả của công cụ đối với công việc cá nhân", "kind": "note", "answer": "- Google Docs giúp em tiết kiệm thời gian và nâng cao hiệu quả trong quá trình xử lý nội dung. Thay vì phải tạo nhiều bản tài liệu khác nhau và gửi qua lại giữa các thành viên, nhóm có thể cùng làm việc trên một tài liệu, điều nàygiúp hạn chế tình trạng trùng lặp thông tin và thất lạc nội dung.- Tính năng chỉnh sửa theo thời gian thực tạo điều kiện để em theo dõi sự đóng góp của các thành viên và tiếp nhận phản hồi một cách nhanh chóng. Khi có ý kiến cần điều chỉnh, em có thể trực tiếp sửa đổi nội dung ngay trên tài liệu.", "imgs": []}, {"label": "Thách thức gặp phải và cách giải quyết", "kind": "note", "answer": "- Một trong những khó khăn em gặp phải khi sử dụng Google Docs là việc nhiều thành viên cùng chỉnh sửa một tài liệu có thể dẫn đến sự chồng chéo về nội dung. Đôi khi, các thành viên có cách diễn đạt hoặc quan điểm khác nhau, khiến tài liệu chưa thực sự thống nhất về cấu trúc.=&gt; Để giải quyết vấn đề này, em chú trọng trao đổi và phân chia cụ thể với các thành viên trước khi chỉnh sửa những nội dung có liên quan đến phần việc của người khác. Khi nhận được góp ý, em xem xét tính hợp lý của phản hồi và điều chỉnh nội dung để đảm bảo sự thống nhất chung thay vì chỉ giữ nguyên cách viết ban đầu.<br>- Việc theo dõi quá nhiều thay đổi trong tài liệu đôi khi khiến em khó xác định đâu là nội dung đã được thống nhất cuối cùng. <br>=&gt; Vì vậy, em chủ động kiểm tra các phần được chỉnh sửa, đọc lại toàn bộ nội dung sau mỗi lần cập nhật và trao đổi với nhóm khi có những điểm chưa rõ ràng.", "imgs": []}]
+          },
+          {
+            title: "Lưu trữ, phân loại và chia sẻ tệp qua Google Drive",
+            desc: "Nhóm em đã sử dụng Google Drive để lưu trữ, quản lý và chia sẻ tài liệu phục vụ cho quá trình thực hiện dự án. Đây là không gian làm việc chung giúp các thành viên có thể truy cập những tài liệu cần thiết mà không bị giới hạn bởi thiết bị hay vị trí địa lý.",
+            imgs: [{ src: "bai-4-buoc-3-1.jpg" }],
+            acc: [{"label": "Các tác vụ đã thực hiện", "kind": "note", "answer": "- Truy cập thư mục chung của nhóm để tìm kiếm và sử dụng những tài liệu liên quan đến dự án.- Tải lên và chia sẻ các tệp tài liệu phục vụ cho phần công việc được giao.<br>- Sắp xếp tài liệu vào các thư mục phù hợp để thuận tiện cho việc lưu trữ và tìm kiếm.<br>- Sử dụng các tài liệu được lưu trữ trên Drive để phục vụ việc soạn thảo và chỉnh sửa trên Google Docs.<br>- Kiểm tra quyền truy cập và khả năng mở tài liệu khi cần phối hợp với các thành viên khác.", "imgs": []}, {"label": "Hiệu quả của công cụ đối với công việc cá nhân", "kind": "note", "answer": "- Google Drive giúp em quản lý tài liệu khoa học và thuận tiện hơn. Thay vì lưu trữ tất cả tệp trên máy tính cá nhân hoặc tìm kiếm lại trong các cuộc trò chuyện, em có thể truy cập trực tiếp vào thư mục chung để tìm tài liệu cần thiết.- Một ưu điểm nổi bật của công cụ là khả năng đồng bộ dữ liệu trên nhiều thiết bị. Em có thể truy cập tài liệu bằng máy tính hoặc điện thoại khi cần thiết, nhờ đó linh hoạt hơn trong việc học tập và thực hiện nhiệm vụ. <br>- Bên cạnh đó, khả năng chia sẻ tài liệu giúp quá trình phối hợp giữa các thành viên trở nên nhanh chóng hơn. Mọi người có thể cùng truy cập một nguồn tài liệu thay vì phải gửi nhiều bản sao riêng lẻ. Việc kết hợp Google Drive với Google Docs cũng tạo nên quy trình làm việc liền mạch: tài liệu được lưu trữ trên Drive, sau đó có thể mở và chỉnh sửa trực tiếp trên Docs.", "imgs": []}, {"label": "Thách thức gặp phải và cách giải quyết", "kind": "note", "answer": "- Khó khăn đầu tiên em gặp phải là việc quản lý số lượng tài liệu và xác định vị trí lưu trữ phù hợp. Khi có nhiều thành viên cùng tải lên tài liệu, thư mục chung có thể xuất hiện nhiều tệp với tên gọi hoặc nội dung tương tự nhau, khiến việc tìm kiếm đôi khi mất thời gian.=&gt; Để khắc phục, em chú ý kiểm tra tên và nội dung tài liệu trước khi sử dụng, đồng thời ưu tiên lưu trữ các tệp vào đúng thư mục theo chủ đề hoặc nhiệm vụ. Khi chia sẻ tài liệu, em cũng chú trọng đặt tên tệp rõ ràng để các thành viên khác dễ dàng nhận biết.<br>- Một vấn đề khác là quyền truy cập tài liệu. Trong một số trường hợp, thành viên có thể gặp khó khăn khi mở hoặc chỉnh sửa tệp do chưa được cấp quyền phù hợp. <br>=&gt; Để giải quyết, em kiểm tra lại thiết lập chia sẻ và chủ động trao đổi với người quản lý tài liệu để được cấp quyền truy cập cần thiết.", "imgs": []}]
+          },
+          {
+            title: "Trao đổi và điều phối nhóm qua Google Meet",
+            desc: "Google Meet là công cụ được em sử dụng để giao tiếp và trao đổi trực tuyến với các thành viên trong nhóm. Thông qua những buổi họp, nhóm có thể thảo luận về nội dung dự án, giải quyết những vấn đề phát sinh và thống nhất phương hướng thực hiện công việc.",
+            imgs: [{ src: "bai-4-buoc-4-1.jpg" }],
+            acc: [{"label": "Các tác vụ đã thực hiện", "kind": "note", "answer": "- Truy cập và tham gia các buổi họp trực tuyến theo thời gian đã thống nhất với nhóm.- Lắng nghe nội dung trao đổi, yêu cầu công việc và những ý kiến đóng góp từ các thành viên.<br>- Chủ động trình bày quan điểm cá nhân về những vấn đề liên quan đến nhiệm vụ được giao.<br>- Đặt câu hỏi khi gặp những nội dung chưa rõ ràng hoặc cần được giải thích thêm.<br>- Cùng các thành viên thảo luận, điều chỉnh kế hoạch và thống nhất hướng giải quyết những vấn đề phát sinh.", "imgs": []}, {"label": "Hiệu quả của công cụ đối với công việc cá nhân", "kind": "note", "answer": "- Trước hết, Google Meet mang lại hiệu quả trong việc giao tiếp và kết nối giữa các thành viên trong nhóm. Các cuộc họp trực tuyến giúp thông tin được truyền đạt trực tiếp, rõ ràng và có tính tương tác cao hơn. Thông qua việc trao đổi bằng lời nói, em có thể giải thích quan điểm của bản thân, tiếp nhận phản hồi ngay lập tức và làm rõ những vấn đề còn chưa thống nhất. Điều này giúp hạn chế tình trạng hiểu sai thông tin hoặc kéo dài thời gian trao đổi qua nhiều tin nhắn.- Không chỉ vậy, Google Meet còn tạo cơ hội rèn luyện kỹ năng giao tiếp và trình bày trước tập thể. Việc tham gia thảo luận đòi hỏi em phải biết lắng nghe, lựa chọn thông tin quan trọng và diễn đạt suy nghĩ một cách dễ hiểu. Đồng thời, em cũng học được cách tôn trọng ý kiến khác biệt và phối hợp với những người có cách suy nghĩ khác nhau.<br>- Không chỉ vậy, công cụ này cho phép các thành viên có thể linh hoạt tham gia dù họ đang ở bất kì địa điểm nào. Điều này giúp tiết kiệm thời gian di chuyển và tạo điều kiện để nhóm duy trì hoạt động ngay cả khi lịch trình cá nhân không đồng nhất.", "imgs": []}, {"label": "Thách thức gặp phải và cách giải quyết", "kind": "note", "answer": "- Trong quá trình sử dụng Google Meet, một trong những khó khăn em gặp phải là việc sắp xếp thời gian để tất cả thành viên có thể tham gia đầy đủ các buổi họp. Do mỗi người có lịch học và công việc cá nhân khác nhau nên việc tìm được một khung giờ phù hợp đôi khi không dễ dàng. Để giải quyết, em chủ động phối hợp với các thành viên nhằm thống nhất thời gian họp phù hợp với đa số. Đồng thời, em cố gắng sắp xếp công việc cá nhân để tham gia đúng giờ, đảm bảo không bỏ lỡ những nội dung quan trọng.<br>- Bên cạnh đó, giao tiếp trực tuyến đôi khi khiến việc trao đổi trở nên thiếu tự nhiên, đặc biệt khi nhiều người cùng muốn đóng góp ý kiến. Nếu không có sự điều phối hợp lý, một số thành viên có thể khó trình bày quan điểm hoặc thông tin dễ bị gián đoạn. <br> Để khắc phục, cả nhóm cần chú ý lắng nghe, tránh ngắt lời người khác và lựa chọn thời điểm phù hợp để đóng góp ý kiến. Khi chưa hiểu rõ nội dung, em chủ động hỏi lại để tránh những hiểu lầm không cần thiết.", "imgs": []}]
+          }
+        ],
+        conclusion: "Công cụ tốt chỉ phát huy hiệu quả khi cả nhóm thống nhất cách sử dụng. Qua bài học này, mình nhận ra việc phân công rõ ràng, ghi chú thay đổi và nhắc hạn đều đặn quan trọng không kém bản thân công cụ. Làm việc trực tuyến giúp nhóm linh hoạt hơn về thời gian, nhưng đồng thời đòi hỏi mỗi người phải chủ động và giao tiếp rõ ràng hơn."
+      },
+      {
+        id: 'bai-5',
+        number: 'Bài 5',
+        title: 'Sáng tạo nội dung số',
+        subtitle: 'Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung',
+        summaryBadge: 'ChatGPT • DALL-E • Canva AI',
+        images: [], // Thêm ảnh: { src: 'bai-1-1.png', caption: 'Chú thích' }
+        layout: 'sections',
+        noEmptySlot: true,
+        objective: "Mình đặt mục tiêu rằng sau bài học này bản thân sẽ biết cách tận dụng AI tạo sinh để lên ý tưởng, phác thảo và hoàn thiện sản phẩm như văn bản, hình ảnh hay video, nhưng vẫn giữ vai trò quyết định về nội dung và phong cách.",
+        steps: [
+          {
+            title: "Giới thiệu dự án",
+            desc: "Bài viết: “3 cách dùng AI cho việc học mà không bị phụ thuộc” có độ dài tầm 1000 từ dành cho sinh viên. Bài viết bao gồm phần văn bản và 3 hình ảnh minh họa."
+          },
+          {
+            title: "Ba công cụ AI tạo sinh đã sử dụng",
+            desc: "Trong quá trình sáng tạo nội dung này, em đã tìm đến sự hỗ trợ từ 3 công cụ AI bao gồm: Chat GPT, DALL- E và Canva AI",
+            acc: [{"label": "Chat GPT", "sub": "Hỗ trợ tìm kiếm và giải đáp thông tin, tạo và chỉnh sửa nội dung văn bản, tóm tắt tài liệu, dịch thuật, giải thích kiến thức và gợi ý dàn bài, ý tưởng phục vụ học tập.", "kind": "tool", "prompt": "Lên dàn bài cho chủ đề sau: Bài viết: “3 cách dùng AI cho việc học mà không bị phụ thuộc” có độ dài tầm 1000 từ dành cho sinh viên.", "answer": "Dưới đây là dàn bài chi tiết cho bài viết **“3 cách dùng AI cho việc học mà không bị phụ thuộc”** (khoảng 1.000 từ), hướng đến đối tượng sinh viên. Bài viết nên có giọng văn gần gũi, mang tính chia sẻ và định hướng, kết hợp ví dụ thực tế trong quá trình học tập ở đại học.<br><br># **DÀN BÀI CHI TIẾT**<br><br><br>## **I. Mở bài (100–120 từ)**<br><br><br>- Dẫn dắt từ sự phổ biến của AI trong môi trường đại học: AI đang trở thành công cụ quen thuộc, hỗ trợ sinh viên tìm kiếm thông tin, giải quyết bài tập, dịch thuật và chuẩn bị bài thuyết trình.<br>- Đặt vấn đề: Tuy nhiên, việc quá dễ dàng nhận được câu trả lời từ AI cũng khiến nhiều sinh viên hình thành thói quen dựa dẫm, giảm khả năng tư duy độc lập và chủ động học tập.<br>- Nêu quan điểm: AI không phải là yếu tố khiến con người trở nên phụ thuộc, mà cách sử dụng mới quyết định điều đó.<br>- Giới thiệu nội dung: Để tận dụng lợi ích của AI mà vẫn giữ được năng lực tự học, sinh viên có thể áp dụng ba cách sử dụng sau.<br><br><br>## **II. Thân bài (750–800 từ)**<br><br><br>### **1. Sử dụng AI như một người hướng dẫn, không phải người làm bài hộ (230–250 từ)**<br><br><br>**Ý chính:**<br><br><br>- Thay vì yêu cầu AI đưa ra đáp án hoàn chỉnh, hãy sử dụng AI để hiểu bản chất vấn đề và từng bước tìm ra lời giải.<br>- Chủ động yêu cầu AI giải thích khái niệm, phân tích vấn đề, đưa ra gợi ý hoặc đặt câu hỏi định hướng.<br>- Tự thực hiện bài tập sau khi đã hiểu kiến thức, không sao chép nguyên văn câu trả lời.<br><br><br>**Ví dụ thực tế:**<br><br><br>- Khi gặp một bài tập tiếng Anh khó, thay vì yêu cầu AI làm toàn bộ bài, sinh viên có thể yêu cầu giải thích cấu trúc ngữ pháp, chỉ ra dấu hiệu nhận biết và gợi ý cách tìm đáp án.<br>- Khi viết bài luận, có thể nhờ AI gợi ý hướng triển khai luận điểm thay vì yêu cầu viết toàn bộ bài.<br><br><br>**Giá trị mang lại:**<br><br><br>- Phát triển tư duy phản biện và khả năng giải quyết vấn đề.<br>- Giúp sinh viên hiểu sâu kiến thức thay vì chỉ ghi nhớ đáp án.<br>- Duy trì vai trò chủ động của người học trong quá trình tiếp thu kiến thức.<br><br><br>### **2. Sử dụng AI để cá nhân hóa quá trình học tập và phát triển khả năng tự học (230–250 từ)**<br><br><br>**Ý chính:**<br><br><br>- Mỗi sinh viên có tốc độ tiếp thu, trình độ và phương pháp học tập khác nhau. AI có thể hỗ trợ xây dựng lộ trình học phù hợp với nhu cầu cá nhân.<br>- Tận dụng AI để:<br>  - Xây dựng kế hoạch học tập theo tuần hoặc theo tháng.<br>  - Tạo bộ câu hỏi ôn tập, flashcards và bài kiểm tra.<br>  - Giải thích kiến thức theo nhiều cách khác nhau.<br>  - Điều chỉnh độ khó của tài liệu theo trình độ hiện tại.<br>- Tuy nhiên, sinh viên cần tự xác định mục tiêu, theo dõi tiến độ và đánh giá kết quả học tập, thay vì để AI quyết định hoàn toàn việc học.<br><br><br>**Ví dụ thực tế:**<br><br><br>- Sinh viên học ngoại ngữ có thể yêu cầu AI tạo bài đọc theo trình độ B1, thiết kế câu hỏi từ vựng và ngữ pháp, sau đó tự làm bài trước khi xem đáp án.<br>- Sinh viên có thể nhờ AI xây dựng kế hoạch ôn thi trong 2 tuần, nhưng cần chủ động điều chỉnh kế hoạch dựa trên lịch học và khả năng thực tế.<br><br><br>**Giá trị mang lại:**<br><br><br>- Tăng tính chủ động và kỷ luật trong học tập.<br>- Khắc phục những lỗ hổng kiến thức cá nhân.<br>- Hình thành thói quen tự học lâu dài, không phụ thuộc vào sự hướng dẫn liên tục của AI.<br><br><br>### **3. Kiểm chứng và đánh giá thông tin do AI cung cấp bằng tư duy phản biện (230–250 từ)**<br><br><br>**Ý chính:**<br><br><br>- AI không phải lúc nào cũng đưa ra thông tin chính xác. Một số công cụ có thể tạo ra thông tin sai lệch, dẫn chứng không tồn tại hoặc nội dung thiếu cập nhật.<br>- Sinh viên không nên mặc định mọi câu trả lời của AI đều đúng mà cần hình thành thói quen kiểm chứng.<br>- Một số cách thực hiện:<br>  - Đối chiếu thông tin với giáo trình, tài liệu học thuật và nguồn đáng tin cậy.<br>  - Kiểm tra tính xác thực của số liệu, trích dẫn và tên tác giả.<br>  - So sánh câu trả lời từ AI với kiến thức đã học.<br>  - Tự đưa ra nhận xét và quan điểm cá nhân trước khi sử dụng thông tin.<br><br><br>**Ví dụ thực tế:**<br><br><br>- Khi sử dụng AI để tìm tài liệu cho bài nghiên cứu, sinh viên cần truy cập bài báo gốc để xác nhận tác giả, năm xuất bản và nội dung trích dẫn.<br>- Khi AI giải thích một khái niệm chuyên ngành, sinh viên nên đối chiếu với giáo trình hoặc hỏi giảng viên nếu phát hiện điểm chưa hợp lý.<br><br><br>**Giá trị mang lại:**<br><br><br>- Nâng cao năng lực tư duy phản biện và đánh giá thông tin.<br>- Hạn chế tình trạng tiếp nhận kiến thức sai lệch.<br>- Đảm bảo tính chính xác, trung thực và trách nhiệm trong học thuật.<br><br><br>## **III. Kết bài (100–120 từ)**<br><br><br>- Khẳng định lại vai trò của AI: AI là công cụ hỗ trợ đắc lực nhưng không thể thay thế khả năng tư duy, sáng tạo và nỗ lực của người học.<br>- Tổng kết ba phương pháp:<br>  1. Dùng AI để hướng dẫn thay vì làm bài hộ.<br>  2. Dùng AI để cá nhân hóa quá trình học tập.<br>  3. Kiểm chứng thông tin bằng tư duy phản biện.<br>- Đưa ra thông điệp: Mục tiêu của việc ứng dụng AI không phải là hoàn thành bài tập nhanh nhất mà là học tập hiệu quả và phát triển năng lực bản thân.<br>- Câu kết gợi mở: **Hãy để AI trở thành người đồng hành giúp chúng ta học tốt hơn, chứ không phải chiếc nạng khiến chúng ta quên mất cách tự bước đi.**<br><br><br>## **IV. Phân bổ dung lượng bài viết**<br><br><br>| Phần     | Nội dung               | Số từ dự kiến |<br>| -------- | ---------------------- | ------------- |<br>| Mở bài   | Bối cảnh và vấn đề     | 100–120       |<br>| Cách 1   | AI là người hướng dẫn  | 230–250       |<br>| Cách 2   | Cá nhân hóa việc học   | 230–250       |<br>| Cách 3   | Kiểm chứng thông tin   | 230–250       |<br>| Kết bài  | Tổng kết và thông điệp | 100–120       |<br>| **Tổng** |                        | **890–990**   |<br><br><br>**Gợi ý để bài viết có chiều sâu:** Ba cách trên nên được triển khai theo ba khía cạnh khác nhau: *cách tương tác với AI – cách tổ chức việc học – cách đánh giá thông tin*. Như vậy, bài viết sẽ tránh bị lặp ý và thể hiện được một quy trình sử dụng AI có trách nhiệm, từ lúc tiếp nhận hỗ trợ đến khi tự đánh giá kết quả học tập.", "imgs": []}, {"label": "DALL-E", "sub": "Công cụ AI tạo hình ảnh từ mô tả bằng văn bản, được sử dụng để thiết kế hình ảnh minh họa trực quan, sinh động cho nội dung học tập và bài viết.", "kind": "tool", "prompt": "Tạo 3 hình ảnh minh họa cho chủ đề sau và các luận điểm: 3 cách dùng AI cho việc học mà không bị phụ thuộc”, luận điểm: 1. Sử dụng AI như một người hướng dẫn, không phải người làm bài hộ (230–250 từ); 2. Sử dụng AI để cá nhân hóa quá trình học tập và phát triển khả năng tự học (230–250 từ); 3. Kiểm chứng và đánh giá thông tin do AI cung cấp bằng tư duy phản biện (230–250 từ)**", "answer": "Đã tạo hình minh họa theo phong cách anime/chibi, tông xanh pastel – kem, gồm 3 phần tương ứng với 3 luận điểm:1. AI là người hướng dẫn: Sinh viên chủ động đặt câu hỏi, tiếp nhận gợi ý và tự hoàn thành bài tập.<br>2. AI cá nhân hóa việc học: AI hỗ trợ xây dựng lộ trình, bài tập phù hợp với năng lực và tốc độ học tập.<br>3. Tư duy phản biện: Sinh viên kiểm chứng nguồn tin, so sánh nhiều góc nhìn và đánh giá thông tin AI cung cấp.<br>Hình ảnh có thể dùng làm ảnh minh họa tổng quan cho bài viết 1.000 từ hoặc chia thành 3 hình minh họa nhỏ tương ứng với từng luận điểm.", "imgs": [{"src": "bai-5-buoc-2-a2-1.jpg"}]}, {"label": "Canva AI", "sub": "Hỗ trợ thiết kế và trình bày nội dung trực quan, tạo bố cục, lựa chọn màu sắc, hình ảnh và các yếu tố đồ họa để xây dựng sản phẩm truyền thông, học liệu sinh động và chuyên nghiệp.", "kind": "tool", "prompt": "Thiết kế một infographic với chủ đề “3 cách dùng AI cho việc học mà không bị phụ thuộc”, dành cho đối tượng sinh viên. Trình bày 3 luận điểm chính: (1) Sử dụng AI như một người hướng dẫn, không phải người làm bài hộ; (2) Sử dụng AI để cá nhân hóa quá trình học tập và phát triển khả năng tự học; (3) Kiểm chứng và đánh giá thông tin do AI cung cấp bằng tư duy phản biện. Sử dụng tông màu xanh pastel và trắng, bố cục rõ ràng, hình minh họa dễ thương, hiện đại, kết hợp các biểu tượng học tập phù hợp.", "answer": "Tôi sẽ làm infographic dọc với nền xanh pastel nhẹ, thẻ trắng cho từng luận điểm và minh họa dễ thương cho mỗi phần. Tôi bắt đầu tạo khung và vẽ minh họa trước.<br><br>Khung và bốn hình minh họa đã sẵn sàng. Bây giờ tôi dựng bố cục: tiêu đề và hình chính ở trên, ba thẻ trắng cho ba luận điểm, và dải ghi nhớ ở cuối.<br><br><br>Hai lỗi cần sửa: phông Nunito không hỗ trợ đủ tiếng Việt nên tôi chuyển phần chữ nội dung sang Montserrat, và tiêu đề đang đè lên phụ đề. Tôi sẽ thu nhỏ tiêu đề và đẩy phụ đề xuống.<br><br><br>Infographic đã xong, nền xanh pastel với thẻ trắng cho từng luận điểm, và mỗi thẻ có một hình minh họa riêng. Robot gia sư ở trên đầu trang chào người xem, còn ba thẻ bên dưới đi theo thứ tự 01, 02, 03.<br><br><br>- **01 – Người hướng dẫn, không phải người làm bài hộ:** hình robot chỉ vào vở của một bạn học sinh.<br>- **02 – Cá nhân hóa và tự học:** một bạn nhỏ leo cầu thang sách về phía bóng đèn.<br>- **03 – Phản biện:** chiếc kính lúp soi bong bóng thoại có dấu tích.<br><br><br>Mỗi thẻ có ba gạch đầu dòng ngắn, dễ đọc trên điện thoại. Dải ở chân trang là câu ghi nhớ: \"AI là người đồng hành, còn bạn mới là người làm chủ việc học.\"<br><br><br>[Infographic: 3 cách dùng AI cho việc học mà không bị phụ thuộc](canva://design/DAHe1cTbbns)<br><br><br>Bạn có thể đổi chữ tiêu đề hoặc nội dung từng thẻ trực tiếp trong bản thiết kế. Nếu muốn, tôi có thể làm thêm bản vuông 1080×1080 để đăng lên mạng xã hội.", "imgs": [{"src": "bai-5-buoc-2-a3-1.jpg"}]}]
+          },
+          {
+            title: "Hoàn thiện dự án bằng cách kết hợp đầu ra của AI với đóng góp sáng tạo của riêng bạn",
+            desc: "Link bài hoàn thiện:https://docs.google.com/document/d/1rjKzQrTqsMt8HkUFxmkO_kiMh0luyAvDVVDywepXSD8/edit?usp=sharing"
+          },
+          {
+            title: "Viết phân tích về vai trò của AI trong quá trình sáng tạo",
+            desc: "",
+            acc: [{"label": "Những phần AI làm tốt và những phần còn hạn chế", "kind": "note", "answer": "Trong dự án này, em dùng ba công cụ cho ba ứng dụng khác nhau. ChatGPT đảm nhận việc hỗ trợ lập dàn ý và viết nháp từng phần của bài \"3 cách dùng AI cho việc học mà không bị phụ thuộc\". DALL-E tạo ảnh minh họa cho ba cách dùng AI và cuối cùng Canva AI hỗ trợ tạo infographic - ảnh bìa cho bài viết.<br>Về ưu điểm: Trước hết, ChatGPT làm tốt nhất ở khâu phác thảo và viết bài: chỉ sau vài chục giây em có một dàn ý mạch lạc, và có thể yêu cầu viết lại theo giọng khác hoặc độ dài khác rất nhanh. Không chỉ vậy, DALL-E cho ra các hình minh họa đúng phong cách phẳng, tông xanh lá chỉ sau 2 lần thử, giúp em có hình riêng thay vì tìm ảnh có sẵn. Canva AI tạo ảnh bìa nhanh gọn, sắc nét, phù hợp với nội dung bài tập mà em muốn trình bày.<br>Về han chế: Nội dung của ChatGPT thường quá rộng, chung chung, chưa cụ thể, thiếu ví dụ gắn với đời sống học sinh, sinh viên Việt Nam.<br>DALL-E ở lần tạo đầu còn có lỗi bởi lệnh chưa cụ thể nên hình ảnh lúc đầu bị mơ hồ, chưa rõ nét, chưa tập trung vào đối tượng học sinh, sinh viên mà em muốn hướng tới trong bài viết. <br>Ở lần thử đầu tiên, Canva AI chưa làm tốt nhiệm vụ vì thay vì tạo ảnh bìa cho em, nó lại tạo dàn ý bằng chữ viết. Sau khi sửa lệnh 2 lần em mới nhận được kết quả em mong muốn.", "imgs": []}, {"label": "Cách AI thay đổi quy trình sáng tạo của em", "kind": "note", "answer": "Trước đây, em thường bắt đầu từ trang giấy trắng, tự viết nháp, tự tìm số liệu sau đó mới bắt đầu thực hiện viết bài. Thế nhưng sau khi AI xuất hiện, quy trình chuyển từ \"làm từ con số không\" sang \"chọn lọc và chỉnh sửa\". Thời gian viết nháp và tạo hình giảm, nhưng thời gian đánh giá, đối chiếu và sửa lại tăng lên. Em cũng nhận ra chất lượng đầu ra phụ thuộc nhiều vào cách viết prompt: khi em nêu rõ đối tượng, giọng văn, độ dài và phong cách thì kết quả sát nhu cầu hơn hẳn so với lần đầu. Mỗi công cụ cũng phù hợp một khâu riêng, nên việc phối hợp chúng giúp quy trình liền mạch hơn từ nội dung, hình ảnh đến thiết kế. Dù vậy, em vẫn là người đặt mục tiêu, chọn hướng đi, viết lại phần mở bài, thêm trải nghiệm cá nhân và quyết định bản cuối cùng. Vậy nên, em rút ra rằng dù AI có tài giỏi đến đâu, nó cũng chỉ là công cụ hỗ trợ mà thôi. Phần chính và quan trọng vẫn là do con người đảm nhận để cho ra kết quả tốt nhất", "imgs": []}, {"label": "Các vấn đề đạo đức cần cân nhắc", "kind": "note", "answer": "- Tính minh bạch: em ghi rõ phần nào do AI hỗ trợ và phần nào do em chỉnh sửa hoặc tự viết. <br>- Tính chính xác: em đối chiếu số liệu và nguồn do ChatGPT đưa ra trước khi đưa vào bài, nhất là với nội dung liên quan đến quyết định chọn ngành. <br>- Tính bản quyền và tính nguyên bản: em không yêu cầu DALL-E vẽ theo phong cách của một họa sĩ cụ thể, và chỉnh sửa văn bản để bài mang giọng riêng thay vì dùng nguyên đầu ra của AI. <br>- Quyền riêng tư: em không nhập thông tin cá nhân nhạy cảm vào các công cụ. Cuối cùng là định kiến và sự phụ thuộc: AI có thể gợi ý theo khuôn mẫu phổ biến, nên em tự cân nhắc thay vì làm theo hoàn toàn, và vẫn giữ thói quen tự viết, tự suy nghĩ.<br>=&gt; Qua dự án này, em rút ra rằng AI là công cụ hỗ trợ hiệu quả khi người dùng chủ động đặt mục tiêu, kiểm chứng kết quả và chịu trách nhiệm với sản phẩm cuối cùng.", "imgs": []}]
+          }
+        ],
+        conclusion: "AI giúp em khởi động nhanh và có thêm nhiều hướng để chọn, nhưng sản phẩm đầu tiên hiếm khi dùng được ngay. Phần chỉnh sửa, chọn lọc và kiểm tra lại mới tạo nên giá trị của mình. Em dần coi AI là một người cộng tác để gợi ý, còn ý tưởng và trách nhiệm với sản phẩm vẫn thuộc về mình."
+      },
+      {
+        id: 'bai-6',
+        number: 'Bài 6',
+        title: 'An toàn và liêm chính học thuật trong môi trường số',
+        subtitle: 'Sử dụng AI có trách nhiệm trong học tập và nghiên cứu',
+        summaryBadge: 'Thông tư 49/2026 & QĐ 3499/ĐHQGHN',
+        images: [], // Thêm ảnh: { src: 'bai-1-1.png', caption: 'Chú thích' }
+        noEmptySlot: true,
+        objective: "Sau bài học này mình đã có sự hiểu biết kĩ càng hơn về các nguyên tắc về trung thực học thuật, bảo mật thông tin cá nhân và việc ghi nhận nguồn khi dùng AI, để biết dùng công cụ này đúng chỗ, đúng mức.",
+        steps: [
+          {
+            title: "Nghiên cứu chính sách ĐHQGHN & khung quy định của Bộ GD&ĐT",
+            desc: "Link bài viết: https://vnu.edu.vn/sinh-vien-dhqghn-se-hoc-ai-va-cong-nghe-so-tu-nam-nhat-post38469.html",
+            acc: [{"label": "Khung chung của Bộ Giáo dục và Đào tạo", "kind": "note", "answer": "Thông tư 49/2026/TT-BGDĐT (ban hành tháng 7/2026) là văn bản quy phạm đầu tiên quy định cụ thể việc ứng dụng AI trong đào tạo, kiểm tra đánh giá và nghiên cứu khoa học ở giáo dục đại học. Có ba điểm đáng chú ý với sinh viên. Thứ nhất, AI được xác định là công cụ hỗ trợ, không thay thế vai trò và trách nhiệm học thuật của giảng viên. Thứ hai, các hành vi như dùng AI để gian lận, sao chép, đạo văn, làm giả dữ liệu hoặc không công bố việc dùng AI khi được yêu cầu đều bị coi là vi phạm liêm chính học thuật. Thứ ba, mỗi cơ sở giáo dục phải tự ban hành quy định nội bộ về liêm chính học thuật và bộ quy tắc ứng xử về AI, trong đó nêu rõ hành vi vi phạm, biện pháp phòng ngừa và quy trình xử lý.", "imgs": []}, {"label": "Chính sách của Đại học Quốc gia Hà Nội (ĐHQGHN)", "kind": "note", "answer": "Theo Quyết định 3499/QĐ-ĐHQGHN ngày 7/7/2025, học phần bắt buộc \"Nhập môn công nghệ số và ứng dụng trí tuệ nhân tạo\" (VNU1001, 3 tín chỉ, học trực tuyến) được dạy cho sinh viên từ khóa tuyển sinh 2025, thay cho môn Tin học cơ sở. Học phần có 7 module, trong đó một module bắt buộc về an toàn thông tin, liêm chính học thuật và đạo đức số khi dùng AI. Mục tiêu là để sinh viên \"không phụ thuộc vào AI mà biết tận dụng AI một cách thông minh, có trách nhiệm\". Đánh giá gồm chuyên cần 10%, giữa kỳ 30% (có bài tập nhóm thực hành AI) và cuối kỳ 60%, đều theo rubric công khai.", "imgs": []}, {"label": "So sánh với các trường đại học khác", "kind": "note", "answer": "- VinUni: Giảng viên quyết định mức được dùng AI cho từng bài lớn qua \"AI Assessment Scale\" (ví dụ Level 1 là không AI, Level 2 là AI để lập kế hoạch, Level 3 là AI để cộng tác). Khi được phép dùng, sinh viên phải khai báo công cụ, prompt đã dùng và cách tích hợp đầu ra. Có 4 mức vi phạm, từ cảnh cáo đến đuổi học. Sinh viên tự chịu trách nhiệm kiểm chứng thông tin và không tải tài liệu của giảng viên lên công cụ AI khi chưa được phép.+ Link bài báo: https://policy.vinuni.edu.vn/all-policies/guidelines-on-student-use-of-generative-artificial-intelligence/<br>- RMIT Việt Nam: Cách tiếp cận dạy sinh viên dùng AI có tư duy phản biện và đạo đức; khung thiết kế bài đánh giá có các lựa chọn cho phép mọi công cụ AI, một số công cụ AI hoặc không dùng AI<br>+ Link bài báo: https://www.rmit.edu.vn/vi/tin-tuc/tat-ca-tin-tuc/2024/jan/rmit-tien-phong-doi-moi-giao-duc-dai-hoc-trong-ky-nguyen-ai", "imgs": []}, {"label": "Nhận định cá nhân", "kind": "note", "answer": "- Sau khi tìm hiểu chính sách của 3 trường đại học lớn ở Việt Nam là ĐHQGHN, VinUni và RMIT Việt Nam, em nhận thấy rằng các trường đều có chung quan điểm đó là không cấm AI mà khuyến khích sinh viên dùng AI một cách có trách nhiệm, trung thực và có tư duy phản biện. Điều này phù hợp với yêu cầu của Thông tư 49/2026/TT-BGDĐT, theo đó mỗi cơ sở giáo dục phải có quy định riêng về liêm chính học thuật và sử dụng AI.- Các trường có sự khác nhau ở mức độ cụ thể của quy định. Có trường nghiêng về giáo dục ý thức cho sinh viên, có trường quy định rõ mức được dùng AI cho từng bài và yêu cầu khai báo minh bạch. Theo em, cách tốt nhất là kết hợp cả hai yếu tố trên khi vừa giúp sinh viên hiểu vì sao phải dùng AI đúng cách, vừa có hướng dẫn rõ ràng để sinh viên biết ranh giới trong từng bài làm.<br>Dù quy định có chi tiết đến đâu, người học vẫn cần chủ động tìm hiểu yêu cầu của từng môn, hỏi giảng viên khi chưa rõ, khai báo trung thực và tự kiểm chứng kết quả do AI tạo ra.", "imgs": []}]
+          },
+          {
+            title: "Chọn một nhiệm vụ học tập (viết bài luận, chuẩn bị thuyết trình, tổng hợp tài liệu) và thực hiện với sự hỗ trợ của AI",
+            desc: "- Nhiệm vụ: Viết một bài luận khoảng 300 từ về việc sử dụng AI một cách có trách nhiệm đối với sinh viên trong thời đại hiện nay. Trong quá trình thực hiện, em sử dụng ChatGPT như một công cụ để xây dựng ý tưởng, lập dàn ý đồng thời chủ động đánh giá và lựa chọn các thông tin phù hợp để hoàn thành bài luận.",
+            acc: [{"label": "Bước 1", "kind": "group", "children": [{"label": "Prompt", "answer": "Prompt: “Tôi muốn viết một bài luận khoảng 300 từ về việc sử dụng AI một cách có trách nhiệm đối với sinh viên trong thời đại hiện nay. Hãy gợi ý cho tôi những yếu tố cần đề cập trong bài”", "imgs": []}, {"label": "Kết quả", "answer": "Đối với bài luận khoảng **300 từ** về chủ đề *Responsible AI Use Among University Students in the Modern Era*, bạn nên triển khai theo hướng vừa làm rõ lợi ích của AI, vừa nhấn mạnh trách nhiệm và tính chủ động của sinh viên khi sử dụng công nghệ này.<br><br>Dưới đây là những yếu tố nên đề cập:<br><br><br>## **1. Introduction – Giới thiệu vấn đề (40–50 từ)**<br><br><br>- AI ngày càng trở thành công cụ phổ biến trong giáo dục đại học.<br>- AI hỗ trợ sinh viên tìm kiếm thông tin, nghiên cứu, giải quyết vấn đề và cá nhân hóa việc học.<br>- Tuy nhiên, việc sử dụng AI thiếu kiểm soát có thể dẫn đến sự phụ thuộc và những vấn đề về đạo đức học thuật.<br>- Dẫn vào luận điểm: Sinh viên cần sử dụng AI một cách có trách nhiệm.<br><br><br>## **2. Body – Những khía cạnh cần đề cập (200–220 từ)**<br><br><br>**1. Maintain academic integrity (Duy trì tính liêm chính học thuật)**<br><br><br>- Không sử dụng AI để viết toàn bộ bài luận, làm bài tập hoặc gian lận trong thi cử.<br>- Không trình bày nội dung do AI tạo ra như thành quả hoàn toàn của bản thân.<br>- Trích dẫn hoặc công khai việc sử dụng AI khi được yêu cầu.<br>- Tránh đạo văn (plagiarism) và gian lận học thuật (academic dishonesty).<br><br><br>**2. Develop critical thinking and independent learning (Phát triển tư duy phản biện và khả năng tự học)**<br><br><br>- Xem AI như một công cụ hỗ trợ thay vì người thay thế quá trình tư duy.<br>- Chủ động kiểm chứng thông tin do AI cung cấp vì AI có thể tạo ra thông tin sai lệch (AI hallucinations).<br>- Tự phân tích, đánh giá và chọn lọc thông tin trước khi sử dụng.<br>- Không để AI làm suy giảm khả năng giải quyết vấn đề và tư duy độc lập.<br><br><br>**3. Protect privacy and use AI ethically (Bảo vệ quyền riêng tư và sử dụng AI có đạo đức)**<br><br><br>- Không chia sẻ dữ liệu cá nhân, thông tin nhạy cảm hoặc tài liệu mật lên các nền tảng AI.<br>- Tôn trọng bản quyền và quyền sở hữu trí tuệ (intellectual property).<br>- Nhận thức về những định kiến (algorithmic bias) có thể tồn tại trong nội dung do AI tạo ra.<br><br><br>## **3. Conclusion – Kết luận (30–40 từ)**<br><br><br>- Khẳng định AI là công cụ hữu ích nhưng không thể thay thế năng lực và trách nhiệm của con người.<br>- Sinh viên cần kết hợp năng lực công nghệ với tư duy phản biện, đạo đức và tinh thần tự học.<br>- Sử dụng AI có trách nhiệm giúp tận dụng lợi ích công nghệ mà không đánh mất giá trị của việc học.<br><br><br>## **Vocabulary &amp; Collocations C1+ nên sử dụng**<br><br><br>| Vocabulary / Collocation              | Nghĩa                                |<br>| ------------------------------------- | ------------------------------------ |<br>| Academic integrity                    | Liêm chính học thuật                 |<br>| Ethical implications                  | Những hệ quả về mặt đạo đức          |<br>| Over-reliance on AI                   | Sự phụ thuộc quá mức vào AI          |<br>| Intellectual autonomy                 | Tính tự chủ về trí tuệ               |<br>| Critical evaluation                   | Đánh giá phản biện                   |<br>| Verify the credibility of information | Xác minh độ tin cậy của thông tin    |<br>| Safeguard personal data               | Bảo vệ dữ liệu cá nhân               |<br>| Intellectual property rights          | Quyền sở hữu trí tuệ                 |<br>| Algorithmic bias                      | Định kiến thuật toán                 |<br>| Exercise sound judgement              | Thể hiện khả năng phán đoán đúng đắn |<br>| Foster independent learning           | Thúc đẩy việc học tập độc lập        |<br>| A supplementary learning tool         | Công cụ hỗ trợ học tập bổ sung       |<br><br><br>**Gợi ý luận điểm trung tâm (Thesis statement):**<br><br><br>*To harness the full potential of artificial intelligence without compromising academic standards, university students must uphold academic integrity, maintain intellectual independence, and prioritize ethical considerations when interacting with AI tools.*<br><br><br>Với giới hạn 300 từ, mình khuyên bạn tập trung vào **3 nguyên tắc chính: Academic Integrity – Critical Thinking – Ethical Responsibility**. Đây là cách triển khai có tính hệ thống, tránh trùng lặp ý và đủ chiều sâu cho một bài luận học thuật.", "imgs": []}]}, {"label": "Bước 2", "kind": "group", "children": [{"label": "Prompt", "answer": "“Từ ý tưởng trên, hãy viết cho tôi dàn ý chi tiết”", "imgs": []}, {"label": "Kết quả", "answer": "Dưới đây là dàn ý chi tiết cho bài luận **“Responsible AI Use Among University Students in the Modern Era”** (khoảng 300 từ). Dàn ý được triển khai theo cấu trúc 3 phần, với 3 luận điểm chính nhằm đảm bảo tính logic, học thuật và tránh trùng lặp nội dung.<br><br># **Detailed Outline**<br><br><br>## **I. Introduction (40–50 words)**<br><br><br>**1. Background information:**<br><br><br>- Artificial Intelligence (AI) has become an increasingly integral part of higher education.<br>- Students use AI-powered tools to conduct research, generate ideas, summarize complex materials and improve learning efficiency.<br><br><br>**2. Thesis statement:**<br><br><br>- Despite its considerable benefits, AI must be used responsibly to prevent academic misconduct, intellectual dependence and ethical violations.<br>- University students should adhere to three fundamental principles when using AI: maintaining academic integrity, developing critical thinking and ensuring ethical responsibility.<br><br><br>## **II. Body Paragraphs (200–220 words)**<br><br><br>### **1. Maintaining Academic Integrity (65–70 words)**<br><br><br>- **Topic sentence:** Academic integrity should be the foremost principle guiding students' interaction with AI tools.<br>- **Supporting ideas:**<br>  - Avoid submitting AI-generated assignments as entirely their own work.<br>  - Refrain from using AI to cheat in examinations or bypass academic requirements.<br>  - Acknowledge AI assistance and provide appropriate disclosure when required by institutional policies.<br>- **Expected outcome:** Preserve academic honesty, originality and credibility in academic work.<br><br><br>### **2. Developing Critical Thinking and Intellectual Independence (65–70 words)**<br><br><br>- **Topic sentence:** Students should regard AI as a supplementary learning tool rather than a substitute for independent thinking.<br>- **Supporting ideas:**<br>  - Use AI to brainstorm ideas, clarify difficult concepts and receive personalized explanations.<br>  - Cross-check AI-generated information against reliable academic sources.<br>  - Critically evaluate the accuracy, relevance and potential biases of AI-generated responses.<br>  - Avoid excessive dependence on AI when completing assignments or solving problems.<br>- **Expected outcome:** Strengthen analytical abilities, problem-solving skills and intellectual autonomy.<br><br><br>### **3. Ensuring Ethical Responsibility and Data Privacy (65–70 words)**<br><br><br>- **Topic sentence:** Responsible AI use also requires students to consider ethical implications and protect personal information.<br>- **Supporting ideas:**<br>  - Avoid uploading confidential documents or sensitive personal information to AI platforms.<br>  - Respect copyright regulations and intellectual property rights when using AI-generated content.<br>  - Remain aware of algorithmic bias and potentially misleading information.<br>  - Use AI in ways that do not violate others' rights or reinforce discrimination.<br>- **Expected outcome:** Promote a safe, fair and ethical digital learning environment.<br><br><br>## **III. Conclusion (30–40 words)**<br><br><br>**1. Restatement of the thesis:**<br><br><br>\\- Responsible AI use requires more than technological proficiency; it also demands academic honesty, critical awareness and ethical consciousness.<br><br><br>**2. Final message:**<br><br><br>- Students should embrace AI as a means of enhancing human capabilities rather than replacing them.<br>- Responsible AI literacy is essential for academic success and lifelong learning in an increasingly technology-driven world.<br><br><br>## **Phân bổ dung lượng dự kiến**<br><br><br>| Phần         | Số từ       | Trọng tâm               |<br>| ------------ | ----------- | ----------------------- |<br>| Introduction | 40–50       | Bối cảnh + Thesis       |<br>| Body 1       | 65–70       | Academic Integrity      |<br>| Body 2       | 65–70       | Critical Thinking       |<br>| Body 3       | 65–70       | Ethical Responsibility  |<br>| Conclusion   | 30–40       | Khẳng định + thông điệp |<br>| **Tổng**     | **265–300** |                         |<br><br><br>**Một lưu ý khi viết:** Vì giới hạn chỉ khoảng 300 từ, bạn không nên đưa tất cả supporting ideas vào bài. Mỗi đoạn thân bài chỉ cần chọn 2–3 ý tiêu biểu, giải thích ngắn gọn và chỉ ra kết quả hoặc ý nghĩa của chúng. Điều này giúp bài luận có chiều sâu thay vì chỉ liệt kê hàng loạt nguyên tắc.", "imgs": []}]}, {"label": "Đánh giá cá nhân", "kind": "note", "size": "lg", "answer": "Trong quá trình thực hiện, em đã sử dụng ChatGPT (OpenAI) như một công cụ hỗ trợ giúp tiết kiệm thời gian lên ý tưởng, xác định những ý chính và xây dựng bố cục bài viết. AI giúp em định hướng nội dung, sắp xếp các luận điểm một cách hợp lý và hình thành dàn ý chi tiết. Tuy nhiên, em không sử dụng trực tiếp các đoạn văn do AI tạo ra mà chủ động chọn lọc, đánh giá và điều chỉnh những gợi ý sao cho phù hợp với yêu cầu của đề bài.Bên cạnh đó, em luôn tự kiểm chứng các nội dung được AI đề xuất, từ đó hạn chế sự phụ thuộc vào công cụ và duy trì khả năng tư duy độc lập của bản thân. Toàn bộ nội dung bài luận cuối cùng đều do em tự lựa chọn, chỉnh sửa và hoàn thiện. AI là công cụ hỗ trợ học tập hữu ích, nhưng sinh viên cần sử dụng có chọn lọc, có đạo đức và không phụ thuộc vào công nghệ.", "imgs": []}]
+          },
+          {
+            title: "Phân tích các vấn đề đạo đức liên quan đến việc sử dụng AI trong học thuật",
+            desc: "Tổng hợp các vấn đề đạo đức trong sử dụng AI vào các vấn đề và nhiệm vụ mang tính học thuật",
+            acc: [{"label": "a. Ranh giới giữa hỗ trợ hợp lý và gian lận học thuật", "kind": "blank", "answer": "Việc sử dụng AI trong học tập cần được xem xét dựa trên mục đích và mức độ can thiệp của công cụ vào quá trình thực hiện bài tập. Sinh viên có thể tận dụng AI để tham khảo nhiều hướng tiếp cận khác nhau, tìm kiếm cách diễn đạt hoặc tháo gỡ những khó khăn trong quá trình học. Tuy nhiên, khi người học giao phần lớn nhiệm vụ cho AI mà không có sự đóng góp đáng kể về mặt tư duy và nội dung, tính trung thực của sản phẩm học thuật sẽ bị ảnh hưởng. Vì vậy, mỗi sinh viên cần nhận thức rõ trách nhiệm của mình đối với bài làm, đảm bảo AI chỉ đóng vai trò hỗ trợ chứ không thay thế năng lực và nỗ lực cá nhân.", "imgs": []}, {"label": "b. Vấn đề về quyền sở hữu trí tuệ và trích dẫn", "kind": "blank", "answer": "Sự phát triển của AI tạo ra những thách thức mới trong việc xác định nguồn gốc và tính nguyên bản của nội dung được sử dụng trong học thuật. Các kết quả do AI cung cấp không phải lúc nào cũng thể hiện rõ nguồn tham khảo hoặc xuất xứ của thông tin, khiến người học dễ gặp khó khăn khi sử dụng chúng trong bài nghiên cứu. Bên cạnh đó, việc tiếp nhận và sử dụng các nội dung này mà không xem xét vấn đề bản quyền có thể dẫn đến những vi phạm ngoài ý muốn. Do đó, sinh viên cần có ý thức tìm hiểu nguồn gốc tài liệu, ghi nhận các nguồn tham khảo thực tế và tuân thủ quy định về khai báo việc sử dụng AI của cơ sở đào tạo.", "imgs": []}, {"label": "c.Tác động đến quá trình học tập và phát triển kỹ năng", "kind": "blank", "answer": "AI có thể làm thay đổi cách sinh viên tiếp cận và xử lý kiến thức, từ đó ảnh hưởng đến quá trình hình thành các năng lực học tập. Việc thường xuyên sử dụng những câu trả lời có sẵn có thể khiến sinh viên ít chủ động khám phá vấn đề và tìm kiếm giải pháp bằng khả năng của chính mình. Ngược lại, nếu biết tận dụng AI để tiếp cận những cách giải thích mới, so sánh các phương án và tự đánh giá kết quả, người học có thể mở rộng kiến thức cũng như nâng cao khả năng giải quyết vấn đề. Theo em, điều quan trọng không phải là hạn chế việc ứng dụng AI mà là duy trì sự chủ động trong học tập, bởi năng lực của sinh viên cần được hình thành thông qua chính quá trình tìm hiểu, trải nghiệm và thực hành của bản thân.", "imgs": []}]
+          },
+          {
+            title: "Xây dựng bộ nguyên tắc cá nhân (5-7 nguyên tắc) về cách sử dụng AI có trách nhiệm trong học tập",
+            desc: "- Chỉ sử dụng AI để tham khảo thông tin, tìm kiếm ý tưởng và hỗ trợ giải quyết những vấn đề chưa hiểu rõ, không giao phó toàn bộ nhiệm vụ học tập cho công cụ.- Chủ động tìm hiểu và đối chiếu thông tin do AI cung cấp với các tài liệu và nguồn tham khảo đáng tin cậy trước khi đưa vào bài làm.<br>- Tự xây dựng nội dung, lựa chọn và phát triển các ý tưởng dựa trên kiến thức cũng như quan điểm cá nhân, thay vì sao chép nguyên văn kết quả từ AI.<br>- Đảm bảo tính trung thực trong học thuật bằng cách minh bạch về quá trình sử dụng AI và tuân thủ quy định của giảng viên, nhà trường.<br>- Không sử dụng AI thay thế quá trình tự học, tự nghiên cứu và rèn luyện các kỹ năng cần thiết như tư duy phản biện, phân tích và giải quyết vấn đề.<br>- Có ý thức bảo vệ thông tin cá nhân, không chia sẻ những dữ liệu riêng tư hoặc tài liệu chưa được phép công khai lên các nền tảng AI."
+          },
+          {
+            title: "Infographic",
+            desc: "Hệ thống hóa các điểm chính về sử dụng AI có trách nhiệm và liêm chính học thuật thành sản phẩm infographic trực quan.",
+            imgs: [{ src: "bai-6-buoc-5-1.jpg" }]
+          }
+        ],
+        conclusion: 'AI có thể sai, thiên lệch hoặc bịa nguồn, nên mình luôn cần kiểm chứng trước khi dùng. Mình cũng nhận ra phải minh bạch về phần AI hỗ trợ và không nộp thứ mình chưa hiểu như bài của chính mình. Dùng AI có trách nhiệm là để học tốt hơn, không phải để né việc học.'
+      }
+    ];
+
+    const PAGE_KEYS = ['intro', 'projects', 'summary', ...PROJECTS_DATA.map(p => p.id)];
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let currentPage = 'intro';
+    let currentProjectId = PROJECTS_DATA[0].id;
+    let revealEls = [];
+    let lenis = null;
+
+    /* ---------- Dropdown / menu danh sách bài ---------- */
+    function renderProjectMenus() {
+      document.getElementById('projectsDropdown').innerHTML = PROJECTS_DATA.map((p, i) => `
+        <a href="#${p.id}" onclick="document.activeElement && document.activeElement.blur()" class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pastelCard transition">
+          <span class="w-8 h-8 shrink-0 rounded-lg bg-cobaltRich text-white text-sm font-bold flex items-center justify-center">${i + 1}</span>
+          <span class="text-sm font-semibold text-ink leading-snug">${p.number}: ${p.title}</span>
+        </a>
+      `).join('');
+
+      document.getElementById('mobileProjectLinks').innerHTML = PROJECTS_DATA.map(p => `
+        <a href="#${p.id}" onclick="toggleMobileMenu()" class="block px-3 py-1.5 rounded-lg text-sm text-ink/90 hover:bg-cobaltRich hover:text-white transition">
+          ${p.number}: ${p.title}
+        </a>
+      `).join('');
+    }
+
+    /* ---------- Trang danh sách: thẻ vuông bo góc, tên bài là liên kết ---------- */
+    function renderProjectsGrid() {
+      const grid = document.getElementById('projectsGrid');
+      grid.innerHTML = PROJECTS_DATA.map((p, idx) => `
+        <article class="project-card relative aspect-square min-h-[17rem] rounded-[2rem] bg-pastelCard border border-skyText/20 p-6 sm:p-7 flex flex-col justify-between shadow-sm overflow-hidden">
+          <div class="flex items-start justify-between gap-3">
+            <span class="project-num font-serif text-5xl sm:text-6xl font-bold leading-none text-skyText/25">0${idx + 1}</span>
+            <span class="text-[11px] font-semibold text-skyText bg-pastelBg px-2.5 py-1 rounded-full border border-skyText/20 text-right max-w-[60%] leading-snug">
+              ${p.summaryBadge}
+            </span>
+          </div>
+
+          <div class="space-y-2">
+            <h2 class="font-serif text-lg sm:text-xl font-bold text-ink leading-snug">
+              <a href="#${p.id}" class="stretched-link hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-blueAccent rounded">${p.title}</a>
+            </h2>
+            <p class="text-xs font-semibold text-blueMuted leading-snug">${p.subtitle}</p>
+          </div>
+
+          <div class="pt-3 border-t border-skyText/20 flex items-center justify-between text-sm font-bold text-skyText">
+            <span>${p.number} · Xem chi tiết</span>
+            <span class="card-arrow text-base">→</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    /* ---------- Trang chi tiết ---------- */
+    /* Ô ảnh dưới mỗi bước.
+       Cách 1 (tự động): đặt ảnh vào thư mục  với tên bai-1-buoc-1.png (hoặc .jpg/.jpeg/.webp).
+       Cách 2 (nhiều ảnh cho 1 bước): thêm vào bước đó  imgs: [{ src: 'a.png', caption: '...' }, ...]
+       Chưa có ảnh thì hiện ô trống có viền nét đứt. */
+    /* ----- 3 mũi tên (Prompt cơ bản / cải tiến / nâng cao) cho mỗi tác vụ ----- */
+    function plain(t) { return String(t).replace(/<[^>]*>/g, '').replace(/["&<>]/g, ''); }
+    const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
+    function makeTools() {
+      return [1, 2, 3].map(n => ({ label: 'Công cụ ' + n, sub: '', kind: 'tool', prompt: '', answer: '', imgs: [] }));
+    }
+    // Bài kiểu "đề mục lớn": mỗi bước là một đề mục có số La Mã
+    function renderSection(project, step, index) {
+      return `
+        <div class="rounded-xl bg-pastelBg border border-skyText/20 p-4 sm:p-6 space-y-4">
+          <div class="flex items-baseline gap-2">
+            <span class="font-serif italic text-xl sm:text-2xl text-skyText shrink-0">${ROMAN[index]}.</span>
+            <h3 data-edit-key="${ek(project, 'title', index)}" class="flex-1 min-w-0 font-serif italic font-semibold text-xl sm:text-2xl text-skyText leading-snug">${step.title}</h3>
+          </div>
+          <div data-edit-key="${ek(project, 'desc', index)}" data-ph="Nhập nội dung…" class="acc-ans text-sm sm:text-base text-ink/90 leading-relaxed">${step.desc}</div>
+          ${renderAccs(project, step, index)}
+          <div class="pt-1">${renderStepSlot(project, step, index)}</div>
+        </div>`;
+    }
+    function makeEssay() {
+      const kid = label => ({ label, answer: '', imgs: [] });
+      return [
+        { label: 'Bước 1', kind: 'group', children: [kid('Prompt'), kid('Kết quả')] },
+        { label: 'Bước 2', kind: 'group', children: [kid('Prompt'), kid('Kết quả')] },
+        { label: 'Đánh giá cá nhân', kind: 'note', size: 'lg', answer: '', imgs: [] }
+      ];
+    }
+    function makeBlanks() {
+      return [1, 2, 3].map(() => ({ label: '', kind: 'blank', answer: '', imgs: [] }));
+    }
+    function makeAcc() {
+      return ['Prompt cơ bản', 'Prompt cải tiến', 'Prompt nâng cao'].map(label => ({ label, prompt: '', answer: '', imgs: [] }));
+    }
+    function makeNotes(labels) {
+      return (labels || ['Các tác vụ đã thực hiện', 'Hiệu quả của công cụ đối với công việc cá nhân', 'Thách thức gặp phải và cách giải quyết'])
+        .map(label => ({ label, kind: 'note', answer: '', imgs: [] }));
+    }
+    function ek(p, f, si) { return 'p_' + p.id.replace('-', '') + (si != null ? '_s' + si : '') + '_' + f; }
+    function previewOf(h) {
+      const t = String(h || '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim();
+      return t ? '“' + t.slice(0, 140) + '”' : 'Chưa có prompt';
+    }
+    function accImages(project, si, j, a) {
+      const list = a.imgs || [];
+      if (!list.length) return '';
+      return `<div class="space-y-3">${list.map(im => `
+        <figure class="rounded-xl overflow-hidden bg-white border border-skyText/20">
+          <img src="${im.src}" alt="${plain(a.label)}" loading="lazy" class="w-full h-auto block" />
+        </figure>`).join('')}</div>`;
+    }
+    function renderAccs(project, step, index) {
+      if (!step.acc) return '';
+      const hint = (step.acc[0] && step.acc[0].kind === 'tool')
+        ? `<div class="flex items-center gap-2 rounded-lg bg-pastelCard border-l-2 border-skyText px-3 py-2 text-sm italic text-blueMuted"><span class="text-skyText">▸</span>Nhắp từng công cụ để xem prompt và minh chứng.</div>` : '';
+      return `<div class="space-y-3 pt-3">${hint}${step.acc.map((a, j) => a.kind === 'tool' ? `
+        <details class="acc group rounded-2xl border border-skyText/25 bg-pastelBg overflow-hidden">
+          <summary class="flex items-center gap-3 px-3 sm:px-4 py-3 cursor-pointer select-none">
+            <span class="font-serif italic text-lg text-ink shrink-0 max-w-[45%] truncate">${a.label || 'Công cụ ' + (j + 1)}</span>
+            <span class="flex-1 min-w-0 truncate text-sm text-blueMuted">${a.sub || ''}</span>
+            <span class="hidden sm:inline shrink-0 text-xs italic text-blueMuted">Nhấn để mở</span>
+            <span class="acc-arrow shrink-0 w-8 h-8 rounded-full bg-pastelCard border border-skyText/25 flex items-center justify-center text-skyText">▸</span>
+          </summary>
+          <div class="px-4 pb-4 pt-4 space-y-4 border-t border-skyText/15">
+            <div class="edit-block">
+              <div class="grid sm:grid-cols-2 gap-3">
+                <div class="space-y-1.5">
+                  <div class="text-xs font-bold text-skyText uppercase tracking-wide">Tên công cụ</div>
+                  <div data-edit-key="${ek(project, 'a' + j + '_label', index)}" data-ph="Ví dụ: tên công cụ AI" class="acc-ans text-sm text-ink/90">${a.label}</div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="text-xs font-bold text-skyText uppercase tracking-wide">Chức năng / mục đích</div>
+                  <div data-edit-key="${ek(project, 'a' + j + '_sub', index)}" data-ph="Ví dụ: tạo nội dung văn bản" class="acc-ans text-sm text-ink/90">${a.sub}</div>
+                </div>
+              </div>
+            </div>
+            <div class="space-y-1.5">
+              <div class="text-xs font-bold text-skyText uppercase tracking-wide">Prompt đã dùng</div>
+              <div data-edit-key="${ek(project, 'a' + j + '_prompt', index)}" data-ph="Nhập prompt…" class="acc-ans text-sm text-ink/90 leading-relaxed">${a.prompt}</div>
+            </div>
+            <div class="space-y-1.5">
+              <div class="text-xs font-bold text-skyText uppercase tracking-wide">Minh chứng / kết quả</div>
+              <div data-edit-key="${ek(project, 'a' + j + '_answer', index)}" data-ph="Nhập mô tả minh chứng…" class="acc-ans text-sm text-ink/90 leading-relaxed">${a.answer}</div>
+            </div>
+            ${accImages(project, index, j, a)}
+          </div>
+        </details>` : a.kind === 'group' ? `
+        <details class="acc group rounded-2xl border border-skyText/25 bg-pastelBg overflow-hidden">
+          <summary class="flex items-center gap-3 px-3 sm:px-4 py-3 cursor-pointer select-none">
+            <span class="flex-1 min-w-0 font-bold text-sm text-ink leading-snug">${a.label}</span>
+            <span class="hidden sm:inline shrink-0 text-xs italic text-blueMuted">Nhấn để mở</span>
+            <span class="acc-arrow shrink-0 w-8 h-8 rounded-full bg-pastelCard border border-skyText/25 flex items-center justify-center text-skyText">▸</span>
+          </summary>
+          <div class="px-3 sm:px-4 pb-4 pt-4 space-y-3 border-t border-skyText/15">
+            ${a.children.map((c, k) => `
+            <details class="acc group rounded-xl border border-skyText/20 bg-pastelCard overflow-hidden">
+              <summary class="flex items-center gap-2 px-3 py-2 cursor-pointer select-none">
+                <span class="flex-1 min-w-0 text-sm font-semibold text-ink">${c.label}</span>
+                <span class="hidden sm:inline shrink-0 text-[11px] italic text-blueMuted">Nhấn để mở</span>
+                <span class="acc-arrow shrink-0 w-6 h-6 rounded-full bg-pastelBg border border-skyText/25 flex items-center justify-center text-xs text-skyText">▸</span>
+              </summary>
+              <div class="px-3 pb-3 pt-3 space-y-3 border-t border-skyText/15">
+                <div data-edit-key="${ek(project, 'a' + j + 'c' + k + '_answer', index)}" data-ph="Nhập nội dung…" class="acc-ans text-sm text-ink/90 leading-relaxed">${c.answer}</div>
+                ${accImages(project, index, j + 'c' + k, c)}
+              </div>
+            </details>`).join('')}
+          </div>
+        </details>` : a.kind === 'blank' ? `
+        <details class="acc group rounded-2xl border border-skyText/25 bg-pastelBg overflow-hidden">
+          <summary class="flex items-center gap-3 px-3 sm:px-4 py-3 cursor-pointer select-none">
+            <span class="flex-1 min-w-0 font-bold text-sm text-ink leading-snug">${a.label || '<span class="italic font-normal text-blueMuted">Tiêu đề mũi tên ' + (j + 1) + '</span>'}</span>
+            <span class="hidden sm:inline shrink-0 text-xs italic text-blueMuted">Nhấn để mở</span>
+            <span class="acc-arrow shrink-0 w-8 h-8 rounded-full bg-pastelCard border border-skyText/25 flex items-center justify-center text-skyText">▸</span>
+          </summary>
+          <div class="px-4 pb-4 pt-4 space-y-4 border-t border-skyText/15">
+            <div class="edit-block">
+              <div class="space-y-1.5">
+                <div class="text-xs font-bold text-skyText uppercase tracking-wide">Tiêu đề mũi tên</div>
+                <div data-edit-key="${ek(project, 'a' + j + '_label', index)}" data-ph="Nhập tiêu đề…" class="acc-ans text-sm text-ink/90">${a.label}</div>
+              </div>
+            </div>
+            <div data-edit-key="${ek(project, 'a' + j + '_answer', index)}" data-ph="Nhập nội dung…" class="acc-ans text-sm text-ink/90 leading-relaxed">${a.answer}</div>
+            ${accImages(project, index, j, a)}
+          </div>
+        </details>` : a.kind === 'note' ? `
+        <details class="acc group rounded-2xl border border-skyText/25 bg-pastelBg overflow-hidden">
+          <summary class="flex items-center gap-3 px-3 sm:px-4 ${a.size === 'lg' ? 'py-5' : 'py-3'} cursor-pointer select-none">
+            ${step.acc.length > 1 && a.size !== 'lg' ? `${step.acc.length > 1 ? `${step.acc.length > 1 ? `${step.acc.length > 1 ? `${step.acc.length > 1 ? `${step.acc.length > 1 ? `<span class="shrink-0 w-7 h-7 rounded-lg bg-cobaltRich text-white text-xs font-bold flex items-center justify-center">${String.fromCharCode(97 + j)}</span>` : ''}` : ''}` : ''}` : ''}` : ''}` : ''}
+            <span class="flex-1 min-w-0 font-bold text-sm text-ink leading-snug">${a.label}</span>
+            <span class="hidden sm:inline shrink-0 text-xs italic text-blueMuted">Nhấn để mở</span>
+            <span class="acc-arrow shrink-0 w-8 h-8 rounded-full bg-pastelCard border border-skyText/25 flex items-center justify-center text-skyText">▸</span>
+          </summary>
+          <div class="px-4 pb-4 pt-4 space-y-4 border-t border-skyText/15">
+            <div data-edit-key="${ek(project, 'a' + j + '_answer', index)}" data-ph="Nhập nội dung…" class="acc-ans text-sm text-ink/90 leading-relaxed">${a.answer}</div>
+            ${accImages(project, index, j, a)}
+          </div>
+        </details>` : `
+        <details class="acc group rounded-2xl border border-skyText/25 bg-pastelBg overflow-hidden">
+          <summary class="flex items-center gap-3 px-3 sm:px-4 py-3 cursor-pointer select-none">
+            <span class="shrink-0 px-3 py-1 rounded-full bg-cobaltRich text-white text-xs font-bold">${a.label}</span>
+            <span class="flex-1 min-w-0 truncate italic text-sm text-blueMuted">${previewOf(a.prompt)}</span>
+            <span class="hidden sm:inline shrink-0 text-xs italic text-blueMuted">Nhấn để mở</span>
+            <span class="acc-arrow shrink-0 w-8 h-8 rounded-full bg-pastelCard border border-skyText/25 flex items-center justify-center text-skyText">▸</span>
+          </summary>
+          <div class="px-4 pb-4 pt-4 space-y-4 border-t border-skyText/15">
+            <div class="space-y-1.5">
+              <div class="text-xs font-bold text-skyText uppercase tracking-wide">Prompt</div>
+              <div data-edit-key="${ek(project, 'a' + j + '_prompt', index)}" data-ph="Nhập nội dung prompt…" class="acc-ans text-sm text-ink/90 leading-relaxed">${a.prompt}</div>
+            </div>
+            <div class="space-y-1.5">
+              <div class="text-xs font-bold text-skyText uppercase tracking-wide">Phản hồi của AI</div>
+              <div data-edit-key="${ek(project, 'a' + j + '_answer', index)}" data-ph="Nhập phản hồi của AI…" class="acc-ans text-sm text-ink/90 leading-relaxed">${a.answer}</div>
+            </div>
+            ${accImages(project, index, j, a)}
+          </div>
+        </details>`).join('')}</div>`;
+    }
+
+    const IMG_EXTS = ['png', 'jpg', 'jpeg', 'webp'];
+    function imgFallback(el) {
+      const i = Number(el.dataset.try) + 1;
+      if (i < IMG_EXTS.length) { el.dataset.try = i; el.src = el.dataset.base + '.' + IMG_EXTS[i]; }
+      else { el.closest('[data-slot]').classList.add('is-empty'); }
+    }
+    function renderStepSlot(project, step, index) {
+      if (step.imgs && step.imgs.length) {
+        return `<div class="grid grid-cols-1 gap-3">${step.imgs.map(img => `
+          <figure class="rounded-xl overflow-hidden bg-white border border-skyText/20">
+            <img src="${img.src}" alt="${img.caption || step.title}" loading="lazy" class="w-full h-auto block" />
+            ${img.caption ? `<figcaption class="px-4 py-2 text-xs font-medium text-blueMuted">${img.caption}</figcaption>` : ''}
+          </figure>`).join('')}</div>`;
+      }
+      if (project.noEmptySlot) return '';
+      const base = `${project.id}-buoc-${index + 1}`;
+      return `
+        <figure data-slot class="img-slot is-empty rounded-xl overflow-hidden bg-white border border-skyText/20">
+          <img data-base="${base}" data-try="0" src="${base}.png" alt="Ảnh minh họa: ${step.title}" loading="lazy"
+               onload="this.closest('[data-slot]').classList.remove('is-empty')" onerror="imgFallback(this)" />
+          <div class="slot-empty border-2 border-dashed border-skyText/40 rounded-xl py-8 px-4 text-center text-xs sm:text-sm text-blueMuted">
+            Ô chèn ảnh — ${project.number}, bước ${index + 1}
+          </div>
+        </figure>`;
+    }
+
+    function renderProjectDetail(projectId) {
+      currentProjectId = projectId;
+      const project = PROJECTS_DATA.find(item => item.id === projectId) || PROJECTS_DATA[0];
+
+      document.getElementById('detailQuickSwitcher').innerHTML = PROJECTS_DATA.map(p => {
+        const active = p.id === project.id;
+        return `
+          <a href="#${p.id}" class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${
+            active
+              ? 'bg-navyDeep text-white shadow-sm'
+              : 'bg-pastelCard text-skyText hover:bg-pastelHover border border-skyText/20'
+          }">${p.number}</a>
+        `;
+      }).join('');
+
+      // Khoảng cách 3 dòng (3 × 1,625rem) giữa Mục tiêu → nội dung giữa → Tổng kết
+      const spacer = '<div class="spacer" aria-hidden="true" style="height:4.875rem"></div>';
+
+      document.getElementById('projectDetailContainer').innerHTML = `
+        <div class="rounded-2xl bg-cobaltRich text-white p-6 sm:p-8 shadow-md space-y-2 mb-6">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-white/15 text-xs font-semibold">${project.number}</span>
+            <span class="text-xs text-white/85">${project.subtitle}</span>
+          </div>
+          <h1 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold">${project.title}</h1>
+        </div>
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-3">
+          <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+            1. Mục tiêu của bài
+          </span>
+          <p class="text-sm sm:text-base text-ink font-medium leading-relaxed">
+            ${project.objective}
+          </p>
+          ${project.pacc ? renderAccs(project, { acc: project.pacc }, 'p') : ''}
+        </article>
+
+        ${spacer}
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-block px-3 py-1 rounded-md bg-cobaltRich text-white text-xs font-semibold">
+              2. Các bước thực hiện bài tập
+            </span>
+            <span class="text-xs font-semibold text-blueMuted">${project.steps.length} bước / phần nội dung</span>
+          </div>
+
+          <div class="space-y-4">
+            ${project.steps.map((step, index) => project.layout === 'sections' ? renderSection(project, step, index) : `
+              <div class="rounded-xl bg-pastelBg border border-skyText/20 p-4 sm:p-5 flex gap-4 items-start">
+                <div class="w-8 h-8 rounded-lg bg-cobaltRich text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">
+                  ${index + 1}
+                </div>
+                <div class="space-y-1 min-w-0 flex-1">
+                  <h3 class="font-bold text-ink text-sm sm:text-base">${step.title}</h3>
+                  <p class="text-sm text-ink/85 leading-relaxed">${step.desc}</p>
+                  ${renderAccs(project, step, index)}
+                  <div class="pt-3">${renderStepSlot(project, step, index)}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </article>
+
+        ${spacer}
+
+        <article class="rounded-2xl bg-pastelCard border border-skyText/20 p-6 sm:p-8 shadow-sm space-y-3">
+          <span class="inline-block px-3 py-1 rounded-md bg-navyDeep text-white text-xs font-semibold">
+            3. Tổng kết bài học
+          </span>
+          <p class="text-sm sm:text-base text-ink/90 leading-relaxed">
+            ${project.conclusion}
+          </p>
+        </article>
+      `;
+    }
+
+    /* ---------- Điều hướng bằng hash: #intro, #projects, #bai-1 … #bai-6, #summary ---------- */
+    function showPage(key) {
+      if (!PAGE_KEYS.includes(key)) key = 'intro';
+      let pageKey = key;
+      if (key.startsWith('bai-')) {
+        renderProjectDetail(key);
+        pageKey = 'project-detail';
+      }
+      currentPage = pageKey;
+
+      document.querySelectorAll('.page-view').forEach(el => el.classList.add('hidden'));
+      const targetMap = {
+        'intro': 'page-intro',
+        'projects': 'page-projects',
+        'project-detail': 'page-project-detail',
+        'summary': 'page-summary'
+      };
+      document.getElementById(targetMap[pageKey]).classList.remove('hidden');
+
+      const navGroup = pageKey === 'project-detail' ? 'projects' : pageKey;
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.className = btn.dataset.nav === navGroup
+          ? 'nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition bg-cobaltRich text-white shadow-sm'
+          : 'nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition text-ink hover:bg-pastelCard';
+      });
+
+      if (lenis) lenis.scrollTo(0, { immediate: true }); else window.scrollTo(0, 0);
+      collectReveal();
+    }
+
+    function navigateTo(key) {
+      if (location.hash === '#' + key) showPage(key);
+      else location.hash = key;
+    }
+    function openProjectDetail(projectId) { navigateTo(projectId); }
+    window.addEventListener('hashchange', () => showPage(location.hash.slice(1)));
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    /* ---------- Hiệu ứng hiện dần theo tốc độ cuộn ---------- */
+    function collectReveal() {
+      const page = document.querySelector('.page-view:not(.hidden)');
+      const set = new Set();
+      page.querySelectorAll(':scope > *, :scope > .grid > *, #projectsGrid > *, #projectDetailContainer > *').forEach(el => {
+        if (el.id === 'projectDetailContainer' || el.classList.contains('spacer')) return;
+        set.add(el);
+      });
+      revealEls = [...set];
+      revealEls.forEach(el => el.setAttribute('data-reveal', ''));
+      updateReveal();
+    }
+
+    function updateReveal() {
+      const vh = window.innerHeight;
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      for (const el of revealEls) {
+        if (prefersReduced) { el.style.opacity = 1; el.style.translate = 'none'; continue; }
+        const top = el.getBoundingClientRect().top;
+        let p = Math.min(1, Math.max(0, (vh * 0.98 - top) / (vh * 0.32)));
+        if (atBottom) p = 1;
+        const eased = 1 - Math.pow(1 - p, 2);
+        el.style.opacity = eased.toFixed(3);
+        el.style.translate = `0 ${((1 - eased) * 48).toFixed(1)}px`;
+      }
+    }
+
+    /* ---------- Cuộn mượt (Lenis) + vòng lặp cập nhật hiệu ứng ---------- */
+    if (window.Lenis && !prefersReduced) {
+      lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    }
+    function frame(time) {
+      if (lenis) lenis.raf(time);
+      updateReveal();
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+
+    // Khởi tạo giao diện
+    renderProjectMenus();
+    renderProjectsGrid();
+    showPage(location.hash.slice(1) || 'intro');
+  </script>
+
+  <script>
+    (function () {
+      var cover = document.getElementById('cover');
+      if (!cover) return;
+      var h = new Date().getHours();
+      var w = h < 11 ? ['☀', 'sáng'] : h < 13 ? ['☀', 'trưa'] : h < 18 ? ['☀', 'chiều'] : ['☾', 'tối'];
+      document.getElementById('coverGreeting').textContent = w[0] + ' Chào buổi ' + w[1] + ', chào mừng bạn ghé thăm.';
+      var seen = false;
+      try { seen = sessionStorage.getItem('coverSeen') === '1'; } catch (e) {}
+      if (seen) { cover.remove(); return; }
+      function lenisCall(fn) { try { if (typeof lenis !== 'undefined' && lenis) lenis[fn](); } catch (e) {} }
+      document.documentElement.style.overflow = 'hidden';
+      lenisCall('stop');
+      var btn = document.getElementById('coverBtn');
+      btn.addEventListener('click', function () {
+        cover.classList.add('is-open');
+        try { sessionStorage.setItem('coverSeen', '1'); } catch (e) {}
+        document.documentElement.style.overflow = '';
+        lenisCall('start');
+        window.scrollTo(0, 0);
+        setTimeout(function () { cover.remove(); }, 900);
+      });
+      btn.focus({ preventScroll: true });
+    })();
+  </script>
+</body>
+</html>
